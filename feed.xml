@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
+<link>https://www.cihangirbozdogan.com/tools</link>
+<description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.cihangirbozdogan.com/tools</guid>
+</item>
 <item>
 <title>What Is Inkling 2 Mini? The 20GB Local AI Model</title>
 <link>https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/</link>
@@ -278,13 +285,6 @@
 <description>Thinking Machines Lab's 26.4B-parameter looped MoE ships under Apache 2.0 in a ~20 GB checkpoint, reusing its middle layers three times per token to beat Qwen3.8-27B on agentic coding benchmarks on 32 GB laptops.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aiunderstanding.org/news/thinking-machines-releases-inkling-2-mini-a-26b-looped-transformer-that-runs-local</guid>
-</item>
-<item>
-<title>What Is WoW Forever? The World of Warcraft That Stays</title>
-<link>https://www.goblinstreet.com/what-is-wow-forever</link>
-<description>Two weeks after launch, a rundown of what Forever actually is: level-60 cap, rulesets instead of realms, Skyborne elves, and raids unlocking December 9.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.goblinstreet.com/what-is-wow-forever</guid>
 </item>
 </channel>
 </rss>
