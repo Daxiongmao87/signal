@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house/</guid>
 </item>
 <item>
+<title>AI harnesses radar, 26 Nov 2026: agy-fast leads 8 new projects</title>
+<link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</link>
+<description>Weekly roundup of new agent harnesses: the most-starred newcomer is a non-invasive MCP accelerator for Google Antigravity claiming a third fewer LLM turns, plus four established projects shipping releases.</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</guid>
+</item>
+<item>
 <title>openset-llm: 27B LLM on CPU, 8 GB RAM, 17-20 tok/s</title>
 <link>https://explainx.ai/blog/openset-llm-27b-model-cpu-only-8gb-ram-17-20-tokens-per-second-avx512-github-2026</link>
 <description>A new MIT-licensed inference engine runs PrismML's ternary 27B model on a CPU-only 8 GB machine at 17-20 tokens per second, built as patches on a llama.cpp fork.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines' 26.4B looped-transformer MoE ships as a ~20GB Apache 2.0 checkpoint that runs offline on a laptop and leads sub-100B open models on agentic coding benchmarks.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://futurumgroup.com/insights/thinking-machines-inkling-2-mini-redraws-the-open-weight-efficiency-frontier/</guid>
-</item>
-<item>
-<title>Inkling 2 Mini Is a 26B Open-Weights Model That Runs on Your Laptop</title>
-<link>https://dev.to/rohan_techofficial_81a0f/inkling-2-mini-is-a-26b-open-weights-model-that-runs-on-your-laptop-3e95</link>
-<description>A walkthrough of Inkling 2 Mini: a 26.4B open-weights model that loops its middle layers three times per token and runs offline on a laptop in about 20GB, with leading sub-100B agentic-coding benchmark scores.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://dev.to/rohan_techofficial_81a0f/inkling-2-mini-is-a-26b-open-weights-model-that-runs-on-your-laptop-3e95</guid>
 </item>
 </channel>
 </rss>
