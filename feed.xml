@@ -210,6 +210,13 @@
 <guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
 </item>
 <item>
+<title>Inkling 2 Mini in vLLM: 101 tok/s on a Single GB10, 196K Context on an R9700</title>
+<link>https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</link>
+<description>Two community setups run Thinking Machines' 26B open-weight model in vLLM on consumer-grade hardware, hitting 101 tok/s on a GB10 and 196K context on an AMD R9700 with the official checkpoint untouched.</description>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</guid>
+</item>
+<item>
 <title>Look At My Quant: 12x lower KL than Q4_K_M</title>
 <link>https://headlinesbriefing.com/dev/hacker-news/look-at-my-quant-12-lower-kl-than-q4km-082b3780</link>
 <description>A new open-source quantization compiler measures per-piece compression damage and picks the best code for each, beating Q4_K_M by 12x lower KL divergence at the same file size on Gemma 4 E2B, and shrinking Qwen3.8-27B to 7.2 GB with no math-score loss.</description>
@@ -278,13 +285,6 @@
 <description>Two weeks after launch, a rundown of what Forever actually is: level-60 cap, rulesets instead of realms, Skyborne elves, and raids unlocking December 9.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.goblinstreet.com/what-is-wow-forever</guid>
-</item>
-<item>
-<title>Open-Weight Efficiency: Inkling 2 Mini</title>
-<link>https://futurumgroup.com/insights/thinking-machines-inkling-2-mini-redraws-the-open-weight-efficiency-frontier/</link>
-<description>Thinking Machines' 26.4B looped-transformer MoE ships as a ~20GB Apache 2.0 checkpoint that runs offline on a laptop and leads sub-100B open models on agentic coding benchmarks.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://futurumgroup.com/insights/thinking-machines-inkling-2-mini-redraws-the-open-weight-efficiency-frontier/</guid>
 </item>
 </channel>
 </rss>
