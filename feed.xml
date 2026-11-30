@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://techbytes.app/posts/building-my-ai-harness-in-2026/</guid>
 </item>
 <item>
+<title>LM Studio vs Ollama vs llama.cpp: Tested on a 12GB GPU</title>
+<link>https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</link>
+<description>On a 12 GB RTX 5070 the three servers start far apart on defaults, then all land near 45 tokens per second once full GPU offload is set and LM Studio speculative decoding is switched off.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</guid>
+</item>
+<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -278,13 +285,6 @@
 <description>Technical rundown of Inkling 2 Mini's looped-transformer design: 24 stored layers reused into 48 passes, 26.4B total with 3.4B active, ~20GB checkpoint, 1M context, and GGUF builds for llama.cpp and Ollama.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/</guid>
-</item>
-<item>
-<title>MOC - Agentic Coding: Claude Code v2.1.330 and new harness launches</title>
-<link>https://aidigest.shelfcritter.com/moc/agentic-coding</link>
-<description>Daily agentic-coding digest: Claude Code v2.1.330 ships enterprise sign-in, a built-in chart mod and a 30-day scheduled-task ceiling, plus DreamCoder and the open-source Devin alternative OpenComputer launching.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aidigest.shelfcritter.com/moc/agentic-coding</guid>
 </item>
 </channel>
 </rss>
