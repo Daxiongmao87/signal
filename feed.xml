@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Building my AI harness in 2026</title>
+<link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
+<description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://techbytes.app/posts/building-my-ai-harness-in-2026/</guid>
+</item>
 <item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
@@ -278,13 +285,6 @@
 <description>Daily agentic-coding digest: Claude Code v2.1.330 ships enterprise sign-in, a built-in chart mod and a 30-day scheduled-task ceiling, plus DreamCoder and the open-source Devin alternative OpenComputer launching.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aidigest.shelfcritter.com/moc/agentic-coding</guid>
-</item>
-<item>
-<title>Thinking Machines releases Inkling 2 Mini, a 26B looped transformer that runs locally on laptops</title>
-<link>https://aiunderstanding.org/news/thinking-machines-releases-inkling-2-mini-a-26b-looped-transformer-that-runs-local</link>
-<description>Thinking Machines Lab's 26.4B-parameter looped MoE ships under Apache 2.0 in a ~20 GB checkpoint, reusing its middle layers three times per token to beat Qwen3.8-27B on agentic coding benchmarks on 32 GB laptops.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aiunderstanding.org/news/thinking-machines-releases-inkling-2-mini-a-26b-looped-transformer-that-runs-local</guid>
 </item>
 </channel>
 </rss>
