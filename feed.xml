@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</guid>
 </item>
 <item>
+<title>AgentMon Live: Open-Source AI Agent Verification for Claude Code</title>
+<link>https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</link>
+<description>Codenotary free, open-source AgentMon Live watches Claude Code sessions in real time and will not sign off on a task until a recorded fact-check confirms the work actually finished.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</guid>
+</item>
+<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -278,13 +285,6 @@
 <description>Freshly updated ranking of 51 open-weight models by the hardware they need, now including Tencent's Hy4 releases and Inkling 2 Mini scores.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://plotly.com/blog/best-local-llm-2026/</guid>
-</item>
-<item>
-<title>Meet Thinking Machines Inkling 2 Mini: 26B Looped MoE Runs on a 32GB Mac</title>
-<link>https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/</link>
-<description>Technical rundown of Inkling 2 Mini's looped-transformer design: 24 stored layers reused into 48 passes, 26.4B total with 3.4B active, ~20GB checkpoint, 1M context, and GGUF builds for llama.cpp and Ollama.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.marktechpost.com/2026/11/21/thinking-machines-inkling-2-mini-looped-transformer/</guid>
 </item>
 </channel>
 </rss>
