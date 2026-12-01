@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 02:09:42 +0000</lastBuildDate>
+<item>
+<title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
+<link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
+<description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
+<pubDate>Tue, 01 Dec 2026 02:09:42 +0000</pubDate>
+<guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
+</item>
 <item>
 <title>Building my AI harness in 2026</title>
 <link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
@@ -278,13 +285,6 @@
 <description>A walkthrough of Thinking Machines' Inkling 2 Mini: a 26.4B open-weights MoE that loops its middle layers three times per token, fits in ~20GB, and leads sub-100B open models on agentic coding benchmarks.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">http://dev.to/peng_zhou_502d2d972ff7418/inkling-2-mini-the-26b-model-that-thinks-three-times-per-token-and-runs-on-your-laptop-29lm</guid>
-</item>
-<item>
-<title>Cline SDK v0.2.1 and Codex rust-v0.171.0 land agent runtime updates</title>
-<link>https://dockwarelabs.dockfinity.com/discovery</link>
-<description>Cline ships SDK v0.2.1 with signed artifact publishing and UX verification subagents, while Codex rust-v0.171.0 enables the TUI workspace by default with searchable previews and remote server execution.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://dockwarelabs.dockfinity.com/discovery</guid>
 </item>
 </channel>
 </rss>
