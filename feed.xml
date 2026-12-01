@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</guid>
 </item>
 <item>
+<title>Pydantic Ships Pax, a Terminal Coding Agent on Its New Harness SDK</title>
+<link>https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</link>
+<description>Pydantic's new terminal agent Pax (0.77.0, Nov 28) runs on its modular Harness SDK — file and shell tools, memory, subagents and model fallback as swappable capability modules — and topped its own Harness-Bench SWE81 comparison.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
+</item>
+<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -278,13 +285,6 @@
 <description>Cline ships SDK v0.2.1 with signed artifact publishing and UX verification subagents, while Codex rust-v0.171.0 enables the TUI workspace by default with searchable previews and remote server execution.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://dockwarelabs.dockfinity.com/discovery</guid>
-</item>
-<item>
-<title>Best Local LLMs in 2026: What You Can Run on a Mac mini, DGX Spark or Server</title>
-<link>https://plotly.com/blog/best-local-llm-2026/</link>
-<description>Freshly updated ranking of 51 open-weight models by the hardware they need, now including Tencent's Hy4 releases and Inkling 2 Mini scores.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://plotly.com/blog/best-local-llm-2026/</guid>
 </item>
 </channel>
 </rss>
