@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
 </item>
 <item>
+<title>Zapier Opens Public Beta of Zaps Built and Maintained by AI Agents</title>
+<link>https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</link>
+<description>Zapier's public beta lets agents in Claude, ChatGPT and Cursor build, deploy and self-repair automated workflows on its platform, with MCP tool calls free through January 5.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
+</item>
+<item>
 <title>Building my AI harness in 2026</title>
 <link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
 <description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines' 26B looped-transformer MoE ships with day-zero Hugging Face and llama.cpp support, a ~20GB footprint, and a 1M-token context for laptop-class local inference.</description>
 <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://stackademic.com/blog/thinking-machines-ships-inkling-2-mini-an-open-weight-multimodal-model-built-for-local-hardware</guid>
-</item>
-<item>
-<title>LLM Fine-Tuning Techniques (2026): LoRA, QLoRA, DoRA, VeRA &amp; DPO</title>
-<link>https://www.peterindia.net/FineTuningTechniques.html</link>
-<description>A current survey of the fine-tuning stack with the latest releases noted: PEFT 0.21.3 and TRL 1.18.0, both shipped November 13, plus Unsloth and Axolotl versions in use.</description>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.peterindia.net/FineTuningTechniques.html</guid>
 </item>
 </channel>
 </rss>
