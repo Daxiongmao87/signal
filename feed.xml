@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 <item>
+<title>Hugging Face ships Harness Adapters for agentic models</title>
+<link>https://medium.com/@ritukampani/hugging-faces-harness-adapters-the-practical-path-to-specialized-agentic-ai-ea52036fb857</link>
+<description>Hugging Face releases open LoRA adapters and full training recipes that specialize open models for agent runtimes, covering tool calling, structured output, and multi-step reasoning.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://medium.com/@ritukampani/hugging-faces-harness-adapters-the-practical-path-to-specialized-agentic-ai-ea52036fb857</guid>
+</item>
+<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -168,6 +175,13 @@
 <guid isPermaLink="true">https://www.sauce.ai/news/read/8211779</guid>
 </item>
 <item>
+<title>OpenSet LLM runs a 27B model on a CPU-only 8 GB box</title>
+<link>https://draftship.dev/news/openset-llm-runs-a-27b-model-on-a-cpu-with</link>
+<description>A CPU-only engine built on a llama.cpp fork runs PrismML's ternary 27B Bonsai model at 17-20 tokens per second on an 8-core machine with 8 GB of RAM, served through an OpenAI-compatible API.</description>
+<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://draftship.dev/news/openset-llm-runs-a-27b-model-on-a-cpu-with</guid>
+</item>
+<item>
 <title>llama.cpp b12669: Custom GGUF File Size and Quantization</title>
 <link>https://ingoampt.com/llama-cpp-b12669-custom-gguf-size-targets/</link>
 <description>llama.cpp's new prerelease lets the quantizer aim for a target GGUF file size or average bits-per-weight instead of a fixed preset.</description>
@@ -271,20 +285,6 @@
 <description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
-</item>
-<item>
-<title>Local Adapters, CLI Harnesses, and Craftsmanship in Agentic Workflows</title>
-<link>https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</link>
-<description>Hugging Face shipped RL-trained LoRA adapters for Qwen3.8-27B, while Cline, Codex CLI, and Crush all landed harness updates in the same week.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</guid>
-</item>
-<item>
-<title>amv-runtime 2.9.0</title>
-<link>https://pypi.org/project/amv-runtime/</link>
-<description>GPU acceleration runtime for on-device AI on Android phones detects the SoC and installs matching llama.cpp, whisper.cpp, and BitNet bundles, running them through Vulkan or OpenCL from Termux.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
 </item>
 </channel>
 </rss>
