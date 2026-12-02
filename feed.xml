@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 <item>
+<title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
+<link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
+<description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://innfactory.ai/en/ai-models/thinking-machines-inkling/</guid>
+</item>
+<item>
 <title>Building my AI harness in 2026</title>
 <link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
 <description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
@@ -278,13 +285,6 @@
 <description>Two community setups run Thinking Machines' 26B open-weight model in vLLM on consumer-grade hardware, hitting 101 tok/s on a GB10 and 196K context on an AMD R9700 with the official checkpoint untouched.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</guid>
-</item>
-<item>
-<title>Look At My Quant: 12x lower KL than Q4_K_M</title>
-<link>https://headlinesbriefing.com/dev/hacker-news/look-at-my-quant-12-lower-kl-than-q4km-082b3780</link>
-<description>A new open-source quantization compiler measures per-piece compression damage and picks the best code for each, beating Q4_K_M by 12x lower KL divergence at the same file size on Gemma 4 E2B, and shrinking Qwen3.8-27B to 7.2 GB with no math-score loss.</description>
-<pubDate>Sat, 21 Nov 2026 18:02:00 +0000</pubDate>
-<guid isPermaLink="true">https://headlinesbriefing.com/dev/hacker-news/look-at-my-quant-12-lower-kl-than-q4km-082b3780</guid>
 </item>
 </channel>
 </rss>
