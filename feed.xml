@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 01 Dec 2026 02:09:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
+<link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
+<description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</guid>
+</item>
 <item>
 <title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
 <link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
@@ -278,13 +285,6 @@
 <description>GPU acceleration runtime for on-device AI on Android phones detects the SoC and installs matching llama.cpp, whisper.cpp, and BitNet bundles, running them through Vulkan or OpenCL from Termux.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
-</item>
-<item>
-<title>Inkling 2 Mini in vLLM: 101 tok/s on a Single GB10, 196K Context on an R9700</title>
-<link>https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</link>
-<description>Two community setups run Thinking Machines' 26B open-weight model in vLLM on consumer-grade hardware, hitting 101 tok/s on a GB10 and 196K context on an AMD R9700 with the official checkpoint untouched.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</guid>
 </item>
 </channel>
 </rss>
