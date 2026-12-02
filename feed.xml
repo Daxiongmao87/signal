@@ -196,6 +196,13 @@
 <guid isPermaLink="true">https://www.explainx.ai/blog/prismml-ternary-bonsai-2-5-27b-agentic-coding-5-9gb-november-2026</guid>
 </item>
 <item>
+<title>Inkling 2 Mini Hits 448K Live Context and 92.6 tok/s on a Single RTX 3090 Ti</title>
+<link>https://pulse.ecneproject.com/articles/inkling-2-mini-on-a-3090-3060-it-works-but-the-speed-and-coding-numbers-tell-a-m-a8a4bb</link>
+<description>Community llama.cpp patch stacks push Inkling 2 Mini to 448K live context at 92.6 tok/s on one 24GB RTX 3090 Ti, with a second fork sustaining 173 tok/s across long coding sessions.</description>
+<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pulse.ecneproject.com/articles/inkling-2-mini-on-a-3090-3060-it-works-but-the-speed-and-coding-numbers-tell-a-m-a8a4bb</guid>
+</item>
+<item>
 <title>Inkling 2 Mini: 26.4B looped-transformer model in a 20 GB checkpoint, benchmarked against Qwen3.8-27B</title>
 <link>https://aibriefing.io/tools/inkling-2-mini-26-4b-open-weights-apache-20gb-laptop-what-developers-get/</link>
 <description>A Nov 23 breakdown of Thinking Machines' Inkling 2 Mini: a 26.4B looped-transformer MoE in a ~20 GB checkpoint, with day-one Ollama and llama.cpp support, benchmark claims against Qwen3.8-27B, and Tinker pricing.</description>
@@ -278,13 +285,6 @@
 <description>Hugging Face shipped RL-trained LoRA adapters for Qwen3.8-27B, while Cline, Codex CLI, and Crush all landed harness updates in the same week.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</guid>
-</item>
-<item>
-<title>amv-runtime 2.9.0</title>
-<link>https://pypi.org/project/amv-runtime/</link>
-<description>GPU acceleration runtime for on-device AI on Android phones detects the SoC and installs matching llama.cpp, whisper.cpp, and BitNet bundles, running them through Vulkan or OpenCL from Termux.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
 </item>
 </channel>
 </rss>
