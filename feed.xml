@@ -56,13 +56,6 @@
 <guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
 </item>
 <item>
-<title>Pydantic introduces terminal agent Pax and Pydantic AI Harness beta</title>
-<link>https://www.mlllm.io/news/3940-pydantic-introduces-terminal-agent-pax-and-pydantic-ai-harness-beta/</link>
-<description>Pydantic ships Pax, a terminal coding agent built on its new Harness SDK, which moves the agent scaffolding into a separate public API now in beta ahead of a 1.0 release.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.mlllm.io/news/3940-pydantic-introduces-terminal-agent-pax-and-pydantic-ai-harness-beta/</guid>
-</item>
-<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -285,6 +278,13 @@
 <description>Two community setups run Thinking Machines' 26B open-weight model in vLLM on consumer-grade hardware, hitting 101 tok/s on a GB10 and 196K context on an AMD R9700 with the official checkpoint untouched.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pulse.ecneproject.com/articles/inkling-2-mini-in-vllm-on-a-single-r9700-196k-context-110-tok-s-and-official-wei-cf0f0e</guid>
+</item>
+<item>
+<title>Look At My Quant: 12x lower KL than Q4_K_M</title>
+<link>https://headlinesbriefing.com/dev/hacker-news/look-at-my-quant-12-lower-kl-than-q4km-082b3780</link>
+<description>A new open-source quantization compiler measures per-piece compression damage and picks the best code for each, beating Q4_K_M by 12x lower KL divergence at the same file size on Gemma 4 E2B, and shrinking Qwen3.8-27B to 7.2 GB with no math-score loss.</description>
+<pubDate>Sat, 21 Nov 2026 18:02:00 +0000</pubDate>
+<guid isPermaLink="true">https://headlinesbriefing.com/dev/hacker-news/look-at-my-quant-12-lower-kl-than-q4km-082b3780</guid>
 </item>
 </channel>
 </rss>
