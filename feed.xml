@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 <item>
+<title>Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes</title>
+<link>https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</link>
+<description>Hugging Face's Harness Adapters train small RL LoRA adapters for Qwen3.8-27B inside the actual Pi, OpenCode, or Hermes coding harness, lifting Terminal-Bench pass rates from 39% to 55% while halving tokens per task.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</guid>
+</item>
+<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -278,13 +285,6 @@
 <description>Hugging Face shipped RL-trained LoRA adapters for Qwen3.8-27B, while Cline, Codex CLI, and Crush all landed harness updates in the same week.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</guid>
-</item>
-<item>
-<title>amv-runtime 2.9.0</title>
-<link>https://pypi.org/project/amv-runtime/</link>
-<description>GPU acceleration runtime for on-device AI on Android phones detects the SoC and installs matching llama.cpp, whisper.cpp, and BitNet bundles, running them through Vulkan or OpenCL from Termux.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
 </item>
 </channel>
 </rss>
