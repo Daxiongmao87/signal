@@ -35,13 +35,6 @@
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 <item>
-<title>Hugging Face's Harness Adapters: Open LoRA Recipes for Agent Runtimes</title>
-<link>https://medium.com/@ritukampani/hugging-faces-harness-adapters-the-practical-path-to-specialized-agentic-ai-ea52036fb857</link>
-<description>Hugging Face shipped reproducible LoRA adapters and training recipes that specialize open models for tool calling, structured output, and multi-step agent loops.</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://medium.com/@ritukampani/hugging-faces-harness-adapters-the-practical-path-to-specialized-agentic-ai-ea52036fb857</guid>
-</item>
-<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -75,13 +68,6 @@
 <description>Pydantic's new terminal agent Pax (0.77.0, Nov 28) runs on its modular Harness SDK — file and shell tools, memory, subagents and model fallback as swappable capability modules — and topped its own Harness-Bench SWE81 comparison.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
-</item>
-<item>
-<title>Pydantic Introduces Pax, a Terminal Coding Agent, and Pydantic AI Harness Beta</title>
-<link>https://www.mlllm.io/news/3940-pydantic-introduces-terminal-agent-pax-and-pydantic-ai-harness-beta/</link>
-<description>Pydantic released Pax, a terminal coding agent built on its new Harness SDK, which scored first among four harnesses on SWE81 in early testing.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.mlllm.io/news/3940-pydantic-introduces-terminal-agent-pax-and-pydantic-ai-harness-beta/</guid>
 </item>
 <item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
@@ -285,6 +271,20 @@
 <description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
+</item>
+<item>
+<title>Local Adapters, CLI Harnesses, and Craftsmanship in Agentic Workflows</title>
+<link>https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</link>
+<description>Hugging Face shipped RL-trained LoRA adapters for Qwen3.8-27B, while Cline, Codex CLI, and Crush all landed harness updates in the same week.</description>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</guid>
+</item>
+<item>
+<title>amv-runtime 2.9.0</title>
+<link>https://pypi.org/project/amv-runtime/</link>
+<description>GPU acceleration runtime for on-device AI on Android phones detects the SoC and installs matching llama.cpp, whisper.cpp, and BitNet bundles, running them through Vulkan or OpenCL from Termux.</description>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/amv-runtime/</guid>
 </item>
 </channel>
 </rss>
