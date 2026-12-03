@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 <item>
+<title>Inkling 2 Mini Guide: Benchmarks, Features &amp; Local Setup</title>
+<link>https://trtc.io/blog/details/inkling-2-mini</link>
+<description>A deep local-run reference for Thinking Machines Lab’ 26.4B looped MoE: benchmark comparisons against Qwen3.8-27B and Gemma 4 31B, Unsloth GGUF quant tables, and measured RTX 4090 speeds.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://trtc.io/blog/details/inkling-2-mini</guid>
+</item>
+<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -278,13 +285,6 @@
 <description>MMOStats stress-tests Blizzard's 'biggest launch ever' claim against Wikipedia and Twitch attention data, and argues the December 9 raid unlock is the real retention test for the level-60-capped world.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</guid>
-</item>
-<item>
-<title>LookAtMyQuant: Inkling-2-Mini in 5.38 GB, Qwen3.5-4B in 1.23 GB — What the Quantization Compiler Actually Claims</title>
-<link>https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</link>
-<description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
 </item>
 </channel>
 </rss>
