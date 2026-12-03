@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>OpenBMB MiniCPM5-15B-A2.5B tops small open-weight models on AI index</title>
+<link>https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</link>
+<description>OpenBMB new 15B-total, 2.5B-active MoE scores 11 on Artificial Analysis Intelligence Index, the top mark in its weight class, built for on-device use at up to 52 tokens per second on high-end phones.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</guid>
+</item>
 <item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
@@ -278,13 +285,6 @@
 <description>Open-source quantization compiler that sizes codewords by measured output damage, squeezing Qwen3.5-4B to 2.3 bits per weight while keeping most of its exact-answer math ability.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.haiai123.com/en/hot/9759</guid>
-</item>
-<item>
-<title>WoW: Forever Had the Biggest Launch in WoW History. December 9 Decides What It Means</title>
-<link>https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</link>
-<description>MMOStats stress-tests Blizzard's 'biggest launch ever' claim against Wikipedia and Twitch attention data, and argues the December 9 raid unlock is the real retention test for the level-60-capped world.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</guid>
 </item>
 </channel>
 </rss>
