@@ -14,13 +14,6 @@
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</guid>
 </item>
 <item>
-<title>Get Ship Done: Everything Harness Shipped in November 2026</title>
-<link>https://www.harness.io/blog/shipped-in-november-2026</link>
-<description>Harness shipped 103 features in November across its Cosmos coding agent and delivery, security, and cost agents, including new model choices for Cosmos chat and OTLP trace export.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.harness.io/blog/shipped-in-november-2026</guid>
-</item>
-<item>
 <title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
 <link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
 <description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
@@ -285,6 +278,13 @@
 <description>MMOStats stress-tests Blizzard's 'biggest launch ever' claim against Wikipedia and Twitch attention data, and argues the December 9 raid unlock is the real retention test for the level-60-capped world.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</guid>
+</item>
+<item>
+<title>LookAtMyQuant: Inkling-2-Mini in 5.38 GB, Qwen3.5-4B in 1.23 GB — What the Quantization Compiler Actually Claims</title>
+<link>https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</link>
+<description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
+<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
 </item>
 </channel>
 </rss>
