@@ -91,6 +91,13 @@
 <guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house/</guid>
 </item>
 <item>
+<title>WoW Forever vs Classic: What Is Actually New</title>
+<link>https://goombastomp.com/wow-forever-vs-classic-what-is-actually-new/</link>
+<description>A side-by-side of Forever against Classic covering the nine new dungeons, Legacy Points, campsites, and what stayed at level 60.</description>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://goombastomp.com/wow-forever-vs-classic-what-is-actually-new/</guid>
+</item>
+<item>
 <title>AI harnesses radar, 26 Nov 2026: agy-fast leads 8 new projects</title>
 <link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</link>
 <description>Weekly roundup of new agent harnesses: the most-starred newcomer is a non-invasive MCP accelerator for Google Antigravity claiming a third fewer LLM turns, plus four established projects shipping releases.</description>
@@ -278,13 +285,6 @@
 <description>MMOStats stress-tests Blizzard's 'biggest launch ever' claim against Wikipedia and Twitch attention data, and argues the December 9 raid unlock is the real retention test for the level-60-capped world.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</guid>
-</item>
-<item>
-<title>LookAtMyQuant: Inkling-2-Mini in 5.38 GB, Qwen3.5-4B in 1.23 GB — What the Quantization Compiler Actually Claims</title>
-<link>https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</link>
-<description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
 </item>
 </channel>
 </rss>
