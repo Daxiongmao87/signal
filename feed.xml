@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://innfactory.ai/en/ai-models/thinking-machines-inkling/</guid>
 </item>
 <item>
+<title>Inkling 2 Mini Guide: Benchmarks, Features &amp; Local Setup</title>
+<link>https://trtc.io/blog/details/inkling-2-mini</link>
+<description>Benchmarks and local setup notes for Thinking Machines' 26.4B open-weight Inkling 2 Mini, a roughly 20GB checkpoint aimed at offline coding on consumer hardware.</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://trtc.io/blog/details/inkling-2-mini</guid>
+</item>
+<item>
 <title>Building my AI harness in 2026</title>
 <link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
 <description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
@@ -278,13 +285,6 @@
 <description>MMOStats stress-tests Blizzard's 'biggest launch ever' claim against Wikipedia and Twitch attention data, and argues the December 9 raid unlock is the real retention test for the level-60-capped world.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://mmostats.com/article/world-of-warcraft-forever-launch-numbers</guid>
-</item>
-<item>
-<title>LookAtMyQuant: Inkling-2-Mini in 5.38 GB, Qwen3.5-4B in 1.23 GB — What the Quantization Compiler Actually Claims</title>
-<link>https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</link>
-<description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
 </item>
 </channel>
 </rss>
