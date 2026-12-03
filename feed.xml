@@ -126,6 +126,13 @@
 <guid isPermaLink="true">http://local-ai-zone.github.io/blog/inkling-2-mini-looped-transformer-deep-dive.html</guid>
 </item>
 <item>
+<title>Best Fine-Tuning Platforms 2026: Together, Fireworks, Tinker</title>
+<link>https://agentpedia.codes/blog/best-fine-tuning-post-training-platforms-2026</link>
+<description>A November 26 roundup of managed fine-tuning options — Together, Fireworks, Tinker and bring-your-own-loop APIs — plus the news that OpenAI ends new self-serve fine-tuning jobs on December 15, 2026.</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://agentpedia.codes/blog/best-fine-tuning-post-training-platforms-2026</guid>
+</item>
+<item>
 <title>Pax: the Pydantic AI coding agent for your terminal</title>
 <link>https://pydantic.dev/articles/pax-harness-beta</link>
 <description>Pydantic ships Pax, a plugin-based terminal coding agent built on its Harness SDK, as the Harness heads toward a 1.0 release.</description>
@@ -278,13 +285,6 @@
 <description>MIT-licensed LookAtMyQuant compiler squeezes Inkling 2 Mini to 5.38 GB at 1.63 bits per weight, claiming 12x lower KL than Q4_K_M at the same size, though its headline benchmarks are disputed on Hacker News.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://agentlenshq.com/blogs/f13fd481-f8b3-4230-b2fe-d6bc159d70b1</guid>
-</item>
-<item>
-<title>Local Adapters, CLI Harnesses, and Craftsmanship in Agentic Workflows</title>
-<link>https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</link>
-<description>Hugging Face shipped RL-trained LoRA adapters for Qwen3.8-27B, while Cline, Codex CLI, and Crush all landed harness updates in the same week.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aiwithghost.com/news/news-local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows/</guid>
 </item>
 </channel>
 </rss>
