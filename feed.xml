@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</guid>
 </item>
 <item>
+<title>Get Ship Done: Everything Harness Shipped in November 2026</title>
+<link>https://www.harness.io/blog/shipped-in-november-2026</link>
+<description>Harness's November changelog: 103 features in 30 days across its Cosmos coding agent, software delivery agent, and security testing agent, plus new model choices for Cosmos chat.</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.harness.io/blog/shipped-in-november-2026</guid>
+</item>
+<item>
 <title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
 <link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
 <description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
@@ -278,13 +285,6 @@
 <description>A roundup of the week's agent-tooling moves: HF's RL-trained LoRA adapters for Qwen3.8-27B, plus Cline 3.0.75, Codex CLI 0.171, and Crush 0.102 shipping autonomous-execution and TUI updates.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">http://dev.to/githubopensource/local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows-25j8</guid>
-</item>
-<item>
-<title>LookAtMyQuant open-sources compiler that quantizes Qwen3.5-4B to 1.23 GB</title>
-<link>https://www.haiai123.com/en/hot/9759</link>
-<description>Open-source quantization compiler that sizes codewords by measured output damage, squeezing Qwen3.5-4B to 2.3 bits per weight while keeping most of its exact-answer math ability.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.haiai123.com/en/hot/9759</guid>
 </item>
 </channel>
 </rss>
