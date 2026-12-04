@@ -70,6 +70,13 @@
 <guid isPermaLink="true">https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</guid>
 </item>
 <item>
+<title>Coding agent harness and repository engineering</title>
+<link>https://www.aistackcurrent.com/ai-engineering/coding-agent-harness-and-repository-engineering/</link>
+<description>Dec 1 harness roundup: AWS launches Ergo and an open Strands Rust harness, Claude Code 2.1.333 tightens multi-agent controls, and a study finds 54-93% of agent permission checkers misbehave.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.aistackcurrent.com/ai-engineering/coding-agent-harness-and-repository-engineering/</guid>
+</item>
+<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines' 26.4B looped-transformer MoE ships Apache 2.0 with day-0 support in llama.cpp, Ollama and vLLM, and Unsloth GGUF quants that target 16 GB of RAM.</description>
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://admix.software/blog/thinking-machines-inkling-2-mini-open-weights</guid>
-</item>
-<item>
-<title>Inkling 2 Mini: Open-Weight Local AI Agents</title>
-<link>https://www.jansverre.net/en/inkling-2-mini-open-weight-local-ai-model/</link>
-<description>Thinking Machines' 26.4B looped-transformer model reuses its middle layers three times per token, fitting a ~20GB open-weights model with a 1M-token context on a laptop.</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.jansverre.net/en/inkling-2-mini-open-weight-local-ai-model/</guid>
 </item>
 </channel>
 </rss>
