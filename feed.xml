@@ -91,6 +91,13 @@
 <guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
 </item>
 <item>
+<title>Inkling 2 Mini: Looped Transformers, Local Reasoning, Real Costs</title>
+<link>https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</link>
+<description>Thinking Machines' 26.4B looped-transformer model re-runs its middle layers three times per token, packing a 20 GB open-weights checkpoint that runs offline on a 32 GB laptop.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
+</item>
+<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -278,13 +285,6 @@
 <description>A deep dive into Thinking Machines' looped-transformer design: 12 shared layers run three times per token, squeezing agentic-coding strength into a ~20GB open-weights model that runs on a laptop.</description>
 <pubDate>Sun, 22 Nov 2026 11:50:49 +0000</pubDate>
 <guid isPermaLink="true">https://root.benhalpern.com/jamilxt/inkling-2-mini-explained-how-a-looped-transformer-gets-more-reasoning-out-of-a-20gb-model-14a6</guid>
-</item>
-<item>
-<title>Inkling 2 Mini Brings Looped Reasoning to Local AI</title>
-<link>https://cctest.ai/en/articles/thinking-machines-releases-inkling-2-mini-for-local-inference</link>
-<description>Thinking Machines Lab’s open-weight Inkling 2 Mini runs its middle layers three times per token, packing 26.4B parameters into a roughly 20 GB checkpoint aimed at offline agentic coding on laptops.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cctest.ai/en/articles/thinking-machines-releases-inkling-2-mini-for-local-inference</guid>
 </item>
 </channel>
 </rss>
