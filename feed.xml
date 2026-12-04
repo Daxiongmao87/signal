@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</guid>
 </item>
 <item>
+<title>Ai2 Olmicro: Small Hybrid Models for Efficient Long-Context Inference</title>
+<link>https://www.nexusai-tech.com/ai-insights/ai2-olmicro-hybrid-small-models-local-deployment</link>
+<description>Ai2 releases Olmicro, five fully open hybrid models from 275M to 2.7B that mix recurrent Gated DeltaNet layers with attention, cutting context memory to about a fifth at 64K tokens for on-device inference.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.nexusai-tech.com/ai-insights/ai2-olmicro-hybrid-small-models-local-deployment</guid>
+</item>
+<item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines Lab’s open-weight Inkling 2 Mini runs its middle layers three times per token, packing 26.4B parameters into a roughly 20 GB checkpoint aimed at offline agentic coding on laptops.</description>
 <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://cctest.ai/en/articles/thinking-machines-releases-inkling-2-mini-for-local-inference</guid>
-</item>
-<item>
-<title>Local Adapters, CLI Harnesses, and Craftsmanship in Agentic Workflows</title>
-<link>http://dev.to/githubopensource/local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows-25j8</link>
-<description>A roundup of the week's agent-tooling moves: HF's RL-trained LoRA adapters for Qwen3.8-27B, plus Cline 3.0.75, Codex CLI 0.171, and Crush 0.102 shipping autonomous-execution and TUI updates.</description>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">http://dev.to/githubopensource/local-adapters-cli-harnesses-and-craftsmanship-in-agentic-workflows-25j8</guid>
 </item>
 </channel>
 </rss>
