@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Fine-tune an LLM locally: best open-source tools (2026)</title>
+<link>https://thedailyrepo.com/problems/fine-tune-llm-locally/</link>
+<description>A current comparison of local fine-tuning tools tracking Unsloth's Dec 4 beta, PEFT v0.22.0 and Axolotl v0.21.1, with install paths for single-GPU LoRA and QLoRA work.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://thedailyrepo.com/problems/fine-tune-llm-locally/</guid>
+</item>
 <item>
 <title>OpenBMB MiniCPM5-15B-A2.5B tops small open-weight models on AI index</title>
 <link>https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</link>
@@ -54,6 +61,13 @@
 <description>Zapier's public beta lets agents in Claude, ChatGPT and Cursor build, deploy and self-repair automated workflows on its platform, with MCP tool calls free through January 5.</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
+</item>
+<item>
+<title>MiniCPM5-15B-A2.5B Is Officially Here: OpenBMB's 15B MoE Model Targets On-Device Agents</title>
+<link>https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</link>
+<description>OpenBMB's 15B MoE activates only 2.5B parameters per token with a 524K context, shipping in GGUF, MLX, GPTQ and LiteRT builds aimed at phones and single consumer GPUs.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</guid>
 </item>
 <item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
@@ -271,20 +285,6 @@
 <description>Thinking Machines' 26.4B looped-transformer model reuses its middle layers three times per token, fitting a ~20GB open-weights model with a 1M-token context on a laptop.</description>
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.jansverre.net/en/inkling-2-mini-open-weight-local-ai-model/</guid>
-</item>
-<item>
-<title>Pi 1.0 Released, Introducing Enhanced Agent Harness and Pi Durable</title>
-<link>https://pan.parallax.kr/article/pi-1-0-released-enhanced-agent-harness-durable-version</link>
-<description>Earendil ships Pi 1.0, a hardened minimal coding-agent harness with Codemode, MCP support, deferred tool loading and cache warming, plus the experimental Pi Durable for long-running agentic apps.</description>
-<pubDate>Sun, 22 Nov 2026 21:05:00 +0000</pubDate>
-<guid isPermaLink="true">https://pan.parallax.kr/article/pi-1-0-released-enhanced-agent-harness-durable-version</guid>
-</item>
-<item>
-<title>Inkling 2 Mini Explained: How a Looped Transformer Gets More Reasoning Out of a 20GB Model</title>
-<link>https://root.benhalpern.com/jamilxt/inkling-2-mini-explained-how-a-looped-transformer-gets-more-reasoning-out-of-a-20gb-model-14a6</link>
-<description>A deep dive into Thinking Machines' looped-transformer design: 12 shared layers run three times per token, squeezing agentic-coding strength into a ~20GB open-weights model that runs on a laptop.</description>
-<pubDate>Sun, 22 Nov 2026 11:50:49 +0000</pubDate>
-<guid isPermaLink="true">https://root.benhalpern.com/jamilxt/inkling-2-mini-explained-how-a-looped-transformer-gets-more-reasoning-out-of-a-20gb-model-14a6</guid>
 </item>
 </channel>
 </rss>
