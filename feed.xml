@@ -140,6 +140,13 @@
 <guid isPermaLink="true">https://www.cihangirbozdogan.com/tools</guid>
 </item>
 <item>
+<title>llama.cpp 1.1: size-targeted GGUF quantization</title>
+<link>https://www.polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</link>
+<description>llama.cpp 1.1.0 lets you set a target file size or bits-per-weight budget and have the quantizer pick the best per-tensor format mix, so a model can be sized to the exact VRAM you have instead of the nearest preset.</description>
+<pubDate>Fri, 27 Nov 2026 08:25:39 +0000</pubDate>
+<guid isPermaLink="true">https://www.polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</guid>
+</item>
+<item>
 <title>What Is Inkling 2 Mini? The 20GB Local AI Model</title>
 <link>https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/</link>
 <description>Thinking Machines' Nov 20 open-weight release packs a 26.4B looped-transformer model into a ~20GB checkpoint aimed at 32GB Apple silicon laptops and DGX Spark boxes, with a 1M-token context window.</description>
@@ -278,13 +285,6 @@
 <description>New C++ inference engine runs PrismML's ternary Bonsai-2-27B at 17-20 tokens per second on an 8-core, 8GB CPU-only machine via custom AVX-512 kernels.</description>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://draftship.dev/news/openset-llm-runs-a-27b-model-on-a-cpu-with</guid>
-</item>
-<item>
-<title>Inkling 2 Mini: 26.4B looped-transformer model in a 20 GB checkpoint, benchmarked against Qwen3.8-27B</title>
-<link>https://aibriefing.io/tools/inkling-2-mini-26-4b-open-weights-apache-20gb-laptop-what-developers-get/</link>
-<description>A Nov 23 breakdown of Thinking Machines' Inkling 2 Mini: a 26.4B looped-transformer MoE in a ~20 GB checkpoint, with day-one Ollama and llama.cpp support, benchmark claims against Qwen3.8-27B, and Tinker pricing.</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aibriefing.io/tools/inkling-2-mini-26-4b-open-weights-apache-20gb-laptop-what-developers-get/</guid>
 </item>
 </channel>
 </rss>
