@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.nexusai-tech.com/ai-insights/ai2-olmicro-hybrid-small-models-local-deployment</guid>
 </item>
 <item>
+<title>New WoW Forever class tuning revealed by Blizzard: Rogues, shadow priests, and shamans buffed</title>
+<link>https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html</link>
+<description>Blizzard buffs rogues, shadow priests and shamans while cutting hunter damage across all specs, with hotfixes landing today and December 7 ahead of the first raid on December 9.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html</guid>
+</item>
+<item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
@@ -278,13 +285,6 @@
 <description>A Nov 23 look at Thinking Machines' Inkling 2 Mini: a 26.4B looped-transformer MoE with a ~20GB checkpoint and NVFP4 weights, and the hardware bar for running it locally — 32GB Apple Silicon or 32GB VRAM.</description>
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://empv.it/en/research-notes/inkling-2-mini-local-ai-looped-transformer/?share=20261123a</guid>
-</item>
-<item>
-<title>Thinking Machines' Inkling 2 Mini Puts a Looped 26B Open Model on Your Laptop</title>
-<link>https://admix.software/blog/thinking-machines-inkling-2-mini-open-weights</link>
-<description>Thinking Machines' 26.4B looped-transformer MoE ships Apache 2.0 with day-0 support in llama.cpp, Ollama and vLLM, and Unsloth GGUF quants that target 16 GB of RAM.</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://admix.software/blog/thinking-machines-inkling-2-mini-open-weights</guid>
 </item>
 </channel>
 </rss>
