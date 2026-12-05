@@ -7,6 +7,13 @@
 <language>en-us</language>
 <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
 <item>
+<title>A 16-Million-Parameter LLM That Runs on a 1998 Pentium MMX — and Actually Holds a Conversation</title>
+<link>https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</link>
+<description>A 16-million-parameter character-level transformer that holds short conversations while running on a 1998 Pentium MMX at roughly 10 letters per second, with no GPU and about 11 MB of RAM.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</guid>
+</item>
+<item>
 <title>Fine-tune an LLM locally: best open-source tools (2026)</title>
 <link>https://thedailyrepo.com/problems/fine-tune-llm-locally/</link>
 <description>A current comparison of local fine-tuning tools tracking Unsloth's Dec 4 beta, PEFT v0.22.0 and Axolotl v0.21.1, with install paths for single-GPU LoRA and QLoRA work.</description>
@@ -278,13 +285,6 @@
 <description>PrismML's Nov 24 ternary update to its 27B Bonsai model keeps the 5.9 GB GGUF footprint while tightening multi-step tool use, with vendor-reported agentic scores near full-precision Qwen3.8-27B.</description>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.explainx.ai/blog/prismml-ternary-bonsai-2-5-27b-agentic-coding-5-9gb-november-2026</guid>
-</item>
-<item>
-<title>openset-llm runs a 27B model at 17-20 tok/s on a CPU-only 8GB box</title>
-<link>https://draftship.dev/news/openset-llm-runs-a-27b-model-on-a-cpu-with</link>
-<description>New C++ inference engine runs PrismML's ternary Bonsai-2-27B at 17-20 tokens per second on an 8-core, 8GB CPU-only machine via custom AVX-512 kernels.</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://draftship.dev/news/openset-llm-runs-a-27b-model-on-a-cpu-with</guid>
 </item>
 </channel>
 </rss>
