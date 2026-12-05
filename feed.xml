@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://thedailyrepo.com/problems/fine-tune-llm-locally/</guid>
 </item>
 <item>
+<title>Alibaba open-weights Qwen4-35B-A3B under Apache 2.0, a multimodal MoE with a million-token context</title>
+<link>https://local-ai.net/news/qwen4-35b-a3b-open-weights/</link>
+<description>Alibaba's first open Qwen4 model ships under Apache 2.0 with 3B active parameters and a 1M-token context; GGUF builds appeared the same day, but the 57B total footprint needs about 48GB at 4-bit.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
+</item>
+<item>
 <title>OpenBMB MiniCPM5-15B-A2.5B tops small open-weight models on AI index</title>
 <link>https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</link>
 <description>OpenBMB new 15B-total, 2.5B-active MoE scores 11 on Artificial Analysis Intelligence Index, the top mark in its weight class, built for on-device use at up to 52 tokens per second on high-end phones.</description>
@@ -278,13 +285,6 @@
 <description>A Nov 23 breakdown of Thinking Machines' Inkling 2 Mini: a 26.4B looped-transformer MoE in a ~20 GB checkpoint, with day-one Ollama and llama.cpp support, benchmark claims against Qwen3.8-27B, and Tinker pricing.</description>
 <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aibriefing.io/tools/inkling-2-mini-26-4b-open-weights-apache-20gb-laptop-what-developers-get/</guid>
-</item>
-<item>
-<title>Inkling 2 Mini: the local AI model that loops its own layers</title>
-<link>https://empv.it/en/research-notes/inkling-2-mini-local-ai-looped-transformer/?share=20261123a</link>
-<description>A Nov 23 look at Thinking Machines' Inkling 2 Mini: a 26.4B looped-transformer MoE with a ~20GB checkpoint and NVFP4 weights, and the hardware bar for running it locally — 32GB Apple Silicon or 32GB VRAM.</description>
-<pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://empv.it/en/research-notes/inkling-2-mini-local-ai-looped-transformer/?share=20261123a</guid>
 </item>
 </channel>
 </rss>
