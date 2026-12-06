@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
 </item>
 <item>
+<title>AI harnesses radar, 3 Dec 2026: PiBot leads 8 new projects</title>
+<link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</link>
+<description>Weekly roundup of new coding-agent harnesses: local-first PiBot tops the month's new projects at 810 stars, with four established projects shipping releases in the past week.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</guid>
+</item>
+<item>
 <title>OpenBMB MiniCPM5-15B-A2.5B tops small open-weight models on AI index</title>
 <link>https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</link>
 <description>OpenBMB new 15B-total, 2.5B-active MoE scores 11 on Artificial Analysis Intelligence Index, the top mark in its weight class, built for on-device use at up to 52 tokens per second on high-end phones.</description>
@@ -278,13 +285,6 @@
 <description>Three local-model releases in 48 hours squeeze agentic coding onto ordinary hardware: PrismML's ternary Bonsai 2.5 27B running in 5.9 GB, Inkling 2 Mini's looped 26.4B, and Tencent's self-contained 4B vision model for Apple Silicon, plus a new buying guide for local inference machines.</description>
 <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://ericrkern.com/writing/the-agent-fits-in-six-gigabytes</guid>
-</item>
-<item>
-<title>PrismML Ternary Bonsai 2.5 27B: 27B-class agent model in a 5.9 GB GGUF</title>
-<link>https://www.explainx.ai/blog/prismml-ternary-bonsai-2-5-27b-agentic-coding-5-9gb-november-2026</link>
-<description>PrismML's Nov 24 ternary update to its 27B Bonsai model keeps the 5.9 GB GGUF footprint while tightening multi-step tool use, with vendor-reported agentic scores near full-precision Qwen3.8-27B.</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.explainx.ai/blog/prismml-ternary-bonsai-2-5-27b-agentic-coding-5-9gb-november-2026</guid>
 </item>
 </channel>
 </rss>
