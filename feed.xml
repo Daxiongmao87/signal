@@ -56,6 +56,13 @@
 <guid isPermaLink="true">https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html</guid>
 </item>
 <item>
+<title>Vercel AI SDK 7.1 adds mid-run agent steering and five new coding-harness adapters</title>
+<link>https://aicoder.com/news/news-20261204-vercel-ai-sdk-7-1-steering-harness-adapters-code-mode-tool-search</link>
+<description>Vercel's AI SDK 7.1 adds mid-run steering and queuing for long-running agents, harness adapters for Cline, Cursor, Copilot, Grok Build and fx, and sandboxed QuickJS code mode for tool orchestration.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aicoder.com/news/news-20261204-vercel-ai-sdk-7-1-steering-harness-adapters-code-mode-tool-search</guid>
+</item>
+<item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
@@ -182,6 +189,13 @@
 <guid isPermaLink="true">https://goombastomp.com/wow-forever-vs-classic-what-is-actually-new/</guid>
 </item>
 <item>
+<title>Termux now ships llama.cpp v1.0.0 as a package, turning a phone into a local LLM server</title>
+<link>https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</link>
+<description>Termux's package repo now carries llama.cpp v1.0.0 with Vulkan and OpenCL backends, so a phone can serve a small GGUF model over a local API with one install command.</description>
+<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</guid>
+</item>
+<item>
 <title>AI harnesses radar, 26 Nov 2026: agy-fast leads 8 new projects</title>
 <link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</link>
 <description>Weekly roundup of new agent harnesses: the most-starred newcomer is a non-invasive MCP accelerator for Google Antigravity claiming a third fewer LLM turns, plus four established projects shipping releases.</description>
@@ -271,20 +285,6 @@
 <description>llama.cpp's new prerelease lets the quantizer aim for a target GGUF file size or average bits-per-weight instead of a fixed preset.</description>
 <pubDate>Tue, 24 Nov 2026 02:38:41 +0000</pubDate>
 <guid isPermaLink="true">https://ingoampt.com/llama-cpp-b12669-custom-gguf-size-targets/</guid>
-</item>
-<item>
-<title>WoW Forever News: Blizzard Addresses Lockbox Exploit, Uldaman Loot Removed, New Mounts, and More!</title>
-<link>http://mobalytics.gg/wow-forever/news/wow-forever-news-blizzard-addresses-lockbox-exploit-uldaman-loot-removed-new-mounts-and-more</link>
-<description>Blizzard issues an emergency lockbox fix, a Uldaman loot change strands a leveling weapon, and the roundup covers new mounts, PvP guides, and a 200-dwarf march on Orgrimmar.</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">http://mobalytics.gg/wow-forever/news/wow-forever-news-blizzard-addresses-lockbox-exploit-uldaman-loot-removed-new-mounts-and-more</guid>
-</item>
-<item>
-<title>The Agent Fits in Six Gigabytes</title>
-<link>https://ericrkern.com/writing/the-agent-fits-in-six-gigabytes</link>
-<description>Three local-model releases in 48 hours squeeze agentic coding onto ordinary hardware: PrismML's ternary Bonsai 2.5 27B running in 5.9 GB, Inkling 2 Mini's looped 26.4B, and Tencent's self-contained 4B vision model for Apple Silicon, plus a new buying guide for local inference machines.</description>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://ericrkern.com/writing/the-agent-fits-in-six-gigabytes</guid>
 </item>
 </channel>
 </rss>
