@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
 </item>
 <item>
+<title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
+<link>https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</link>
+<description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
+<pubDate>Thu, 03 Dec 2026 13:38:02 +0000</pubDate>
+<guid isPermaLink="true">https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</guid>
+</item>
+<item>
 <title>AI harnesses radar, 3 Dec 2026: PiBot leads 8 new projects</title>
 <link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</link>
 <description>Weekly roundup of new coding-agent harnesses: local-first PiBot tops the month's new projects at 810 stars, with four established projects shipping releases in the past week.</description>
@@ -278,13 +285,6 @@
 <description>An automated tuning run on a single RTX PRO 6000 lifts Inkling 2 Mini decode from 136 to 190.6 tok/s with vLLM nightly and DSpark speculative decoding, with greedy outputs byte-identical to the baseline.</description>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.sauce.ai/news/read/8211779</guid>
-</item>
-<item>
-<title>llama.cpp b12669: Custom GGUF File Size and Quantization</title>
-<link>https://ingoampt.com/llama-cpp-b12669-custom-gguf-size-targets/</link>
-<description>llama.cpp's new prerelease lets the quantizer aim for a target GGUF file size or average bits-per-weight instead of a fixed preset.</description>
-<pubDate>Tue, 24 Nov 2026 02:38:41 +0000</pubDate>
-<guid isPermaLink="true">https://ingoampt.com/llama-cpp-b12669-custom-gguf-size-targets/</guid>
 </item>
 </channel>
 </rss>
