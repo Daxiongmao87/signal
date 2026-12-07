@@ -91,6 +91,13 @@
 <guid isPermaLink="true">https://www.harness.io/blog/shipped-in-november-2026</guid>
 </item>
 <item>
+<title>Ember Early Access 0.6.5</title>
+<link>https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</link>
+<description>Foundry's Ember RPG adds the Horror Rising main quest to Chapter 4, with new quests and events in the mist-laden Barrows.</description>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</guid>
+</item>
+<item>
 <title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
 <link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
 <description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
@@ -278,13 +285,6 @@
 <description>Pydantic launched Pax on Nov 25, a terminal coding assistant on a reusable harness SDK that separates model choice from execution, positioning it against Codex and Claude Code.</description>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.xbstack.com/en/ai/tools-lab/pydantic-pax-coding-agent-harness/</guid>
-</item>
-<item>
-<title>llm.asm: Qwen3-0.6B inference in 14 KB of pure assembly, plus a bootable 24 KB OS</title>
-<link>https://techmeasured.com/repos/llm-asm-qwen3-chatbot-in-14kb-of-assembly-boots-as-its-own-os-what-the-claims-mean</link>
-<description>A new MIT-licensed project runs Qwen3-0.6B from hand-written x86-64 assembly with no C library or runtime, and boots the same model as its own tiny OS; the writeup checks the speed claims against llama.cpp on one machine.</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://techmeasured.com/repos/llm-asm-qwen3-chatbot-in-14kb-of-assembly-boots-as-its-own-os-what-the-claims-mean</guid>
 </item>
 </channel>
 </rss>
