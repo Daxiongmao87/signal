@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 04:11:32 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Open Source AI Model Releases December 2026</title>
+<link>https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</link>
+<description>Qwen4-35B-A3B leads the December open-weight releases: a multimodal MoE with 3B active parameters, a 1M-token context, and day-0 GGUF and Ollama support.</description>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</guid>
+</item>
 <item>
 <title>WoW Forever Patch Notes: Blizzard Nerfs Every Hunter Spec</title>
 <link>https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</link>
@@ -278,13 +285,6 @@
 <description>A November 26 roundup of managed fine-tuning options — Together, Fireworks, Tinker and bring-your-own-loop APIs — plus the news that OpenAI ends new self-serve fine-tuning jobs on December 15, 2026.</description>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://agentpedia.codes/blog/best-fine-tuning-post-training-platforms-2026</guid>
-</item>
-<item>
-<title>Pax: the Pydantic AI coding agent for your terminal</title>
-<link>https://pydantic.dev/articles/pax-harness-beta</link>
-<description>Pydantic ships Pax, a plugin-based terminal coding agent built on its Harness SDK, as the Harness heads toward a 1.0 release.</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pydantic.dev/articles/pax-harness-beta</guid>
 </item>
 </channel>
 </rss>
