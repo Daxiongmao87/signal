@@ -161,6 +161,13 @@
 <guid isPermaLink="true">https://www.aistackcurrent.com/ai-engineering/coding-agent-harness-and-repository-engineering/</guid>
 </item>
 <item>
+<title>Hugging Face publishes harness adapters to specialize open models for agent runtimes</title>
+<link>https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</link>
+<description>Hugging Face releases RL-trained LoRA adapters that tune a frozen Qwen3.8-27B for the Pi, OpenCode, and Hermes Agent coding harnesses, with GGUF builds and a reproducible training recipe.</description>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</guid>
+</item>
+<item>
 <title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
 <link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
 <description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
@@ -278,13 +285,6 @@
 <description>A deep dive into Thinking Machines' looped-transformer release, tracing how 48 layer applications per token and NVFP4 weights stack up against Qwen3.8-27B on local hardware.</description>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">http://local-ai-zone.github.io/blog/inkling-2-mini-looped-transformer-deep-dive.html</guid>
-</item>
-<item>
-<title>Best Fine-Tuning Platforms 2026: Together, Fireworks, Tinker</title>
-<link>https://agentpedia.codes/blog/best-fine-tuning-post-training-platforms-2026</link>
-<description>A November 26 roundup of managed fine-tuning options — Together, Fireworks, Tinker and bring-your-own-loop APIs — plus the news that OpenAI ends new self-serve fine-tuning jobs on December 15, 2026.</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://agentpedia.codes/blog/best-fine-tuning-post-training-platforms-2026</guid>
 </item>
 </channel>
 </rss>
