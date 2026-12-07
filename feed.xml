@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
 </item>
 <item>
+<title>Autonomous releases Harness, an open app for coding agents</title>
+<link>https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</link>
+<description>Autonomous's free, open-source Harness app runs Claude Code, Codex, Cursor and other coding agents side by side across a laptop, home server or GPU box, with a daemon keeping them alive in tmux.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</guid>
+</item>
+<item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
 <link>https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</link>
 <description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
@@ -278,13 +285,6 @@
 <description>Pydantic ships Pax, a plugin-based terminal coding agent built on its Harness SDK, as the Harness heads toward a 1.0 release.</description>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pydantic.dev/articles/pax-harness-beta</guid>
-</item>
-<item>
-<title>A Local LLM That Fits in 3 QR Codes: llm.asm</title>
-<link>https://medium.com/@iamsupcat/a-local-llm-that-fits-in-3-qr-codes-llm-asm-4a0dd279aa48</link>
-<description>A pure x86-64 assembly inference engine that runs Qwen3-0.6B from a 14KB binary, measured 18-36% faster than llama.cpp on CPU, with a 24KB bootable OS that chats straight after power-on.</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://medium.com/@iamsupcat/a-local-llm-that-fits-in-3-qr-codes-llm-asm-4a0dd279aa48</guid>
 </item>
 </channel>
 </rss>
