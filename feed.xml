@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 04:11:32 +0000</lastBuildDate>
+<item>
+<title>WoW Forever Patch Notes: Blizzard Nerfs Every Hunter Spec</title>
+<link>https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</link>
+<description>Blizzard's December 4 hotfix cuts every Hunter spec's damage — Arcane Shot down about 30%, Hunter's Mark trimmed 37% — days after a health boost for all characters.</description>
+<pubDate>Sat, 05 Dec 2026 04:11:32 +0000</pubDate>
+<guid isPermaLink="true">https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</guid>
+</item>
 <item>
 <title>A 16-Million-Parameter LLM That Runs on a 1998 Pentium MMX — and Actually Holds a Conversation</title>
 <link>https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</link>
@@ -278,13 +285,6 @@
 <description>A new MIT-licensed project runs Qwen3-0.6B from hand-written x86-64 assembly with no C library or runtime, and boots the same model as its own tiny OS; the writeup checks the speed claims against llama.cpp on one machine.</description>
 <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://techmeasured.com/repos/llm-asm-qwen3-chatbot-in-14kb-of-assembly-boots-as-its-own-os-what-the-claims-mean</guid>
-</item>
-<item>
-<title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
-<link>https://www.sauce.ai/news/read/8211779</link>
-<description>An automated tuning run on a single RTX PRO 6000 lifts Inkling 2 Mini decode from 136 to 190.6 tok/s with vLLM nightly and DSpark speculative decoding, with greedy outputs byte-identical to the baseline.</description>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.sauce.ai/news/read/8211779</guid>
 </item>
 </channel>
 </rss>
