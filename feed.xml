@@ -5,7 +5,21 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>ConeML: from-scratch small models built by one person, benchmarked on a CPU</title>
+<link>https://www.bigiron.cc/guides/coneml-from-scratch-small-language-models-tested-on-a-cpu</link>
+<description>One builder trained tiny language models from scratch on a single GPU and ships them as GGUF files; on a CPU-only box the 1.2B MoE hit 46 tokens/s, outpacing Llama, Gemma, Qwen and SmolLM2 peers.</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.bigiron.cc/guides/coneml-from-scratch-small-language-models-tested-on-a-cpu</guid>
+</item>
+<item>
+<title>Microsoft Freehand: open-source coding agent with a minimal harness</title>
+<link>https://aitrotools.com/microsoft-research-freehand-open-source-ai-coding-agent/</link>
+<description>Microsoft Research released Freehand, an experimental open-source coding-agent harness that gives the model just a Bash tool and a self-managed context file, and claims top scores at the lowest cost across its own benchmarks.</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aitrotools.com/microsoft-research-freehand-open-source-ai-coding-agent/</guid>
+</item>
 <item>
 <title>Open Source AI Model Releases December 2026</title>
 <link>https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</link>
@@ -259,32 +273,18 @@
 <guid isPermaLink="true">https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</guid>
 </item>
 <item>
+<title>llama.cpp 1.1: size-targeted GGUF quantization</title>
+<link>https://polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</link>
+<description>llama.cpp 1.1 lets you set a target file size or bits-per-weight budget and picks the quant mix itself, winning on KL divergence in 195 of 238 tests against preset quants.</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</guid>
+</item>
+<item>
 <title>AI harnesses radar, 26 Nov 2026: agy-fast leads 8 new projects</title>
 <link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</link>
 <description>Weekly roundup of new agent harnesses: the most-starred newcomer is a non-invasive MCP accelerator for Google Antigravity claiming a third fewer LLM turns, plus four established projects shipping releases.</description>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</guid>
-</item>
-<item>
-<title>openset-llm: 27B LLM on CPU, 8 GB RAM, 17-20 tok/s</title>
-<link>https://explainx.ai/blog/openset-llm-27b-model-cpu-only-8gb-ram-17-20-tokens-per-second-avx512-github-2026</link>
-<description>A new MIT-licensed inference engine runs PrismML's ternary 27B model on a CPU-only 8 GB machine at 17-20 tokens per second, built as patches on a llama.cpp fork.</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://explainx.ai/blog/openset-llm-27b-model-cpu-only-8gb-ram-17-20-tokens-per-second-avx512-github-2026</guid>
-</item>
-<item>
-<title>Foundry VTT 14.371: security-focused stable release ahead of Version 15</title>
-<link>https://foundryvtt.com/releases/14.371</link>
-<description>Foundry's last Version 14 stable update fixes a batch of vulnerabilities found through AI-assisted security research, bumps Electron to 45.3.4 and Node.js to 24.22.3/26.13.1, and adds Apple Silicon performance work plus Region and VFX improvements before development moves to Version 15.</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://foundryvtt.com/releases/14.371</guid>
-</item>
-<item>
-<title>New CPU-only inference engine openset-llm runs a 27B model at 17-20 tok/s on 8 GB RAM</title>
-<link>https://newruntime.com/posts/new-cpu-only-inference-engine-openset-llm-runs-dac453/</link>
-<description>Open Set Labs' new CPU-only engine runs PrismML's ternary 27B Bonsai-2 model at 17-20 tokens/s in 8 GB of system RAM with no GPU, built on a llama.cpp fork with an OpenAI-compatible API.</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://newruntime.com/posts/new-cpu-only-inference-engine-openset-llm-runs-dac453/</guid>
 </item>
 </channel>
 </rss>
