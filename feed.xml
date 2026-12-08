@@ -245,13 +245,6 @@
 <guid isPermaLink="true">https://www.cihangirbozdogan.com/tools</guid>
 </item>
 <item>
-<title>llama.cpp now picks its own GGUF quant mix. Here's how well that works</title>
-<link>https://tokenstrom.com/posts/llama-cpp-now-picks-its-own-gguf-quant-mix-here-s-how-well-that-works/</link>
-<description>llama.cpp can now choose a per-tensor GGUF quant mix from a target file size or bits-per-weight, and early measurements show it beating the stock presets on most models tested.</description>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://tokenstrom.com/posts/llama-cpp-now-picks-its-own-gguf-quant-mix-here-s-how-well-that-works/</guid>
-</item>
-<item>
 <title>llama.cpp 1.1: size-targeted GGUF quantization</title>
 <link>https://www.polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</link>
 <description>llama.cpp 1.1.0 lets you set a target file size or bits-per-weight budget and have the quantizer pick the best per-tensor format mix, so a model can be sized to the exact VRAM you have instead of the nearest preset.</description>
@@ -285,6 +278,13 @@
 <description>Termux's package repo now carries llama.cpp v1.0.0 with Vulkan and OpenCL backends, so a phone can serve a small GGUF model over a local API with one install command.</description>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</guid>
+</item>
+<item>
+<title>AI harnesses radar, 26 Nov 2026: agy-fast leads 8 new projects</title>
+<link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</link>
+<description>Weekly roundup of new agent harnesses: the most-starred newcomer is a non-invasive MCP accelerator for Google Antigravity claiming a third fewer LLM turns, plus four established projects shipping releases.</description>
+<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-11-26/</guid>
 </item>
 </channel>
 </rss>
