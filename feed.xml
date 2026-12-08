@@ -210,6 +210,13 @@
 <guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
 </item>
 <item>
+<title>agentic-coding-harness 0.41.0 lands on PyPI</title>
+<link>https://pypi.org/project/agentic-coding-harness/0.41.0/</link>
+<description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
+</item>
+<item>
 <title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
 <link>https://www.cihangirbozdogan.com/tools</link>
 <description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
@@ -278,13 +285,6 @@
 <description>Open Set Labs' new CPU-only engine runs PrismML's ternary 27B Bonsai-2 model at 17-20 tokens/s in 8 GB of system RAM with no GPU, built on a llama.cpp fork with an OpenAI-compatible API.</description>
 <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://newruntime.com/posts/new-cpu-only-inference-engine-openset-llm-runs-dac453/</guid>
-</item>
-<item>
-<title>Inkling 2 Mini: A 26B Looped MoE That Runs on a Laptop — Side-by-Side with Qwen3.8-27B</title>
-<link>http://local-ai-zone.github.io/blog/inkling-2-mini-looped-transformer-deep-dive.html</link>
-<description>A deep dive into Thinking Machines' looped-transformer release, tracing how 48 layer applications per token and NVFP4 weights stack up against Qwen3.8-27B on local hardware.</description>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">http://local-ai-zone.github.io/blog/inkling-2-mini-looped-transformer-deep-dive.html</guid>
 </item>
 </channel>
 </rss>
