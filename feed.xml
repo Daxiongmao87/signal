@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</guid>
 </item>
 <item>
+<title>Foundry VTT module updates and new releases heading into December</title>
+<link>https://www.patreon.com/Ctrl_Alt_Defeat/posts/module-updates-177451773</link>
+<description>November roundup of Foundry VTT module updates — Character &amp; Monster Importer, Animated Actor Voice HUD, Scene Transition Cinematic and BreakTime — plus new animated asset packs and battle maps.</description>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.patreon.com/Ctrl_Alt_Defeat/posts/module-updates-177451773</guid>
+</item>
+<item>
 <title>WoW Forever Patch Notes: Blizzard Nerfs Every Hunter Spec</title>
 <link>https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</link>
 <description>Blizzard's December 4 hotfix cuts every Hunter spec's damage — Arcane Shot down about 30%, Hunter's Mark trimmed 37% — days after a health boost for all characters.</description>
@@ -278,13 +285,6 @@
 <description>A side-by-side of Forever against Classic covering the nine new dungeons, Legacy Points, campsites, and what stayed at level 60.</description>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://goombastomp.com/wow-forever-vs-classic-what-is-actually-new/</guid>
-</item>
-<item>
-<title>Termux now ships llama.cpp v1.0.0 as a package, turning a phone into a local LLM server</title>
-<link>https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</link>
-<description>Termux's package repo now carries llama.cpp v1.0.0 with Vulkan and OpenCL backends, so a phone can serve a small GGUF model over a local API with one install command.</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.topophones.com/a/termux-llama-cpp-on-android-what-vdf-reports.html</guid>
 </item>
 </channel>
 </rss>
