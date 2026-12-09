@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 02:05:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 22:56:59 +0000</lastBuildDate>
+<item>
+<title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
+<link>https://github.com/townsendmerino/goinfer</link>
+<description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
+<pubDate>Wed, 09 Dec 2026 22:56:59 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/townsendmerino/goinfer</guid>
+</item>
 <item>
 <title>Vibe Assembly 2.7.0: pure-Rust multi-agent coding workspace</title>
 <link>https://github.com/ChukarAI/Vibe_Assembly</link>
@@ -40,6 +47,13 @@
 <description>HAR runs each coding agent in its own isolated worktree with deterministic checks and verifiable proof, and the 2.x line now records every verification as a git-backed proof plus OpenTelemetry traces.</description>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/os-factory/har</guid>
+</item>
+<item>
+<title>How to Run a Local LLM on Android: 3 Free Ways (2026)</title>
+<link>https://siftedtechblog.com/article/run-local-llm-android</link>
+<description>A current rundown of on-phone inference covering PocketPal AI v1.25.1, Google AI Edge Gallery, and Ollama 0.40.21 running inside Termux with small Q4 models.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://siftedtechblog.com/article/run-local-llm-android</guid>
 </item>
 <item>
 <title>Locian v1.1.0 brings offline LLM support to Android devices</title>
@@ -271,20 +285,6 @@
 <description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://techbytes.app/posts/building-my-ai-harness-in-2026/</guid>
-</item>
-<item>
-<title>LM Studio vs Ollama vs llama.cpp: Tested on a 12GB GPU</title>
-<link>https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</link>
-<description>On a 12 GB RTX 5070 the three servers start far apart on defaults, then all land near 45 tokens per second once full GPU offload is set and LM Studio speculative decoding is switched off.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</guid>
-</item>
-<item>
-<title>AgentMon Live: Open-Source AI Agent Verification for Claude Code</title>
-<link>https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</link>
-<description>Codenotary free, open-source AgentMon Live watches Claude Code sessions in real time and will not sign off on a task until a recorded fact-check confirms the work actually finished.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</guid>
 </item>
 </channel>
 </rss>
