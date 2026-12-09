@@ -14,13 +14,6 @@
 <guid isPermaLink="true">https://github.com/ChukarAI/Vibe_Assembly</guid>
 </item>
 <item>
-<title>VTT Studio: animated water now flows along battlemap waterways</title>
-<link>https://vtt.npc-forge.com/studio/updates.html</link>
-<description>NPC Forge's VTT Studio adds continuously animated rivers and streams that follow the curved channel centreline in both the 2D canvas and the 3D preview.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://vtt.npc-forge.com/studio/updates.html</guid>
-</item>
-<item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
 <description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
@@ -131,13 +124,6 @@
 <description>Alibaba’s first open Qwen4 model: 35B total with only 3B active per token, Apache 2.0, and a native million-token context, runnable locally at 4-bit.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
-</item>
-<item>
-<title>MiniCPM5-15B-A2.5B: first on-device model to reach gold-medal level at both the IMO and CMO</title>
-<link>https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</link>
-<description>ModelBest and OpenBMB open-sourced a 15B MoE built for on-device agents, activating only 2.5B parameters per token and decoding at 52 tokens per second on an iPhone 18 Pro Max.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</guid>
 </item>
 <item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
@@ -285,6 +271,20 @@
 <description>Pydantic's new terminal agent Pax (0.77.0, Nov 28) runs on its modular Harness SDK — file and shell tools, memory, subagents and model fallback as swappable capability modules — and topped its own Harness-Bench SWE81 comparison.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
+</item>
+<item>
+<title>Inkling 2 Mini: Looped Transformers, Local Reasoning, Real Costs</title>
+<link>https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</link>
+<description>Thinking Machines' 26.4B looped-transformer model re-runs its middle layers three times per token, packing a 20 GB open-weights checkpoint that runs offline on a 32 GB laptop.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
+</item>
+<item>
+<title>agentic-coding-harness 0.41.0 lands on PyPI</title>
+<link>https://pypi.org/project/agentic-coding-harness/0.41.0/</link>
+<description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
 </item>
 </channel>
 </rss>
