@@ -126,6 +126,13 @@
 <guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
 </item>
 <item>
+<title>MiniCPM5-15B-A2.5B: on-device model claims gold-medal math at both IMO and CMO</title>
+<link>https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</link>
+<description>ModelBest and OpenBMB open-sourced a 15B MoE (2.5B active per token) built for on-device agents, claiming gold-medal-level results on both the IMO and CMO math olympiads, with day-one llama.cpp and Ollama support.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</guid>
+</item>
+<item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
 <link>https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</link>
 <description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines' 26.4B looped-transformer model re-runs its middle layers three times per token, packing a 20 GB open-weights checkpoint that runs offline on a 32 GB laptop.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
-</item>
-<item>
-<title>agentic-coding-harness 0.41.0 lands on PyPI</title>
-<link>https://pypi.org/project/agentic-coding-harness/0.41.0/</link>
-<description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
 </item>
 </channel>
 </rss>
