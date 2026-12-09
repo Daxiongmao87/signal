@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 02:05:13 +0000</lastBuildDate>
+<item>
+<title>Vibe Assembly 2.7.0: pure-Rust multi-agent coding workspace</title>
+<link>https://github.com/ChukarAI/Vibe_Assembly</link>
+<description>Zero-cost, pure-Rust multi-agent coding harness with hash-anchored patches, local inference routing and a deterministic anti-slop review gate; v2.7.0 hardens it for production use.</description>
+<pubDate>Wed, 09 Dec 2026 02:05:13 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/ChukarAI/Vibe_Assembly</guid>
+</item>
 <item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
@@ -47,6 +54,13 @@
 <description>CodeRabbit's v2 review harness adds Investigate and Reconcile stages plus Lean and TLA+ formal-methods checks to its agentic code-review pipeline.</description>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://futurumgroup.com/insights/coderabbit-v2-the-governance-layer-agentic-code-has-been-waiting-for/</guid>
+</item>
+<item>
+<title>opencode runs natively on Android via Termux</title>
+<link>https://github.com/bd-loser/opencode-bionic</link>
+<description>Native Bionic build of the opencode coding agent for Termux — no proot, no root — installable from a signed apt repo with stable, v1 and dev channels.</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/bd-loser/opencode-bionic</guid>
 </item>
 <item>
 <title>Open Source AI Model Releases December 2026</title>
@@ -103,6 +117,13 @@
 <description>Autonomous's free, open-source Harness app runs Claude Code, Codex, Cursor and other coding agents side by side across a laptop, home server or GPU box, with a daemon keeping them alive in tmux.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</guid>
+</item>
+<item>
+<title>Qwen4-35B-A3B: open-weights MoE with a native 1M-token context</title>
+<link>https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</link>
+<description>Alibaba’s first open Qwen4 model: 35B total with only 3B active per token, Apache 2.0, and a native million-token context, runnable locally at 4-bit.</description>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
 </item>
 <item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
@@ -264,27 +285,6 @@
 <description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
-</item>
-<item>
-<title>Tools — trending GitHub repos for engineers (28 Nov 2026)</title>
-<link>https://www.cihangirbozdogan.com/tools</link>
-<description>Weekly roundup of trending agent and LLM tooling repos, with fresh releases including OpenCode 2.4.2, Pi 1.7.0, Codex CLI, and Ollama 0.40.19.</description>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.cihangirbozdogan.com/tools</guid>
-</item>
-<item>
-<title>llama.cpp 1.1: size-targeted GGUF quantization</title>
-<link>https://www.polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</link>
-<description>llama.cpp 1.1.0 lets you set a target file size or bits-per-weight budget and have the quantizer pick the best per-tensor format mix, so a model can be sized to the exact VRAM you have instead of the nearest preset.</description>
-<pubDate>Fri, 27 Nov 2026 08:25:39 +0000</pubDate>
-<guid isPermaLink="true">https://www.polderlabs.io/en/blog/llama-cpp-11-size-targeted-quantization-memory-budget/</guid>
-</item>
-<item>
-<title>What Is Inkling 2 Mini? The 20GB Local AI Model</title>
-<link>https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/</link>
-<description>Thinking Machines' Nov 20 open-weight release packs a 26.4B looped-transformer model into a ~20GB checkpoint aimed at 32GB Apple silicon laptops and DGX Spark boxes, with a 1M-token context window.</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/</guid>
 </item>
 </channel>
 </rss>
