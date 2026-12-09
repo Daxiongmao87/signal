@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://github.com/ChukarAI/Vibe_Assembly</guid>
 </item>
 <item>
+<title>Domyn Agents: a Open-Source Harness for Everyone, Including the Enterprise</title>
+<link>https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise</link>
+<description>Domyn open-sources its Apache-2.0 agent harness as a CLI tool and Python library, running each agent's tool calls in a per-conversation container sandbox, with top leaderboard scores at the lowest cost per trial.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise</guid>
+</item>
+<item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
 <description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
@@ -61,6 +68,13 @@
 <description>Native Bionic build of the opencode coding agent for Termux — no proot, no root — installable from a signed apt repo with stable, v1 and dev channels.</description>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/bd-loser/opencode-bionic</guid>
+</item>
+<item>
+<title>Hugging Face researchers release a roughly $10 coding-agent adapter recipe</title>
+<link>https://www.ai-primer.com/engineer/stories/coding-agent-harness-adapters</link>
+<description>Hugging Face's recipe trains a small LoRA adapter against a frozen model with reinforcement learning, cutting wasted reasoning tokens, and ships GGUF builds for six local coding harnesses.</description>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/coding-agent-harness-adapters</guid>
 </item>
 <item>
 <title>Open Source AI Model Releases December 2026</title>
@@ -271,20 +285,6 @@
 <description>Pydantic's new terminal agent Pax (0.77.0, Nov 28) runs on its modular Harness SDK — file and shell tools, memory, subagents and model fallback as swappable capability modules — and topped its own Harness-Bench SWE81 comparison.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.mlllm.io/articles/3940-pydantic-introduces-terminal-coding-agent-pax-and-pydantic-ai-harness-beta/</guid>
-</item>
-<item>
-<title>Inkling 2 Mini: Looped Transformers, Local Reasoning, Real Costs</title>
-<link>https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</link>
-<description>Thinking Machines' 26.4B looped-transformer model re-runs its middle layers three times per token, packing a 20 GB open-weights checkpoint that runs offline on a 32 GB laptop.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
-</item>
-<item>
-<title>agentic-coding-harness 0.41.0 lands on PyPI</title>
-<link>https://pypi.org/project/agentic-coding-harness/0.41.0/</link>
-<description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
 </item>
 </channel>
 </rss>
