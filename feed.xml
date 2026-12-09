@@ -147,13 +147,6 @@
 <guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
 </item>
 <item>
-<title>MiniCPM5-15B-A2.5B: on-device agentic model claims gold-medal math at both IMO and CMO</title>
-<link>https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</link>
-<description>ModelBest and OpenBMB open-source MiniCPM5-15B-A2.5B, a sparse on-device agentic model with only 2.5B active parameters that claims gold-medal results at both the IMO and CMO, decoding at 52 tokens per second on an iPhone 18 Pro Max.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</guid>
-</item>
-<item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
 <link>https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</link>
 <description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
@@ -285,6 +278,13 @@
 <description>On a 12 GB RTX 5070 the three servers start far apart on defaults, then all land near 45 tokens per second once full GPU offload is set and LM Studio speculative decoding is switched off.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</guid>
+</item>
+<item>
+<title>AgentMon Live: Open-Source AI Agent Verification for Claude Code</title>
+<link>https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</link>
+<description>Codenotary free, open-source AgentMon Live watches Claude Code sessions in real time and will not sign off on a task until a recorded fact-check confirms the work actually finished.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</guid>
 </item>
 </channel>
 </rss>
