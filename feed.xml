@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</guid>
 </item>
 <item>
+<title>HAR 2.6.0: open verification harness for agentic engineering</title>
+<link>https://github.com/os-factory/har</link>
+<description>HAR runs each coding agent in its own isolated worktree with deterministic checks and verifiable proof, and the 2.x line now records every verification as a git-backed proof plus OpenTelemetry traces.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/os-factory/har</guid>
+</item>
+<item>
 <title>Locian v1.1.0 brings offline LLM support to Android devices</title>
 <link>https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</link>
 <description>New open-source Android app runs quantized GGUF models fully offline through native llama.cpp bindings, with dynamic CPU dispatch and adaptive RAM management.</description>
@@ -278,13 +285,6 @@
 <description>Thinking Machines' Nov 20 open-weight release packs a 26.4B looped-transformer model into a ~20GB checkpoint aimed at 32GB Apple silicon laptops and DGX Spark boxes, with a 1M-token context window.</description>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://bitcoinfoundation.org/news/ai/what-is-inkling-2-mini-a-20gb-ai-model-built-for-local-use/</guid>
-</item>
-<item>
-<title>Small AI Models Give Banks a Way to Keep Sensitive Data In-House</title>
-<link>https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house/</link>
-<description>A week of small open-weight releases: Inkling 2 Mini, PrismML’s 5.9GB ternary Bonsai 2.5 27B, Sarvam-105B, and Baseten’s decision models, all pitched at running AI on local hardware instead of the cloud.</description>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.pymnts.com/news/artificial-intelligence/2026/small-ai-models-give-banks-a-way-to-keep-sensitive-data-in-house/</guid>
 </item>
 </channel>
 </rss>
