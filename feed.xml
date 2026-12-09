@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.toolai.io/info/nanbeige4-3-3b-brings-512k-context-to-8-gb-devices-check-three-settings-before-running-it</guid>
 </item>
 <item>
+<title>VTT Studio updates: DQ combat engine, battlemap VFX, and master-map navigation</title>
+<link>https://vtt.npc-forge.com/studio/updates.html</link>
+<description>NPC Forge VTT Studio ships a December 9 update bundle: a 360-spell DragonQuest combat engine, animated battlemap waterways, and master-map number detection for linking encounter maps.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://vtt.npc-forge.com/studio/updates.html</guid>
+</item>
+<item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
 <description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
@@ -278,13 +285,6 @@
 <description>On a 12 GB RTX 5070 the three servers start far apart on defaults, then all land near 45 tokens per second once full GPU offload is set and LM Studio speculative decoding is switched off.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://afrozahmad.com/blog/lm-studio-vs-ollama-vs-llama-cpp/</guid>
-</item>
-<item>
-<title>AgentMon Live: Open-Source AI Agent Verification for Claude Code</title>
-<link>https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</link>
-<description>Codenotary free, open-source AgentMon Live watches Claude Code sessions in real time and will not sign off on a task until a recorded fact-check confirms the work actually finished.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.efficientlyconnected.com/agentmon-live-ai-agent-verification-claude-code/</guid>
 </item>
 </channel>
 </rss>
