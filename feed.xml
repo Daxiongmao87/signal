@@ -91,13 +91,6 @@
 <guid isPermaLink="true">https://www.agensi.io/skills/reclaw-on-device-ai-assistant-for-android</guid>
 </item>
 <item>
-<title>MiniCPM5-15B-A2.5B: on-device agentic model claims gold-medal math at both IMO and CMO</title>
-<link>https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</link>
-<description>ModelBest and OpenBMB open-sourced MiniCPM5-15B-A2.5B, a 15B-parameter MoE with only 2.5B active per token, built as a native on-device agentic model that plugs into Codex, Claude Code and OpenCode and runs at 52 tokens/s on an iPhone 18 Pro Max.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</guid>
-</item>
-<item>
 <title>A 16-Million-Parameter LLM That Runs on a 1998 Pentium MMX — and Actually Holds a Conversation</title>
 <link>https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</link>
 <description>A 16-million-parameter character-level transformer that holds short conversations while running on a 1998 Pentium MMX at roughly 10 letters per second, with no GPU and about 11 MB of RAM.</description>
@@ -285,6 +278,13 @@
 <description>Thinking Machines' 26.4B looped-transformer model re-runs its middle layers three times per token, packing a 20 GB open-weights checkpoint that runs offline on a 32 GB laptop.</description>
 <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://nexus.tensorjetai.com/article/inkling-2-mini-looped-transformer-local-reasoning</guid>
+</item>
+<item>
+<title>agentic-coding-harness 0.41.0 lands on PyPI</title>
+<link>https://pypi.org/project/agentic-coding-harness/0.41.0/</link>
+<description>Python wrapper for the ach CLI that runs, watches, and meters coding agents from the terminal, installable with uvx or pip.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/agentic-coding-harness/0.41.0/</guid>
 </item>
 </channel>
 </rss>
