@@ -63,6 +63,13 @@
 <guid isPermaLink="true">https://github.com/opensetlabs/openset-llm</guid>
 </item>
 <item>
+<title>Running a 26B Model on a Laptop: Inkling 2 Mini</title>
+<link>https://www.hawiyat.org/blog/inkling-2-mini-local-hardware</link>
+<description>A local-hardware breakdown of Thinking Machines' 26B looped-transformer model: what it costs to run at 32K, 128K, and 1M context on a 32 GB laptop, and why the native NVFP4 weights hold up better than lossy GGUF conversions.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.hawiyat.org/blog/inkling-2-mini-local-hardware</guid>
+</item>
+<item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
 <description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
@@ -278,13 +285,6 @@
 <description>Foundry's Ember RPG adds the Horror Rising main quest to Chapter 4, with new quests and events in the mist-laden Barrows.</description>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</guid>
-</item>
-<item>
-<title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
-<link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
-<description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
-<pubDate>Tue, 01 Dec 2026 02:09:42 +0000</pubDate>
-<guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
 </item>
 </channel>
 </rss>
