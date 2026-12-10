@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://github.com/townsendmerino/goinfer</guid>
 </item>
 <item>
+<title>Nanbeige4.3-3B: a 3B looped-transformer agentic model with 512K context, now in GGUF</title>
+<link>https://huggingface.co/prithivMLmods/Nanbeige4.3-3B-GGUF</link>
+<description>Community GGUF release of a 3B looped-transformer model built for agentic work, with a 512K context window and a bundled draft model for lossless speculative decoding in llama.cpp.</description>
+<pubDate>Wed, 09 Dec 2026 20:53:29 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/prithivMLmods/Nanbeige4.3-3B-GGUF</guid>
+</item>
+<item>
 <title>Vibe Assembly 2.7.0: pure-Rust multi-agent coding workspace</title>
 <link>https://github.com/ChukarAI/Vibe_Assembly</link>
 <description>Zero-cost, pure-Rust multi-agent coding harness with hash-anchored patches, local inference routing and a deterministic anti-slop review gate; v2.7.0 hardens it for production use.</description>
@@ -278,13 +285,6 @@
 <description>OpenBMB's 15B MoE activates only 2.5B parameters per token with a 524K context, shipping in GGUF, MLX, GPTQ and LiteRT builds aimed at phones and single consumer GPUs.</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</guid>
-</item>
-<item>
-<title>Coding agent harness and repository engineering</title>
-<link>https://www.aistackcurrent.com/ai-engineering/coding-agent-harness-and-repository-engineering/</link>
-<description>Dec 1 harness roundup: AWS launches Ergo and an open Strands Rust harness, Claude Code 2.1.333 tightens multi-agent controls, and a study finds 54-93% of agent permission checkers misbehave.</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.aistackcurrent.com/ai-engineering/coding-agent-harness-and-repository-engineering/</guid>
 </item>
 </channel>
 </rss>
