@@ -56,13 +56,6 @@
 <guid isPermaLink="true">https://siftedtechblog.com/article/run-local-llm-android</guid>
 </item>
 <item>
-<title>Domyn Agents: open-source coding-agent harness with persistent memory and sub-agents</title>
-<link>https://www.domyn.com:443/blog/domyn-agents-open-source-harness-everyone-including-enterprise</link>
-<description>Domyn open-sourced the harness behind its platform as an Apache 2.0 CLI and Python library, with persistent memory, context compaction, skills, MCP tools and sub-agents, plus published Terminal-Bench and DeepSWE scores.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.domyn.com:443/blog/domyn-agents-open-source-harness-everyone-including-enterprise</guid>
-</item>
-<item>
 <title>Locian v1.1.0 brings offline LLM support to Android devices</title>
 <link>https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</link>
 <description>New open-source Android app runs quantized GGUF models fully offline through native llama.cpp bindings, with dynamic CPU dispatch and adaptive RAM management.</description>
@@ -166,13 +159,6 @@
 <description>Alibaba’s first open Qwen4 model: 35B total with only 3B active per token, Apache 2.0, and a native million-token context, runnable locally at 4-bit.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
-</item>
-<item>
-<title>MiniCPM5-15B-A2.5B: on-device agentic model claims gold-medal math at both the IMO and CMO</title>
-<link>https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</link>
-<description>ModelBest and OpenBMB's 15B-total / 2.5B-active MoE is built to run agents locally on phones and PCs, plugs into Codex, Claude Code and OpenCode, and hits 30 tokens/s on an iPhone 18 Pro Max in about 3 GB.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html</guid>
 </item>
 <item>
 <title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
@@ -285,6 +271,20 @@
 <description>Hugging Face releases RL-trained LoRA adapters that tune a frozen Qwen3.8-27B for the Pi, OpenCode, and Hermes Agent coding harnesses, with GGUF builds and a reproducible training recipe.</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</guid>
+</item>
+<item>
+<title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
+<link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
+<description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
+<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://innfactory.ai/en/ai-models/thinking-machines-inkling/</guid>
+</item>
+<item>
+<title>Building my AI harness in 2026</title>
+<link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
+<description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://techbytes.app/posts/building-my-ai-harness-in-2026/</guid>
 </item>
 </channel>
 </rss>
