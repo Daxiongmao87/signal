@@ -56,6 +56,20 @@
 <guid isPermaLink="true">https://siftedtechblog.com/article/run-local-llm-android</guid>
 </item>
 <item>
+<title>From waiting 15 minutes to 1: How to optimize your Snapdragon PC for AI</title>
+<link>https://www.digitaltrends.com/computing/how-to-optimizing-your-snapdragon-pc-for-ai/</link>
+<description>Ollama's Windows on Arm build ignores the Snapdragon Adreno GPU, so long-context answers crawl on CPU; switching to llama.cpp on the GPU cut first-answer time from about 15 minutes to roughly 1.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.digitaltrends.com/computing/how-to-optimizing-your-snapdragon-pc-for-ai/</guid>
+</item>
+<item>
+<title>Run Coding Agents on Android: Claude Code, Codex, Gemini CLI and More, From Your Phone</title>
+<link>https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</link>
+<description>Blorple 1.0.66 adds coding agents to its free open-source Android chat app, driving Claude Code, Codex, OpenCode and others from the phone while GGUF models keep running on-device through llama.cpp.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</guid>
+</item>
+<item>
 <title>Locian v1.1.0 brings offline LLM support to Android devices</title>
 <link>https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</link>
 <description>New open-source Android app runs quantized GGUF models fully offline through native llama.cpp bindings, with dynamic CPU dispatch and adaptive RAM management.</description>
@@ -271,20 +285,6 @@
 <description>Hugging Face releases RL-trained LoRA adapters that tune a frozen Qwen3.8-27B for the Pi, OpenCode, and Hermes Agent coding harnesses, with GGUF builds and a reproducible training recipe.</description>
 <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.infoq.com/news/2026/12/huggingface-harness-adapters/</guid>
-</item>
-<item>
-<title>Inkling 2 Small &amp; Mini: Open Weights by Thinking Machines</title>
-<link>https://innfactory.ai/en/ai-models/thinking-machines-inkling/</link>
-<description>Consolidated overview of Thinking Machines' open-weight Inkling 2 family: the 26.4B Mini that runs on a laptop with about 20 GB of memory, and the 594B Small for heavier agentic work, both Apache 2.0.</description>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://innfactory.ai/en/ai-models/thinking-machines-inkling/</guid>
-</item>
-<item>
-<title>Building my AI harness in 2026</title>
-<link>https://techbytes.app/posts/building-my-ai-harness-in-2026/</link>
-<description>Valentin Haudiquet's open-source Rust harness Rhema Code strips the coding-agent toolset down to a single bash call and handles context growth with progressive conversation blurring instead of summarization.</description>
-<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://techbytes.app/posts/building-my-ai-harness-in-2026/</guid>
 </item>
 </channel>
 </rss>
