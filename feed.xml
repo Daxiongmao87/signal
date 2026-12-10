@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://github.com/ChukarAI/Vibe_Assembly</guid>
 </item>
 <item>
+<title>World of Warcraft: Forever - Review</title>
+<link>https://www.maxi-geek.com/con/world-of-warcraft-forever-review</link>
+<description>A fresh review of Blizzard's Classic+ take on Azeroth, weighing the rebuilt classes, new dungeons, and Legacy system against the vanilla experience.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.maxi-geek.com/con/world-of-warcraft-forever-review</guid>
+</item>
+<item>
 <title>Domyn Agents: a Open-Source Harness for Everyone, Including the Enterprise</title>
 <link>https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise</link>
 <description>Domyn open-sources its Apache-2.0 agent harness as a CLI tool and Python library, running each agent's tool calls in a per-conversation container sandbox, with top leaderboard scores at the lowest cost per trial.</description>
@@ -278,13 +285,6 @@
 <description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
 <pubDate>Tue, 01 Dec 2026 02:09:42 +0000</pubDate>
 <guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
-</item>
-<item>
-<title>Google Antigravity introduces agentic workflows for coding</title>
-<link>https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</link>
-<description>Google's Antigravity gains Orchestrator, /swarm, and Remote Agents for long-horizon coding work, switching between Gemini 4 Carbon and Hydrogen models mid-task.</description>
-<pubDate>Tue, 01 Dec 2026 00:25:38 +0000</pubDate>
-<guid isPermaLink="true">https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</guid>
 </item>
 </channel>
 </rss>
