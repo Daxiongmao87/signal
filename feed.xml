@@ -252,13 +252,6 @@
 <guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/minicpm5-on-device-release</guid>
 </item>
 <item>
-<title>MiniCPM5 leads small active-parameter models on AI index</title>
-<link>https://magica.com/news/openbmb-minicpm5-open-weight-model-local-agents</link>
-<description>OpenBMB's MiniCPM5-15B-A2.5B tops the small active-parameter bracket on an independent index, with 2.77B active parameters per token and tool calling for local agents.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://magica.com/news/openbmb-minicpm5-open-weight-model-local-agents</guid>
-</item>
-<item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
@@ -280,11 +273,18 @@
 <guid isPermaLink="true">https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</guid>
 </item>
 <item>
-<title>WoW Forever vs Classic: All Changes From Classic Era</title>
-<link>https://mmonster.co/wow-forever/guides/articles/forever-vs-classic#classes</link>
-<description>A client-checked comparison of WoW Forever against Classic Era, covering the rebuilt talent trees, the Skyborne race, nine new dungeons, and the new Legacy system.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://mmonster.co/wow-forever/guides/articles/forever-vs-classic#classes</guid>
+<title>Ollama Runs on Android via Termux and PocketLLM Lite Loopback</title>
+<link>https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</link>
+<description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
+<pubDate>Tue, 01 Dec 2026 02:09:42 +0000</pubDate>
+<guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
+</item>
+<item>
+<title>Google Antigravity introduces agentic workflows for coding</title>
+<link>https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</link>
+<description>Google's Antigravity gains Orchestrator, /swarm, and Remote Agents for long-horizon coding work, switching between Gemini 4 Carbon and Hydrogen models mid-task.</description>
+<pubDate>Tue, 01 Dec 2026 00:25:38 +0000</pubDate>
+<guid isPermaLink="true">https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</guid>
 </item>
 </channel>
 </rss>
