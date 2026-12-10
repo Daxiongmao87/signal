@@ -252,6 +252,13 @@
 <guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/minicpm5-on-device-release</guid>
 </item>
 <item>
+<title>MiniCPM5 leads small active-parameter models on AI index</title>
+<link>https://magica.com/news/openbmb-minicpm5-open-weight-model-local-agents</link>
+<description>OpenBMB's new 15B MoE reasoning model activates only about 2.8B parameters per token, ships open weights with tool calling and a 524K context, and leads its small-model efficiency bracket.</description>
+<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://magica.com/news/openbmb-minicpm5-open-weight-model-local-agents</guid>
+</item>
+<item>
 <title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
 <link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
@@ -278,13 +285,6 @@
 <description>A maintainer's guide shows Ollama running inside Termux with PocketLLM Lite as the front end, keeping the server on loopback and recommending small Q4 models sized for phone RAM.</description>
 <pubDate>Tue, 01 Dec 2026 02:09:42 +0000</pubDate>
 <guid isPermaLink="true">https://www.clawdbytes.com/article/2026-12-01-ollama-on-android-without-a-desktop-termux-pocketllm-lite</guid>
-</item>
-<item>
-<title>Google Antigravity introduces agentic workflows for coding</title>
-<link>https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</link>
-<description>Google's Antigravity gains Orchestrator, /swarm, and Remote Agents for long-horizon coding work, switching between Gemini 4 Carbon and Hydrogen models mid-task.</description>
-<pubDate>Tue, 01 Dec 2026 00:25:38 +0000</pubDate>
-<guid isPermaLink="true">https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</guid>
 </item>
 </channel>
 </rss>
