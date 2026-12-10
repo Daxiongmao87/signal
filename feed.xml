@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 22:56:59 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>MiniCPM5-15B-A2.5B on an 8 GB CPU Box: Q3 vs Q4, Measured</title>
+<link>https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</link>
+<description>Measured guide to running MiniCPM5's 15B MoE on an 8 GB CPU-only box: the official Q3 file won't load in llama.cpp, while a community IQ3_XXS quant runs at 8.77 tok/s.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</guid>
+</item>
 <item>
 <title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
 <link>https://github.com/townsendmerino/goinfer</link>
@@ -278,13 +285,6 @@
 <description>Google's Antigravity gains Orchestrator, /swarm, and Remote Agents for long-horizon coding work, switching between Gemini 4 Carbon and Hydrogen models mid-task.</description>
 <pubDate>Tue, 01 Dec 2026 00:25:38 +0000</pubDate>
 <guid isPermaLink="true">https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</guid>
-</item>
-<item>
-<title>Zapier Opens Public Beta of Zaps Built and Maintained by AI Agents</title>
-<link>https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</link>
-<description>Zapier's public beta lets agents in Claude, ChatGPT and Cursor build, deploy and self-repair automated workflows on its platform, with MCP tool calls free through January 5.</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
 </item>
 </channel>
 </rss>
