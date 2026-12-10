@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://www.toolai.io/info/nanbeige4-3-3b-brings-512k-context-to-8-gb-devices-check-three-settings-before-running-it</guid>
 </item>
 <item>
+<title>openset-llm 0.3.8: CPU-only inference runs a 27B model at 17-20 tok/s on 8 GB RAM</title>
+<link>https://github.com/opensetlabs/openset-llm</link>
+<description>A CPU-only inference engine for PrismML's ternary Bonsai models adds 9B, 4B, and 2B options in 0.3.8, with the 27B model running at 17-20 tokens per second on an 8-core, 8 GB machine with no GPU.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/opensetlabs/openset-llm</guid>
+</item>
+<item>
 <title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
 <link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
 <description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
@@ -75,6 +82,13 @@
 <description>Blorple 1.0.66 adds coding agents to its free open-source Android chat app, driving Claude Code, Codex, OpenCode and others from the phone while GGUF models keep running on-device through llama.cpp.</description>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</guid>
+</item>
+<item>
+<title>Pi Harness puts the pi coding agent in a macOS desktop app</title>
+<link>https://github.com/yixin2021/pi-harness</link>
+<description>A native macOS harness for the pi coding agent adds chat, tool approvals, file diffs, and session history in one window, plus a phone browser client for the same sessions.</description>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/yixin2021/pi-harness</guid>
 </item>
 <item>
 <title>Locian v1.1.0 brings offline LLM support to Android devices</title>
@@ -271,20 +285,6 @@
 <description>Google's Antigravity gains Orchestrator, /swarm, and Remote Agents for long-horizon coding work, switching between Gemini 4 Carbon and Hydrogen models mid-task.</description>
 <pubDate>Tue, 01 Dec 2026 00:25:38 +0000</pubDate>
 <guid isPermaLink="true">https://grafy.ai/news/google-antigravity-introduces-agentic-workflows-for-coding</guid>
-</item>
-<item>
-<title>Zapier Opens Public Beta of Zaps Built and Maintained by AI Agents</title>
-<link>https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</link>
-<description>Zapier's public beta lets agents in Claude, ChatGPT and Cursor build, deploy and self-repair automated workflows on its platform, with MCP tool calls free through January 5.</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.morningstar.com/news/pr-newswire/20261201ny08419/zapier-opens-public-beta-of-zaps-built-and-maintained-by-ai-agents</guid>
-</item>
-<item>
-<title>MiniCPM5-15B-A2.5B Is Officially Here: OpenBMB's 15B MoE Model Targets On-Device Agents</title>
-<link>https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</link>
-<description>OpenBMB's 15B MoE activates only 2.5B parameters per token with a 524K context, shipping in GGUF, MLX, GPTQ and LiteRT builds aimed at phones and single consumer GPUs.</description>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pulse.ecneproject.com/articles/openbmb-s-minicpm5-15b-a2-5b-midtrain-checkpoint-leaks-and-it-fills-the-small-mo-cca354</guid>
 </item>
 </channel>
 </rss>
