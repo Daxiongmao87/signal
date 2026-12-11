@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 05:29:47 +0000</lastBuildDate>
+<item>
+<title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
+<link>https://github.com/DeVenLucaz/llamdrop</link>
+<description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
+<pubDate>Thu, 10 Dec 2026 05:29:47 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/DeVenLucaz/llamdrop</guid>
+</item>
 <item>
 <title>MiniCPM5-15B-A2.5B on an 8 GB CPU Box: Q3 vs Q4, Measured</title>
 <link>https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</link>
@@ -19,6 +26,13 @@
 <description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
 <pubDate>Wed, 09 Dec 2026 22:56:59 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/townsendmerino/goinfer</guid>
+</item>
+<item>
+<title>Ollama skips the Snapdragon X2 Elite GPU; llama.cpp cuts a 15-minute wait to about a minute</title>
+<link>https://thesunreport.com/article/from-waiting-15-minutes-to-1-how-to-optimize-your-snapdragon-pc-for-ai-560447/</link>
+<description>On a Snapdragon X2 Elite laptop, Ollama runs long-context questions on CPU only and takes nearly 15 minutes to start answering a 20-page contract; switching to llama.cpp puts the Adreno GPU to work and brings the wait to about a minute.</description>
+<pubDate>Wed, 09 Dec 2026 21:05:00 +0000</pubDate>
+<guid isPermaLink="true">https://thesunreport.com/article/from-waiting-15-minutes-to-1-how-to-optimize-your-snapdragon-pc-for-ai-560447/</guid>
 </item>
 <item>
 <title>Nanbeige4.3-3B: a 3B looped-transformer agentic model with 512K context, now in GGUF</title>
@@ -271,20 +285,6 @@
 <description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
 <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</guid>
-</item>
-<item>
-<title>Get Ship Done: Everything Harness Shipped in November 2026</title>
-<link>https://www.harness.io/blog/shipped-in-november-2026</link>
-<description>Harness's November changelog: 103 features in 30 days across its Cosmos coding agent, software delivery agent, and security testing agent, plus new model choices for Cosmos chat.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.harness.io/blog/shipped-in-november-2026</guid>
-</item>
-<item>
-<title>Ember Early Access 0.6.5</title>
-<link>https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</link>
-<description>Foundry's Ember RPG adds the Horror Rising main quest to Chapter 4, with new quests and events in the mist-laden Barrows.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.kickstarter.com/projects/foundryvtt/ember-rpg/posts/4876991</guid>
 </item>
 </channel>
 </rss>
