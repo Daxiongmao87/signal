@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</guid>
 </item>
 <item>
+<title>Goose on Android: Termux, Mobile Apps and Remote Access</title>
+<link>https://taku.ai/blog/goose-on-android</link>
+<description>As of Dec 10, goose's installer detects Termux and installs the musl portable build (no local inference or system keyring), while goose Mobile is archived and an official Android client is still only planned.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://taku.ai/blog/goose-on-android</guid>
+</item>
+<item>
 <title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
 <link>https://github.com/townsendmerino/goinfer</link>
 <description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
@@ -278,13 +285,6 @@
 <description>Weekly roundup of new coding-agent harnesses: local-first PiBot tops the month's new projects at 810 stars, with four established projects shipping releases in the past week.</description>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</guid>
-</item>
-<item>
-<title>OpenBMB MiniCPM5-15B-A2.5B tops small open-weight models on AI index</title>
-<link>https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</link>
-<description>OpenBMB new 15B-total, 2.5B-active MoE scores 11 on Artificial Analysis Intelligence Index, the top mark in its weight class, built for on-device use at up to 52 tokens per second on high-end phones.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</guid>
 </item>
 </channel>
 </rss>
