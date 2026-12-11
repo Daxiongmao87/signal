@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://taku.ai/blog/goose-on-android</guid>
 </item>
 <item>
+<title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
+<link>https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</link>
+<description>An agent-driven tuning sweep lifted Inkling 2 Mini single-user decode from 136 to 190.6 tok/s on one RTX PRO 6000 using vLLM nightly with DSpark speculative decoding.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</guid>
+</item>
+<item>
 <title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
 <link>https://github.com/townsendmerino/goinfer</link>
 <description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
@@ -278,13 +285,6 @@
 <description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
 <pubDate>Thu, 03 Dec 2026 13:38:02 +0000</pubDate>
 <guid isPermaLink="true">https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</guid>
-</item>
-<item>
-<title>AI harnesses radar, 3 Dec 2026: PiBot leads 8 new projects</title>
-<link>https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</link>
-<description>Weekly roundup of new coding-agent harnesses: local-first PiBot tops the month's new projects at 810 stars, with four established projects shipping releases in the past week.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://ramishaheen.cloud/knowledge-village/ai-harnesses/2026-12-03/</guid>
 </item>
 </channel>
 </rss>
