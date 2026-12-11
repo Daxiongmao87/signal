@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://github.com/DeVenLucaz/llamdrop</guid>
 </item>
 <item>
+<title>Zyphra's 8B Diffusion Model Hits 61.1% on SWE-bench</title>
+<link>https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</link>
+<description>Zyphra's 8.8B diffusion-based coding model scores 61.1% on SWE-bench Verified with up to 2x faster decoding, Apache 2.0 weights, day-one vLLM support, and GGUF builds (llama.cpp runs them autoregressively for now).</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</guid>
+</item>
+<item>
 <title>MiniCPM5-15B-A2.5B on an 8 GB CPU Box: Q3 vs Q4, Measured</title>
 <link>https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</link>
 <description>Measured guide to running MiniCPM5's 15B MoE on an 8 GB CPU-only box: the official Q3 file won't load in llama.cpp, while a community IQ3_XXS quant runs at 8.77 tok/s.</description>
@@ -89,6 +96,13 @@
 <description>Open-source inference engine tiers a model across GPU memory, system RAM and SSD with per-token prefetching, so a model too big for VRAM can still run on an everyday machine.</description>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://local-ai.net/news/magnitude-ssd-tiered-local-engine/</guid>
+</item>
+<item>
+<title>OMEGA X — Android Release 2.8</title>
+<link>https://huggingface.co/datasets/zkwr1081/omega-x-agents-release</link>
+<description>Android agent app update pairing a native UI with a Termux-local Python service, with chat against locally installed Ollama models or remote providers.</description>
+<pubDate>Tue, 08 Dec 2026 01:30:49 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/datasets/zkwr1081/omega-x-agents-release</guid>
 </item>
 <item>
 <title>Running a 26B Model on a Laptop: Inkling 2 Mini</title>
@@ -271,20 +285,6 @@
 <description>OpenBMB new 15B-total, 2.5B-active MoE scores 11 on Artificial Analysis Intelligence Index, the top mark in its weight class, built for on-device use at up to 52 tokens per second on high-end phones.</description>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://cryptobriefing.com/openbmb-minicpm5-15b-a2-5b-ai-index/</guid>
-</item>
-<item>
-<title>Ai2 Olmicro: Small Hybrid Models for Efficient Long-Context Inference</title>
-<link>https://www.nexusai-tech.com/ai-insights/ai2-olmicro-hybrid-small-models-local-deployment</link>
-<description>Ai2 releases Olmicro, five fully open hybrid models from 275M to 2.7B that mix recurrent Gated DeltaNet layers with attention, cutting context memory to about a fifth at 64K tokens for on-device inference.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.nexusai-tech.com/ai-insights/ai2-olmicro-hybrid-small-models-local-deployment</guid>
-</item>
-<item>
-<title>New WoW Forever class tuning revealed by Blizzard: Rogues, shadow priests, and shamans buffed</title>
-<link>https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html</link>
-<description>Blizzard buffs rogues, shadow priests and shamans while cutting hunter damage across all specs, with hotfixes landing today and December 7 ahead of the first raid on December 9.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.tweaktown.com/news/115110/new-wow-forever-class-tuning-revealed-by-blizzard-rogues-shadow-priests-and-shamans-buffed/index.html</guid>
 </item>
 </channel>
 </rss>
