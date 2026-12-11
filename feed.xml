@@ -77,6 +77,20 @@
 <guid isPermaLink="true">https://github.com/opensetlabs/openset-llm</guid>
 </item>
 <item>
+<title>Black Forest Labs releases FLUNG 8B, a flow-matching text model</title>
+<link>https://local-ai.net/news/flung-8b-black-forest-labs-flow-text/</link>
+<description>The FLUX lab's first language model drafts blocks of 128 tokens at once and refines them in parallel instead of writing one token at a time, released as a non-commercial research artifact.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://local-ai.net/news/flung-8b-black-forest-labs-flow-text/</guid>
+</item>
+<item>
+<title>Magnitude, a local engine that spreads models across VRAM, RAM and SSD, is maturing fast</title>
+<link>https://local-ai.net/news/magnitude-ssd-tiered-local-engine/</link>
+<description>Open-source inference engine tiers a model across GPU memory, system RAM and SSD with per-token prefetching, so a model too big for VRAM can still run on an everyday machine.</description>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://local-ai.net/news/magnitude-ssd-tiered-local-engine/</guid>
+</item>
+<item>
 <title>Running a 26B Model on a Laptop: Inkling 2 Mini</title>
 <link>https://www.hawiyat.org/blog/inkling-2-mini-local-hardware</link>
 <description>A local-hardware breakdown of Thinking Machines' 26B looped-transformer model: what it costs to run at 32K, 128K, and 1M context on a 32 GB laptop, and why the native NVFP4 weights hold up better than lossy GGUF conversions.</description>
@@ -271,20 +285,6 @@
 <description>Vercel's AI SDK 7.1 adds mid-run steering and queuing for long-running agents, harness adapters for Cline, Cursor, Copilot, Grok Build and fx, and sandboxed QuickJS code mode for tool orchestration.</description>
 <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aicoder.com/news/news-20261204-vercel-ai-sdk-7-1-steering-harness-adapters-code-mode-tool-search</guid>
-</item>
-<item>
-<title>OpenBMB releases MiniCPM5, a 15B MoE with 2.5B active parameters for on-device agents</title>
-<link>https://www.ai-primer.com/engineer/stories/minicpm5-on-device-release</link>
-<description>OpenBMB's MiniCPM5 is a 15B mixture-of-experts model with 2.5B active parameters, a 524K context window, and phone inference at 30 tokens/s in about 3 GB of memory.</description>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/minicpm5-on-device-release</guid>
-</item>
-<item>
-<title>Strata 0.2.24 Released: Run a 220B Model on One NVIDIA GPU</title>
-<link>https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</link>
-<description>Strata 0.2.24 spreads a 220B model across GPU, RAM and SSD so it runs on a single NVIDIA card, adding FP8 KV cache and a faster Radeon path, with quality caveats from the heavy compression.</description>
-<pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0224-released-run-a-220b-model-on-one-nvidia-gpu/</guid>
 </item>
 </channel>
 </rss>
