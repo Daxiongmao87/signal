@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</guid>
 </item>
 <item>
+<title>Bienenelfe-Mini: A Capable MoE for Research</title>
+<link>https://aleph-alpha.com/en/blog/bienenelfe-mini/</link>
+<description>Aleph Alpha releases Bienenelfe-Mini, an English-German reasoning MoE with 11.9B total and 0.65B active parameters, Apache 2.0 weights on Hugging Face including quantized GGUF builds and checkpoints from every training stage; positioned as a research model, not production.</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aleph-alpha.com/en/blog/bienenelfe-mini/</guid>
+</item>
+<item>
 <title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
 <link>https://github.com/DeVenLucaz/llamdrop</link>
 <description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
@@ -278,13 +285,6 @@
 <description>A current comparison of local fine-tuning tools tracking Unsloth's Dec 4 beta, PEFT v0.22.0 and Axolotl v0.21.1, with install paths for single-GPU LoRA and QLoRA work.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://thedailyrepo.com/problems/fine-tune-llm-locally/</guid>
-</item>
-<item>
-<title>Alibaba open-weights Qwen4-35B-A3B under Apache 2.0, a multimodal MoE with a million-token context</title>
-<link>https://local-ai.net/news/qwen4-35b-a3b-open-weights/</link>
-<description>Alibaba's first open Qwen4 model ships under Apache 2.0 with 3B active parameters and a 1M-token context; GGUF builds appeared the same day, but the 57B total footprint needs about 48GB at 4-bit.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
 </item>
 </channel>
 </rss>
