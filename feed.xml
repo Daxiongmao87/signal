@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 10 Dec 2026 05:29:47 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>The Harness Is the Product: Cloudflare, Salesforce and MiniMax Ship Agent Skills</title>
+<link>https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</link>
+<description>Roundup of new agent tooling: Cloudflare open-sources its internal security-audit skill for coding agents, Salesforce ships an official skills library, and MiniMax releases an MIT-licensed coding harness arguing the wrapper, not the model, sets task cost.</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</guid>
+</item>
 <item>
 <title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
 <link>https://github.com/DeVenLucaz/llamdrop</link>
@@ -278,13 +285,6 @@
 <description>Autonomous's free, open-source Harness app runs Claude Code, Codex, Cursor and other coding agents side by side across a laptop, home server or GPU box, with a daemon keeping them alive in tmux.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</guid>
-</item>
-<item>
-<title>Qwen4-35B-A3B: open-weights MoE with a native 1M-token context</title>
-<link>https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</link>
-<description>Alibaba’s first open Qwen4 model: 35B total with only 3B active per token, Apache 2.0, and a native million-token context, runnable locally at 4-bit.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
 </item>
 </channel>
 </rss>
