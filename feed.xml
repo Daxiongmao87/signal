@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:56:04 +0000</lastBuildDate>
+<item>
+<title>Hermux: Hermes Agent as a native Android app running in Termux</title>
+<link>https://github.com/omarqaterge/hermes-mobile-app</link>
+<description>MIT-licensed Android app that runs the open-source Hermes Agent on-device via Termux, with notifications, voice, and per-chat access levels; no root required.</description>
+<pubDate>Sat, 12 Dec 2026 00:56:04 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/omarqaterge/hermes-mobile-app</guid>
+</item>
 <item>
 <title>The Harness Is the Product: Cloudflare, Salesforce and MiniMax Ship Agent Skills</title>
 <link>https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</link>
@@ -278,13 +285,6 @@
 <description>Alibaba's first open Qwen4 model ships under Apache 2.0 with 3B active parameters and a 1M-token context; GGUF builds appeared the same day, but the 57B total footprint needs about 48GB at 4-bit.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://local-ai.net/news/qwen4-35b-a3b-open-weights/</guid>
-</item>
-<item>
-<title>Autonomous releases Harness, an open app for coding agents</title>
-<link>https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</link>
-<description>Autonomous's free, open-source Harness app runs Claude Code, Codex, Cursor and other coding agents side by side across a laptop, home server or GPU box, with a daemon keeping them alive in tmux.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.nands.ai/a/autonomous-releases-harness-open-app-for-coding-agents</guid>
 </item>
 </channel>
 </rss>
