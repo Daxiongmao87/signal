@@ -231,6 +231,13 @@
 <guid isPermaLink="true">https://codeguilds.com/github-copilot-fusion-launches-globally-following-hydrafusion-research-preview-to-redefine-ai-coding-agent-economics/</guid>
 </item>
 <item>
+<title>Basalt v0.7.0: a Blackwell-only local inference engine adds Qwen4-35B-A3B</title>
+<link>https://explainx.ai/blog/basalt-local-inference-engine-nvidia-blackwell-rtx-5090-qwen4-v0-7-0-december-2026</link>
+<description>Basalt's December 6 release serves local models from a single NVIDIA Blackwell GPU over OpenAI- and Anthropic-compatible APIs, with author-reported speed claims and no support for older GPUs.</description>
+<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://explainx.ai/blog/basalt-local-inference-engine-nvidia-blackwell-rtx-5090-qwen4-v0-7-0-december-2026</guid>
+</item>
+<item>
 <title>WoW Forever Patch Notes: Blizzard Nerfs Every Hunter Spec</title>
 <link>https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</link>
 <description>Blizzard's December 4 hotfix cuts every Hunter spec's damage — Arcane Shot down about 30%, Hunter's Mark trimmed 37% — days after a health boost for all characters.</description>
@@ -278,13 +285,6 @@
 <description>Alibaba’s first open Qwen4 model: 35B total with only 3B active per token, Apache 2.0, and a native million-token context, runnable locally at 4-bit.</description>
 <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://blog.wentuo.ai/en/qwen4-35b-a3b-release-1m-context-local-inference-en.html</guid>
-</item>
-<item>
-<title>OpenBMB's MiniCPM5 tops all open models running under 4B active parameters</title>
-<link>https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</link>
-<description>OpenBMB's 15B sparse MoE activates only about 2.5B parameters per token, leads Artificial Analysis's sub-4B-active class, and ships GGUF, MLX, GPTQ and LiteRT builds for local runtimes.</description>
-<pubDate>Thu, 03 Dec 2026 13:38:02 +0000</pubDate>
-<guid isPermaLink="true">https://alphasignal.ai/news/openbmb-s-minicpm5-tops-all-open-models-running-under-4b-active-parameters?utm_source=rss&amp;utm_medium=feed</guid>
 </item>
 </channel>
 </rss>
