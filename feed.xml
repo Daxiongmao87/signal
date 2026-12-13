@@ -14,11 +14,25 @@
 <guid isPermaLink="true">https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</guid>
 </item>
 <item>
+<title>WoW Forever: Classic Plus, Release Date, Hardcore &amp; OnlyFangs</title>
+<link>https://onlyfangs.me/wow-classic-plus/</link>
+<description>Updated December 13: WoW Forever's first three level-60 raids are open since December 9, and the December 11 hotfix reduced flask material requirements and extended some buffs.</description>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://onlyfangs.me/wow-classic-plus/</guid>
+</item>
+<item>
 <title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
 <link>https://windmilltales.com/news/a-vtt-for-one-table/</link>
 <description>Version 4.40.0 adds a phone-hosted virtual tabletop for in-person play: players join by QR code in their browsers, a TV shows the shared map, and scenes can import Universal VTT files or Foundry modules, all over local Wi-Fi.</description>
 <pubDate>Sat, 12 Dec 2026 22:09:00 +0000</pubDate>
 <guid isPermaLink="true">https://windmilltales.com/news/a-vtt-for-one-table/</guid>
+</item>
+<item>
+<title>Bienenelfe-Mini: A Small Research Model With Big Lessons for Local AI</title>
+<link>https://coderlegion.com/38149/bienenelfe-mini-a-small-research-model-with-big-lessons-for-local-ai</link>
+<description>Aleph Alpha released Bienenelfe-Mini on December 12, an 11.9B MoE with about 0.65B active parameters, Apache 2.0 weights, training-stage checkpoints and GGUF builds for local runs.</description>
+<pubDate>Sat, 12 Dec 2026 14:36:46 +0000</pubDate>
+<guid isPermaLink="true">https://coderlegion.com/38149/bienenelfe-mini-a-small-research-model-with-big-lessons-for-local-ai</guid>
 </item>
 <item>
 <title>A Hill to Die On: Star Wars FFG system 0.5.5 Beta for Foundry v14</title>
@@ -49,6 +63,13 @@
 <guid isPermaLink="true">https://aleph-alpha.com/en/blog/bienenelfe-mini/</guid>
 </item>
 <item>
+<title>Bienenelfe-Mini Guide: Free 0.65B-Active AI, Research Only</title>
+<link>https://aicoreupdates.com/article/bienenelfe-mini-guide-free-0-65b-active-ai-research-only</link>
+<description>A second look at Aleph Alpha's December 12 Bienenelfe-Mini release, including its GGUF quantizations and the quality drop from Q6_K down to the smallest IQ3 build.</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aicoreupdates.com/article/bienenelfe-mini-guide-free-0-65b-active-ai-research-only</guid>
+</item>
+<item>
 <title>WoW: Forever raids are live, with a design-philosophy podcast</title>
 <link>https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</link>
 <description>Blizzard's December 11 weekly marks the Forever level-60 raids going live and a Forever podcast episode on design philosophy with Josh Greenfield, Nora Mills and Kris Zierhut.</description>
@@ -56,11 +77,25 @@
 <guid isPermaLink="true">https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</guid>
 </item>
 <item>
+<title>The Forge VTT: Foundry VTT V14 Build 371 now available</title>
+<link>https://bsky.app/profile/forgevtt.bsky.social/post/3n4frbtix6k2t</link>
+<description>The Forge expedited Foundry VTT V14 Build 371 on December 11 so hosted users can get the latest security fixes, with notes on two known issues.</description>
+<pubDate>Fri, 11 Dec 2026 16:01:54 +0000</pubDate>
+<guid isPermaLink="true">https://bsky.app/profile/forgevtt.bsky.social/post/3n4frbtix6k2t</guid>
+</item>
+<item>
 <title>AgentSmith: an open-source agent harness built around proof before done</title>
 <link>https://github.com/PromptPartner/agentsmith</link>
 <description>AgentSmith wraps Claude Code or Codex in lean December 2026 rules and runs a project's own checks, recording each result so agent work has to prove itself before it counts as done.</description>
 <pubDate>Fri, 11 Dec 2026 11:54:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
+</item>
+<item>
+<title>QUASAR-QAT Qwen4-35B-A3B GGUF</title>
+<link>https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</link>
+<description>Quantization-aware GGUFs of Qwen4-35B-A3B spanning roughly 10 to 39 GB, with a built-in speculative draft head and standard GGML quant types for llama.cpp, LM Studio and Ollama.</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</guid>
 </item>
 <item>
 <title>android-agent-harness 2.1.1: guard-only harness for Android/KMP coding agents</title>
@@ -250,41 +285,6 @@
 <description>The CrawlSpace system for Foundry V14 adds community house rules, an Atlas module generating mile-wide neighborhood maps, and a public Discord.</description>
 <pubDate>Mon, 07 Dec 2026 01:56:35 +0000</pubDate>
 <guid isPermaLink="true">https://www.patreon.com/CrawlSpaceVTT/posts/crawlspace-for-177476885</guid>
-</item>
-<item>
-<title>ConeML: from-scratch small models built by one person, benchmarked on a CPU</title>
-<link>https://www.bigiron.cc/guides/coneml-from-scratch-small-language-models-tested-on-a-cpu</link>
-<description>One builder trained tiny language models from scratch on a single GPU and ships them as GGUF files; on a CPU-only box the 1.2B MoE hit 46 tokens/s, outpacing Llama, Gemma, Qwen and SmolLM2 peers.</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.bigiron.cc/guides/coneml-from-scratch-small-language-models-tested-on-a-cpu</guid>
-</item>
-<item>
-<title>Microsoft Freehand: open-source coding agent with a minimal harness</title>
-<link>https://aitrotools.com/microsoft-research-freehand-open-source-ai-coding-agent/</link>
-<description>Microsoft Research released Freehand, an experimental open-source coding-agent harness that gives the model just a Bash tool and a self-managed context file, and claims top scores at the lowest cost across its own benchmarks.</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aitrotools.com/microsoft-research-freehand-open-source-ai-coding-agent/</guid>
-</item>
-<item>
-<title>CodeRabbit v2: The Governance Layer Agentic Code Has Been Waiting For</title>
-<link>https://futurumgroup.com/insights/coderabbit-v2-the-governance-layer-agentic-code-has-been-waiting-for/</link>
-<description>CodeRabbit's v2 review harness adds Investigate and Reconcile stages plus Lean and TLA+ formal-methods checks to its agentic code-review pipeline.</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://futurumgroup.com/insights/coderabbit-v2-the-governance-layer-agentic-code-has-been-waiting-for/</guid>
-</item>
-<item>
-<title>opencode runs natively on Android via Termux</title>
-<link>https://github.com/bd-loser/opencode-bionic</link>
-<description>Native Bionic build of the opencode coding agent for Termux — no proot, no root — installable from a signed apt repo with stable, v1 and dev channels.</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/bd-loser/opencode-bionic</guid>
-</item>
-<item>
-<title>Hugging Face researchers release a roughly $10 coding-agent adapter recipe</title>
-<link>https://www.ai-primer.com/engineer/stories/coding-agent-harness-adapters</link>
-<description>Hugging Face's recipe trains a small LoRA adapter against a frozen model with reinforcement learning, cutting wasted reasoning tokens, and ships GGUF builds for six local coding harnesses.</description>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/coding-agent-harness-adapters</guid>
 </item>
 </channel>
 </rss>
