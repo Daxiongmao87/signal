@@ -28,6 +28,20 @@
 <guid isPermaLink="true">https://aleph-alpha.com/en/blog/bienenelfe-mini/</guid>
 </item>
 <item>
+<title>WoW: Forever raids are live, with a design-philosophy podcast</title>
+<link>https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</link>
+<description>Blizzard's December 11 weekly marks the Forever level-60 raids going live and a Forever podcast episode on design philosophy with Josh Greenfield, Nora Mills and Kris Zierhut.</description>
+<pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</guid>
+</item>
+<item>
+<title>AgentSmith: an open-source agent harness built around proof before done</title>
+<link>https://github.com/PromptPartner/agentsmith</link>
+<description>AgentSmith wraps Claude Code or Codex in lean December 2026 rules and runs a project's own checks, recording each result so agent work has to prove itself before it counts as done.</description>
+<pubDate>Fri, 11 Dec 2026 11:54:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
+</item>
+<item>
 <title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
 <link>https://github.com/DeVenLucaz/llamdrop</link>
 <description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
@@ -61,6 +75,13 @@
 <description>An agent-driven tuning sweep lifted Inkling 2 Mini single-user decode from 136 to 190.6 tok/s on one RTX PRO 6000 using vLLM nightly with DSpark speculative decoding.</description>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</guid>
+</item>
+<item>
+<title>python-agent-harness 1.5.8.3: a terminal coding agent on PyPI</title>
+<link>https://pypi.org/project/python-agent-harness/1.5.8.3/</link>
+<description>A pip-installable terminal coding agent with AGENTS.md discovery, plan/build modes, skills and sub-agents, released December 10.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/python-agent-harness/1.5.8.3/</guid>
 </item>
 <item>
 <title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
@@ -196,6 +217,13 @@
 <guid isPermaLink="true">https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</guid>
 </item>
 <item>
+<title>CrawlSpace for Foundry VTT reaches 0.9.9.31 on Foundry V14</title>
+<link>https://www.patreon.com/CrawlSpaceVTT/posts/crawlspace-for-177476885</link>
+<description>The CrawlSpace system for Foundry V14 adds community house rules, an Atlas module generating mile-wide neighborhood maps, and a public Discord.</description>
+<pubDate>Mon, 07 Dec 2026 01:56:35 +0000</pubDate>
+<guid isPermaLink="true">https://www.patreon.com/CrawlSpaceVTT/posts/crawlspace-for-177476885</guid>
+</item>
+<item>
 <title>ConeML: from-scratch small models built by one person, benchmarked on a CPU</title>
 <link>https://www.bigiron.cc/guides/coneml-from-scratch-small-language-models-tested-on-a-cpu</link>
 <description>One builder trained tiny language models from scratch on a single GPU and ships them as GGUF files; on a CPU-only box the 1.2B MoE hit 46 tokens/s, outpacing Llama, Gemma, Qwen and SmolLM2 peers.</description>
@@ -257,34 +285,6 @@
 <description>Basalt's December 6 release serves local models from a single NVIDIA Blackwell GPU over OpenAI- and Anthropic-compatible APIs, with author-reported speed claims and no support for older GPUs.</description>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://explainx.ai/blog/basalt-local-inference-engine-nvidia-blackwell-rtx-5090-qwen4-v0-7-0-december-2026</guid>
-</item>
-<item>
-<title>WoW Forever Patch Notes: Blizzard Nerfs Every Hunter Spec</title>
-<link>https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</link>
-<description>Blizzard's December 4 hotfix cuts every Hunter spec's damage — Arcane Shot down about 30%, Hunter's Mark trimmed 37% — days after a health boost for all characters.</description>
-<pubDate>Sat, 05 Dec 2026 04:11:32 +0000</pubDate>
-<guid isPermaLink="true">https://www.talkesport.com/news/gaming/wow-forever-patch-notes-hunter-nerf/</guid>
-</item>
-<item>
-<title>ReClaw turns a spare Android phone into an on-device AI assistant in Termux</title>
-<link>https://www.agensi.io/skills/reclaw-on-device-ai-assistant-for-android</link>
-<description>ReClaw runs a small model locally on an ARM64 Android phone via Termux, with text commands for phone status and commute planning and offline inference once set up.</description>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.agensi.io/skills/reclaw-on-device-ai-assistant-for-android</guid>
-</item>
-<item>
-<title>A 16-Million-Parameter LLM That Runs on a 1998 Pentium MMX — and Actually Holds a Conversation</title>
-<link>https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</link>
-<description>A 16-million-parameter character-level transformer that holds short conversations while running on a 1998 Pentium MMX at roughly 10 letters per second, with no GPU and about 11 MB of RAM.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pulse.ecneproject.com/articles/a-16-million-parameter-llm-that-runs-on-a-1998-pentium-mmx-and-actually-holds-a-ba6c22</guid>
-</item>
-<item>
-<title>Fine-tune an LLM locally: best open-source tools (2026)</title>
-<link>https://thedailyrepo.com/problems/fine-tune-llm-locally/</link>
-<description>A current comparison of local fine-tuning tools tracking Unsloth's Dec 4 beta, PEFT v0.22.0 and Axolotl v0.21.1, with install paths for single-GPU LoRA and QLoRA work.</description>
-<pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://thedailyrepo.com/problems/fine-tune-llm-locally/</guid>
 </item>
 </channel>
 </rss>
