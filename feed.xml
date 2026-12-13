@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://windmilltales.com/news/a-vtt-for-one-table/</guid>
 </item>
 <item>
+<title>A Hill to Die On: Star Wars FFG system 0.5.5 Beta for Foundry v14</title>
+<link>https://www.patreon.com/ahilltodieon/posts/weekly-update-178006976</link>
+<description>The unofficial Star Wars FFG system for Foundry VTT v14 reaches 0.5.5 Beta on a single shared GitHub release manifest, alongside Director of Realms alpha work on generated starship decks, interactive hazards and a narrator window.</description>
+<pubDate>Sat, 12 Dec 2026 06:34:16 +0000</pubDate>
+<guid isPermaLink="true">https://www.patreon.com/ahilltodieon/posts/weekly-update-178006976</guid>
+</item>
+<item>
 <title>Hermux: Hermes Agent as a native Android app running in Termux</title>
 <link>https://github.com/omarqaterge/hermes-mobile-app</link>
 <description>MIT-licensed Android app that runs the open-source Hermes Agent on-device via Termux, with notifications, voice, and per-chat access levels; no root required.</description>
@@ -278,13 +285,6 @@
 <description>Qwen4-35B-A3B leads the December open-weight releases: a multimodal MoE with 3B active parameters, a 1M-token context, and day-0 GGUF and Ollama support.</description>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</guid>
-</item>
-<item>
-<title>Foundry VTT module updates and new releases heading into December</title>
-<link>https://www.patreon.com/Ctrl_Alt_Defeat/posts/module-updates-177451773</link>
-<description>November roundup of Foundry VTT module updates — Character &amp; Monster Importer, Animated Actor Voice HUD, Scene Transition Cinematic and BreakTime — plus new animated asset packs and battle maps.</description>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.patreon.com/Ctrl_Alt_Defeat/posts/module-updates-177451773</guid>
 </item>
 </channel>
 </rss>
