@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:56:04 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 22:09:00 +0000</lastBuildDate>
+<item>
+<title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
+<link>https://windmilltales.com/news/a-vtt-for-one-table/</link>
+<description>Version 4.40.0 adds a phone-hosted virtual tabletop for in-person play: players join by QR code in their browsers, a TV shows the shared map, and scenes can import Universal VTT files or Foundry modules, all over local Wi-Fi.</description>
+<pubDate>Sat, 12 Dec 2026 22:09:00 +0000</pubDate>
+<guid isPermaLink="true">https://windmilltales.com/news/a-vtt-for-one-table/</guid>
+</item>
 <item>
 <title>Hermux: Hermes Agent as a native Android app running in Termux</title>
 <link>https://github.com/omarqaterge/hermes-mobile-app</link>
@@ -278,13 +285,6 @@
 <description>November roundup of Foundry VTT module updates — Character &amp; Monster Importer, Animated Actor Voice HUD, Scene Transition Cinematic and BreakTime — plus new animated asset packs and battle maps.</description>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.patreon.com/Ctrl_Alt_Defeat/posts/module-updates-177451773</guid>
-</item>
-<item>
-<title>GitHub Copilot Fusion goes global, routing each coding turn across models</title>
-<link>https://codeguilds.com/github-copilot-fusion-launches-globally-following-hydrafusion-research-preview-to-redefine-ai-coding-agent-economics/</link>
-<description>GitHub's Copilot Fusion is now generally available, picking the model and reasoning effort per turn across Standard, High, and Max tiers instead of one static model per session.</description>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://codeguilds.com/github-copilot-fusion-launches-globally-following-hydrafusion-research-preview-to-redefine-ai-coding-agent-economics/</guid>
 </item>
 </channel>
 </rss>
