@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 12 Dec 2026 22:09:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 00:43:00 +0000</lastBuildDate>
+<item>
+<title>Nvidia's Nanolize harness rewrites repositories to cut coding-agent token costs</title>
+<link>https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</link>
+<description>Open-source Apache-2.0 harness that has existing coding agents rebuild a repo to a user-selected spec, with a separate test designer and frozen behaviour checks; the authors report 45.3% fewer code tokens across nine rewrites in a December 7 preprint that is not yet peer reviewed.</description>
+<pubDate>Sun, 13 Dec 2026 00:43:00 +0000</pubDate>
+<guid isPermaLink="true">https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</guid>
+</item>
 <item>
 <title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
 <link>https://windmilltales.com/news/a-vtt-for-one-table/</link>
@@ -278,13 +285,6 @@
 <description>Hugging Face's recipe trains a small LoRA adapter against a frozen model with reinforcement learning, cutting wasted reasoning tokens, and ships GGUF builds for six local coding harnesses.</description>
 <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.ai-primer.com/engineer/stories/coding-agent-harness-adapters</guid>
-</item>
-<item>
-<title>Open Source AI Model Releases December 2026</title>
-<link>https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</link>
-<description>Qwen4-35B-A3B leads the December open-weight releases: a multimodal MoE with 3B active parameters, a 1M-token context, and day-0 GGUF and Ollama support.</description>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://opensourcegen.com/blog/open-source-ai-model-releases-december-2026</guid>
 </item>
 </channel>
 </rss>
