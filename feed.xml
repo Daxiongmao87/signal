@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
 </item>
 <item>
+<title>android-agent-harness 2.1.1: guard-only harness for Android/KMP coding agents</title>
+<link>https://pypi.org/project/android-agent-harness/2.1.1/</link>
+<description>A stdlib-only Python harness that adds deterministic Android and Kotlin Multiplatform static and Gradle gates around AI coding agents, released December 10.</description>
+<pubDate>Thu, 10 Dec 2026 09:55:12 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.1.1/</guid>
+</item>
+<item>
 <title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
 <link>https://github.com/DeVenLucaz/llamdrop</link>
 <description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
@@ -278,13 +285,6 @@
 <description>GitHub's Copilot Fusion is now generally available, picking the model and reasoning effort per turn across Standard, High, and Max tiers instead of one static model per session.</description>
 <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://codeguilds.com/github-copilot-fusion-launches-globally-following-hydrafusion-research-preview-to-redefine-ai-coding-agent-economics/</guid>
-</item>
-<item>
-<title>Basalt v0.7.0: a Blackwell-only local inference engine adds Qwen4-35B-A3B</title>
-<link>https://explainx.ai/blog/basalt-local-inference-engine-nvidia-blackwell-rtx-5090-qwen4-v0-7-0-december-2026</link>
-<description>Basalt's December 6 release serves local models from a single NVIDIA Blackwell GPU over OpenAI- and Anthropic-compatible APIs, with author-reported speed claims and no support for older GPUs.</description>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://explainx.ai/blog/basalt-local-inference-engine-nvidia-blackwell-rtx-5090-qwen4-v0-7-0-december-2026</guid>
 </item>
 </channel>
 </rss>
