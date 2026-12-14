@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 14:45:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:58:30 +0000</lastBuildDate>
+<item>
+<title>Two OSR Foundry VTT packs go live: Knave 1st Edition and White Box</title>
+<link>https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</link>
+<description>GM Copilot shipped free Foundry packs for Knave 1st Edition (295 entities) and White Box: Fantastic Medieval Adventure Game (580 entities), bringing its itch.io vault to 43 packs.</description>
+<pubDate>Mon, 14 Dec 2026 21:58:30 +0000</pubDate>
+<guid isPermaLink="true">https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</guid>
+</item>
 <item>
 <title>Two WoW Forever raids were nerfed the day after opening</title>
 <link>https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</link>
@@ -245,6 +252,13 @@
 <guid isPermaLink="true">https://huggingface.co/prithivMLmods/Nanbeige4.3-3B-GGUF</guid>
 </item>
 <item>
+<title>DeepSeek for Android: DeepSeek Harness running natively via Termux userspace</title>
+<link>https://github.com/salmanbappi/DeepSeek-App</link>
+<description>An Android app that runs the DeepSeek Harness agent runtime bare-metal in Termux Bionic userspace with no PRoot or virtualization, shipping universal and arm64 APKs.</description>
+<pubDate>Wed, 09 Dec 2026 19:51:23 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/salmanbappi/DeepSeek-App</guid>
+</item>
+<item>
 <title>Vibe Assembly 2.7.0: pure-Rust multi-agent coding workspace</title>
 <link>https://github.com/ChukarAI/Vibe_Assembly</link>
 <description>Zero-cost, pure-Rust multi-agent coding harness with hash-anchored patches, local inference routing and a deterministic anti-slop review gate; v2.7.0 hardens it for production use.</description>
@@ -271,20 +285,6 @@
 <description>BOSS Zhipin's Nanbeige4.3-3B ships under Apache-2.0 with official GGUF tiers, doubles context to 512K, and runs on stock llama.cpp, Ollama, and LM Studio with no forked engine.</description>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.toolai.io/info/nanbeige4-3-3b-brings-512k-context-to-8-gb-devices-check-three-settings-before-running-it</guid>
-</item>
-<item>
-<title>openset-llm 0.3.8: CPU-only inference runs a 27B model at 17-20 tok/s on 8 GB RAM</title>
-<link>https://github.com/opensetlabs/openset-llm</link>
-<description>A CPU-only inference engine for PrismML's ternary Bonsai models adds 9B, 4B, and 2B options in 0.3.8, with the 27B model running at 17-20 tokens per second on an 8-core, 8 GB machine with no GPU.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/opensetlabs/openset-llm</guid>
-</item>
-<item>
-<title>Black Forest Labs releases FLUNG 8B, a flow-matching text model</title>
-<link>https://local-ai.net/news/flung-8b-black-forest-labs-flow-text/</link>
-<description>The FLUX lab's first language model drafts blocks of 128 tokens at once and refines them in parallel instead of writing one token at a time, released as a non-commercial research artifact.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://local-ai.net/news/flung-8b-black-forest-labs-flow-text/</guid>
 </item>
 </channel>
 </rss>
