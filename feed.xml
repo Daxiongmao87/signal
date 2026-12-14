@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://nvdium.com/en/articles/886000582</guid>
 </item>
 <item>
+<title>Harness engineering, measured: Freehand, Anthropic, and MIT CSAIL in nine days</title>
+<link>https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</link>
+<description>A synthesis of December's harness results: Microsoft's minimal Freehand beat first-party harnesses on frontier models but lost on lower-tier ones, alongside Anthropic's anti-pattern list and MIT CSAIL's activation-context work.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</guid>
+</item>
+<item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
 <link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
 <description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
@@ -47,6 +54,13 @@
 <description>Alpha Bun and TypeScript harness for AI coding agents with per-agent scope, cost budgets and quotas, approvals, and an append-only audit trail.</description>
 <pubDate>Sun, 13 Dec 2026 18:23:44 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/UmTioAii/ASTRO-Harness</guid>
+</item>
+<item>
+<title>Ditching LM Studio for upstream llama.cpp, measured</title>
+<link>https://www.kheloai.com/offline-ai/ditching-lm-studio-for-llamacpp-upstream-performance-gains-and-multimodal-f</link>
+<description>An argument for running upstream llama.cpp directly instead of GUI wrappers, citing 5-20% throughput gains, 0.8-1.5 GB reclaimed, and day-one access to multimodal and KV-cache features.</description>
+<pubDate>Sun, 13 Dec 2026 14:01:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.kheloai.com/offline-ai/ditching-lm-studio-for-llamacpp-upstream-performance-gains-and-multimodal-f</guid>
 </item>
 <item>
 <title>QUASAR-QAT releases Swift-Qwen4-35B-A3B GGUFs from IQ1_S to Q8_0</title>
@@ -271,20 +285,6 @@
 <description>The FLUX lab's first language model drafts blocks of 128 tokens at once and refines them in parallel instead of writing one token at a time, released as a non-commercial research artifact.</description>
 <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://local-ai.net/news/flung-8b-black-forest-labs-flow-text/</guid>
-</item>
-<item>
-<title>Magnitude, a local engine that spreads models across VRAM, RAM and SSD, is maturing fast</title>
-<link>https://local-ai.net/news/magnitude-ssd-tiered-local-engine/</link>
-<description>Open-source inference engine tiers a model across GPU memory, system RAM and SSD with per-token prefetching, so a model too big for VRAM can still run on an everyday machine.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://local-ai.net/news/magnitude-ssd-tiered-local-engine/</guid>
-</item>
-<item>
-<title>OMEGA X — Android Release 2.8</title>
-<link>https://huggingface.co/datasets/zkwr1081/omega-x-agents-release</link>
-<description>Android agent app update pairing a native UI with a Termux-local Python service, with chat against locally installed Ollama models or remote providers.</description>
-<pubDate>Tue, 08 Dec 2026 01:30:49 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/datasets/zkwr1081/omega-x-agents-release</guid>
 </item>
 </channel>
 </rss>
