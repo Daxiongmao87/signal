@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 00:43:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>The Battlefield Beyond the Model: Agent Harnesses Are Becoming a New Competitive Layer</title>
+<link>https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</link>
+<description>A December 14 roundup of the week's agent-harness moves: DeepSeek Harness v0.3.0-rc.1 connectors, Charmbracelet Crush v1.0.0's shared terminal, Google AI Ultra's third-party coding-agent pilot, and the AI Hulud worm poisoning agent config files.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
+</item>
 <item>
 <title>Nvidia's Nanolize harness rewrites repositories to cut coding-agent token costs</title>
 <link>https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</link>
@@ -278,13 +285,6 @@
 <description>New open-source Android app runs quantized GGUF models fully offline through native llama.cpp bindings, with dynamic CPU dispatch and adaptive RAM management.</description>
 <pubDate>Mon, 07 Dec 2026 11:29:55 +0000</pubDate>
 <guid isPermaLink="true">https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</guid>
-</item>
-<item>
-<title>CrawlSpace for Foundry VTT reaches 0.9.9.31 on Foundry V14</title>
-<link>https://www.patreon.com/CrawlSpaceVTT/posts/crawlspace-for-177476885</link>
-<description>The CrawlSpace system for Foundry V14 adds community house rules, an Atlas module generating mile-wide neighborhood maps, and a public Discord.</description>
-<pubDate>Mon, 07 Dec 2026 01:56:35 +0000</pubDate>
-<guid isPermaLink="true">https://www.patreon.com/CrawlSpaceVTT/posts/crawlspace-for-177476885</guid>
 </item>
 </channel>
 </rss>
