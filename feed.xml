@@ -14,6 +14,27 @@
 <guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
 </item>
 <item>
+<title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
+<link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
+<description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
+<pubDate>Sun, 13 Dec 2026 23:28:42 +0000</pubDate>
+<guid isPermaLink="true">https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</guid>
+</item>
+<item>
+<title>ASTRO-Harness: a local terminal-first harness with scope, budgets, and audit trail</title>
+<link>https://github.com/UmTioAii/ASTRO-Harness</link>
+<description>Alpha Bun and TypeScript harness for AI coding agents with per-agent scope, cost budgets and quotas, approvals, and an append-only audit trail.</description>
+<pubDate>Sun, 13 Dec 2026 18:23:44 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/UmTioAii/ASTRO-Harness</guid>
+</item>
+<item>
+<title>QUASAR-QAT releases Swift-Qwen4-35B-A3B GGUFs from IQ1_S to Q8_0</title>
+<link>https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF</link>
+<description>Quantization-aware GGUF tiers for the reasoning-efficiency Swift fine-tune of Qwen4-35B-A3B, spanning 9.74 GB to 38.61 GB with a built-in MTP draft head and vision projector.</description>
+<pubDate>Sun, 13 Dec 2026 03:58:48 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF</guid>
+</item>
+<item>
 <title>Nvidia's Nanolize harness rewrites repositories to cut coding-agent token costs</title>
 <link>https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</link>
 <description>Open-source Apache-2.0 harness that has existing coding agents rebuild a repo to a user-selected spec, with a separate test designer and frozen behaviour checks; the authors report 45.3% fewer code tokens across nine rewrites in a December 7 preprint that is not yet peer reviewed.</description>
@@ -264,27 +285,6 @@
 <description>HAR runs each coding agent in its own isolated worktree with deterministic checks and verifiable proof, and the 2.x line now records every verification as a git-backed proof plus OpenTelemetry traces.</description>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/os-factory/har</guid>
-</item>
-<item>
-<title>How to Run a Local LLM on Android: 3 Free Ways (2026)</title>
-<link>https://siftedtechblog.com/article/run-local-llm-android</link>
-<description>A current rundown of on-phone inference covering PocketPal AI v1.25.1, Google AI Edge Gallery, and Ollama 0.40.21 running inside Termux with small Q4 models.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://siftedtechblog.com/article/run-local-llm-android</guid>
-</item>
-<item>
-<title>From waiting 15 minutes to 1: How to optimize your Snapdragon PC for AI</title>
-<link>https://www.digitaltrends.com/computing/how-to-optimizing-your-snapdragon-pc-for-ai/</link>
-<description>Ollama's Windows on Arm build ignores the Snapdragon Adreno GPU, so long-context answers crawl on CPU; switching to llama.cpp on the GPU cut first-answer time from about 15 minutes to roughly 1.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.digitaltrends.com/computing/how-to-optimizing-your-snapdragon-pc-for-ai/</guid>
-</item>
-<item>
-<title>Run Coding Agents on Android: Claude Code, Codex, Gemini CLI and More, From Your Phone</title>
-<link>https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</link>
-<description>Blorple 1.0.66 adds coding agents to its free open-source Android chat app, driving Claude Code, Codex, OpenCode and others from the phone while GGUF models keep running on-device through llama.cpp.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</guid>
 </item>
 </channel>
 </rss>
