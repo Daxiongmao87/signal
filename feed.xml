@@ -5,13 +5,27 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 05:22:05 +0000</lastBuildDate>
+<item>
+<title>Atlas ADE: a meta-harness that queues parallel coding agents card by card</title>
+<link>https://github.com/The-Anthropocene/ade</link>
+<description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
+<pubDate>Mon, 14 Dec 2026 05:22:05 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/The-Anthropocene/ade</guid>
+</item>
 <item>
 <title>The Battlefield Beyond the Model: Agent Harnesses Are Becoming a New Competitive Layer</title>
 <link>https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</link>
 <description>A December 14 roundup of the week's agent-harness moves: DeepSeek Harness v0.3.0-rc.1 connectors, Charmbracelet Crush v1.0.0's shared terminal, Google AI Ultra's third-party coding-agent pilot, and the AI Hulud worm poisoning agent config files.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
+</item>
+<item>
+<title>SLM4ALL-v1: a 135M open-weights model for local and edge inference</title>
+<link>https://nvdium.com/en/articles/886000582</link>
+<description>A 134.5M-parameter Apache 2.0 Llama-architecture model in about 257 MB of safetensors with an 8K context, aimed at lightweight chat, routing and edge use rather than complex reasoning.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://nvdium.com/en/articles/886000582</guid>
 </item>
 <item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
@@ -271,20 +285,6 @@
 <description>A local-hardware breakdown of Thinking Machines' 26B looped-transformer model: what it costs to run at 32K, 128K, and 1M context on a 32 GB laptop, and why the native NVFP4 weights hold up better than lossy GGUF conversions.</description>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.hawiyat.org/blog/inkling-2-mini-local-hardware</guid>
-</item>
-<item>
-<title>Syncfusion Launches BoldCreate, a Zero-Backlog Engineering Platform</title>
-<link>https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</link>
-<description>Syncfusion's new agent platform takes a plain-language spec to a tested pull request, with planner, developer, reviewer and security agents and full traces kept with the team.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.globenewswire.com/news-release/2026/12/08/3417667/0/en/syncfusion-launches-boldcreate-a-zero-backlog-engineering-platform-that-takes-work-from-spec-to-tested-pull-request.html</guid>
-</item>
-<item>
-<title>HAR 2.6.0: open verification harness for agentic engineering</title>
-<link>https://github.com/os-factory/har</link>
-<description>HAR runs each coding agent in its own isolated worktree with deterministic checks and verifiable proof, and the 2.x line now records every verification as a git-backed proof plus OpenTelemetry traces.</description>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/os-factory/har</guid>
 </item>
 </channel>
 </rss>
