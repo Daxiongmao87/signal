@@ -98,11 +98,25 @@
 <guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
 </item>
 <item>
+<title>Tiiny Qwen4-35B-A3B Q4_0 QAT GGUF</title>
+<link>https://huggingface.co/Tiiny/Qwen4-35B-A3B-Q4_0-QAT-GGUF</link>
+<description>A pure-Q4_0 GGUF of a quantization-aware-trained Qwen4-35B-A3B checkpoint, published Dec 11; its card reports recovering about two-thirds of the PTQ accuracy gap on MMLU-Pro versus BF16.</description>
+<pubDate>Fri, 11 Dec 2026 06:50:15 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Tiiny/Qwen4-35B-A3B-Q4_0-QAT-GGUF</guid>
+</item>
+<item>
 <title>QUASAR-QAT Qwen4-35B-A3B GGUF</title>
 <link>https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</link>
 <description>Quantization-aware GGUFs of Qwen4-35B-A3B spanning roughly 10 to 39 GB, with a built-in speculative draft head and standard GGML quant types for llama.cpp, LM Studio and Ollama.</description>
 <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</guid>
+</item>
+<item>
+<title>Inkling 2 Mini Base: 26.4B open-weight checkpoint released</title>
+<link>https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights</link>
+<description>Thinking Machines Lab released the pre-assistant Inkling 2 Mini Base checkpoint (26.4B total, 5.4B active, Apache 2.0) on Dec 11, with explicit warnings that it has no safety post-training and is not for direct deployment.</description>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights</guid>
 </item>
 <item>
 <title>android-agent-harness 2.1.1: guard-only harness for Android/KMP coding agents</title>
@@ -271,20 +285,6 @@
 <description>Blorple 1.0.66 adds coding agents to its free open-source Android chat app, driving Claude Code, Codex, OpenCode and others from the phone while GGUF models keep running on-device through llama.cpp.</description>
 <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://medium.com/@Newguys/run-coding-agents-on-android-claude-code-codex-gemini-cli-and-more-from-your-phone-518379dff1e4</guid>
-</item>
-<item>
-<title>Everything Wrong With WoW Forever - And Why Its Future Looks Even Worse</title>
-<link>https://www.indiekings.com/2026/12/everything-wrong-with-wow-forever-and.html</link>
-<description>A month after launch, a critical look at WoW Forever's balance swings, layering problems, gutted group leveling, and Blizzard's laid-back four-month update cadence.</description>
-<pubDate>Mon, 07 Dec 2026 19:18:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.indiekings.com/2026/12/everything-wrong-with-wow-forever-and.html</guid>
-</item>
-<item>
-<title>Locian v1.1.0 brings offline LLM support to Android devices</title>
-<link>https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</link>
-<description>New open-source Android app runs quantized GGUF models fully offline through native llama.cpp bindings, with dynamic CPU dispatch and adaptive RAM management.</description>
-<pubDate>Mon, 07 Dec 2026 11:29:55 +0000</pubDate>
-<guid isPermaLink="true">https://pulseaugur.com/cluster/391695-locian-v1-1-0-brings-offline-llm-support-to-android-devices</guid>
 </item>
 </channel>
 </rss>
