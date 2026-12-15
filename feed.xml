@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:08:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 22:20:11 +0000</lastBuildDate>
+<item>
+<title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
+<link>https://github.com/JoahanMorales/upiixia-agentic-kit</link>
+<description>The MIT-licensed harness kit reaches v7.0 with a parallel engine letting many coding agents work one repository at once, each task tested and reviewed before merging.</description>
+<pubDate>Tue, 15 Dec 2026 22:20:11 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/JoahanMorales/upiixia-agentic-kit</guid>
+</item>
 <item>
 <title>Fish Audio Realtime1-Mini-Thinker arrives as GGUF</title>
 <link>https://huggingface.co/prithivMLmods/realtime1-mini-thinker-GGUF</link>
@@ -278,13 +285,6 @@
 <description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
 <pubDate>Thu, 10 Dec 2026 05:29:47 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/DeVenLucaz/llamdrop</guid>
-</item>
-<item>
-<title>Zyphra's 8B Diffusion Model Hits 61.1% on SWE-bench</title>
-<link>https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</link>
-<description>Zyphra's 8.8B diffusion-based coding model scores 61.1% on SWE-bench Verified with up to 2x faster decoding, Apache 2.0 weights, day-one vLLM support, and GGUF builds (llama.cpp runs them autoregressively for now).</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</guid>
 </item>
 </channel>
 </rss>
