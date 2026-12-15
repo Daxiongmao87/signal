@@ -14,25 +14,11 @@
 <guid isPermaLink="true">https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</guid>
 </item>
 <item>
-<title>Blizzard Admits WoW Forever Raids Overshot</title>
-<link>https://runegrove.com/articles/mmo-news/news/blizzard-admits-wow-forever-raids-overshot-blizzard-kept-them-off-the-test-d3071e</link>
-<description>Blizzard kept WoW Forever's first raids off the PTR, admitted they launched too hard, and hotfixed melee damage and boss health down within days.</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://runegrove.com/articles/mmo-news/news/blizzard-admits-wow-forever-raids-overshot-blizzard-kept-them-off-the-test-d3071e</guid>
-</item>
-<item>
 <title>Two OSR Foundry VTT packs go live: Knave 1st Edition and White Box</title>
 <link>https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</link>
 <description>GM Copilot shipped free Foundry packs for Knave 1st Edition (295 entities) and White Box: Fantastic Medieval Adventure Game (580 entities), bringing its itch.io vault to 43 packs.</description>
 <pubDate>Mon, 14 Dec 2026 21:58:30 +0000</pubDate>
 <guid isPermaLink="true">https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</guid>
-</item>
-<item>
-<title>Microsoft releases minimalist AI agent that strips away heavy constraints and outperforms Claude Code</title>
-<link>https://thesiliconledger.com/software/microsoft-releases-minimalist-ai-agent-that-strips-away-heavy-constraints-and-outperforms-claude-code</link>
-<description>Microsoft's open-source Freehand harness maximizes model autonomy and, in the researchers' tests, beat first-party harnesses on score and cost for frontier models.</description>
-<pubDate>Mon, 14 Dec 2026 16:02:30 +0000</pubDate>
-<guid isPermaLink="true">https://thesiliconledger.com/software/microsoft-releases-minimalist-ai-agent-that-strips-away-heavy-constraints-and-outperforms-claude-code</guid>
 </item>
 <item>
 <title>Two WoW Forever raids were nerfed the day after opening</title>
@@ -112,13 +98,6 @@
 <guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
 </item>
 <item>
-<title>DeepSeek's open-source coding harness ships a PR review page, then takes Python scripting away</title>
-<link>https://www.jiazhuangai.com/articles/deepseek-harness-0-3-0-rc1-code-review-connectors-2026-en</link>
-<description>DeepSeek Harness 0.3.0-rc.1 adds a PR review page and MCP/CLI connector hub while removing Python programmatic tool-calling and raising the Node.js floor.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.jiazhuangai.com/articles/deepseek-harness-0-3-0-rc1-code-review-connectors-2026-en</guid>
-</item>
-<item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
 <link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
 <description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
@@ -159,13 +138,6 @@
 <description>Updated December 13: WoW Forever's first three level-60 raids are open since December 9, and the December 11 hotfix reduced flask material requirements and extended some buffs.</description>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://onlyfangs.me/wow-classic-plus/</guid>
-</item>
-<item>
-<title>Qwen4-35B-A3B GGUF by QUASAR Quantization-aware Training</title>
-<link>https://savrn.com/models/qwen4-35b-a3b-gguf-12</link>
-<description>QUASAR-QAT GGUFs of Qwen4-35B-A3B span 9.74GB to 38.61GB with a built-in MTP speculative draft head and vision projector for llama.cpp, LM Studio and Ollama.</description>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://savrn.com/models/qwen4-35b-a3b-gguf-12</guid>
 </item>
 <item>
 <title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
@@ -285,6 +257,34 @@
 <description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
 <pubDate>Thu, 10 Dec 2026 05:29:47 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/DeVenLucaz/llamdrop</guid>
+</item>
+<item>
+<title>Zyphra's 8B Diffusion Model Hits 61.1% on SWE-bench</title>
+<link>https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</link>
+<description>Zyphra's 8.8B diffusion-based coding model scores 61.1% on SWE-bench Verified with up to 2x faster decoding, Apache 2.0 weights, day-one vLLM support, and GGUF builds (llama.cpp runs them autoregressively for now).</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</guid>
+</item>
+<item>
+<title>MiniCPM5-15B-A2.5B on an 8 GB CPU Box: Q3 vs Q4, Measured</title>
+<link>https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</link>
+<description>Measured guide to running MiniCPM5's 15B MoE on an 8 GB CPU-only box: the official Q3 file won't load in llama.cpp, while a community IQ3_XXS quant runs at 8.77 tok/s.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</guid>
+</item>
+<item>
+<title>Goose on Android: Termux, Mobile Apps and Remote Access</title>
+<link>https://taku.ai/blog/goose-on-android</link>
+<description>As of Dec 10, goose's installer detects Termux and installs the musl portable build (no local inference or system keyring), while goose Mobile is archived and an official Android client is still only planned.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://taku.ai/blog/goose-on-android</guid>
+</item>
+<item>
+<title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
+<link>https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</link>
+<description>An agent-driven tuning sweep lifted Inkling 2 Mini single-user decode from 136 to 190.6 tok/s on one RTX PRO 6000 using vLLM nightly with DSpark speculative decoding.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</guid>
 </item>
 </channel>
 </rss>
