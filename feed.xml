@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</guid>
 </item>
 <item>
+<title>android-agent-harness 2.2.0</title>
+<link>https://pypi.org/project/android-agent-harness/2.2.0/</link>
+<description>Release of a guard-only engineering harness with deterministic Android and Kotlin Multiplatform gates.</description>
+<pubDate>Mon, 14 Dec 2026 12:10:39 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.0/</guid>
+</item>
+<item>
 <title>Atlas ADE: a meta-harness that queues parallel coding agents card by card</title>
 <link>https://github.com/The-Anthropocene/ade</link>
 <description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
@@ -47,6 +54,20 @@
 <description>A synthesis of December's harness results: Microsoft's minimal Freehand beat first-party harnesses on frontier models but lost on lower-tier ones, alongside Anthropic's anti-pattern list and MIT CSAIL's activation-context work.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</guid>
+</item>
+<item>
+<title>What a 135M-Parameter Model Is Actually Good For at the Edge</title>
+<link>https://huggingface.blog/blog/tmk-ai-introducing-slm4all-v1-a-135m-parameter-open-weigh/</link>
+<description>SLM4ALL-v1 is a 135M Apache-2.0 Llama-style model packaged for fast local and edge inference.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.blog/blog/tmk-ai-introducing-slm4all-v1-a-135m-parameter-open-weigh/</guid>
+</item>
+<item>
+<title>WoW Forever Blizzard news</title>
+<link>https://warcraftmaps.com/news/tag/blizzard</link>
+<description>Latest Forever updates including patch 1.60.1, raid tuning changes, and a level-10 free trial.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://warcraftmaps.com/news/tag/blizzard</guid>
 </item>
 <item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
@@ -140,6 +161,13 @@
 <guid isPermaLink="true">https://aicoreupdates.com/article/bienenelfe-mini-guide-free-0-65b-active-ai-research-only</guid>
 </item>
 <item>
+<title>News — Local AI</title>
+<link>https://local-ai.net/news/</link>
+<description>December local-AI roundup covering Molmo 3, MiniMax M4 weights pending, and SGLang 1.0.</description>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://local-ai.net/news/</guid>
+</item>
+<item>
 <title>WoW: Forever raids are live, with a design-philosophy podcast</title>
 <link>https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</link>
 <description>Blizzard's December 11 weekly marks the Forever level-60 raids going live and a Forever podcast episode on design philosophy with Josh Greenfield, Nora Mills and Kris Zierhut.</description>
@@ -231,6 +259,13 @@
 <guid isPermaLink="true">https://pypi.org/project/python-agent-harness/1.5.8.3/</guid>
 </item>
 <item>
+<title>Digital TableTops VTT - Fixed some minor bugs, new hide NPC option</title>
+<link>https://store.steampowered.com/news/app/3073720/view/716798261583676101</link>
+<description>Digital TableTops update adds NPC visibility options based on walls or torch radius.</description>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://store.steampowered.com/news/app/3073720/view/716798261583676101</guid>
+</item>
+<item>
 <title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
 <link>https://github.com/townsendmerino/goinfer</link>
 <description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
@@ -250,41 +285,6 @@
 <description>Community GGUF release of a 3B looped-transformer model built for agentic work, with a 512K context window and a bundled draft model for lossless speculative decoding in llama.cpp.</description>
 <pubDate>Wed, 09 Dec 2026 20:53:29 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/prithivMLmods/Nanbeige4.3-3B-GGUF</guid>
-</item>
-<item>
-<title>DeepSeek for Android: DeepSeek Harness running natively via Termux userspace</title>
-<link>https://github.com/salmanbappi/DeepSeek-App</link>
-<description>An Android app that runs the DeepSeek Harness agent runtime bare-metal in Termux Bionic userspace with no PRoot or virtualization, shipping universal and arm64 APKs.</description>
-<pubDate>Wed, 09 Dec 2026 19:51:23 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/salmanbappi/DeepSeek-App</guid>
-</item>
-<item>
-<title>Vibe Assembly 2.7.0: pure-Rust multi-agent coding workspace</title>
-<link>https://github.com/ChukarAI/Vibe_Assembly</link>
-<description>Zero-cost, pure-Rust multi-agent coding harness with hash-anchored patches, local inference routing and a deterministic anti-slop review gate; v2.7.0 hardens it for production use.</description>
-<pubDate>Wed, 09 Dec 2026 02:05:13 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/ChukarAI/Vibe_Assembly</guid>
-</item>
-<item>
-<title>World of Warcraft: Forever - Review</title>
-<link>https://www.maxi-geek.com/con/world-of-warcraft-forever-review</link>
-<description>A fresh review of Blizzard's Classic+ take on Azeroth, weighing the rebuilt classes, new dungeons, and Legacy system against the vanilla experience.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.maxi-geek.com/con/world-of-warcraft-forever-review</guid>
-</item>
-<item>
-<title>Domyn Agents: a Open-Source Harness for Everyone, Including the Enterprise</title>
-<link>https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise</link>
-<description>Domyn open-sources its Apache-2.0 agent harness as a CLI tool and Python library, running each agent's tool calls in a per-conversation container sandbox, with top leaderboard scores at the lowest cost per trial.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.domyn.com/blog/domyn-agents-open-source-harness-everyone-including-enterprise</guid>
-</item>
-<item>
-<title>Nanbeige4.3-3B: open-weight 3B model with 512K context and official GGUF quants</title>
-<link>https://www.toolai.io/info/nanbeige4-3-3b-brings-512k-context-to-8-gb-devices-check-three-settings-before-running-it</link>
-<description>BOSS Zhipin's Nanbeige4.3-3B ships under Apache-2.0 with official GGUF tiers, doubles context to 512K, and runs on stock llama.cpp, Ollama, and LM Studio with no forked engine.</description>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.toolai.io/info/nanbeige4-3-3b-brings-512k-context-to-8-gb-devices-check-three-settings-before-running-it</guid>
 </item>
 </channel>
 </rss>
