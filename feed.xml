@@ -154,6 +154,13 @@
 <guid isPermaLink="true">https://onlyfangs.me/wow-classic-plus/</guid>
 </item>
 <item>
+<title>Grafana O11y-1 Flash runs on your 16 GB GPU. Here is the catch</title>
+<link>https://vramlab.dev/en/grafana-o11y-1-gavel-1-local-vram</link>
+<description>Grafana's Dec 10 open-weight release pairs a 27B Qwen3.8-based observability model with 2B and 5B Gavel-1 judge models; sizing runs from 4-bit on 16-24 GB cards to FP8 on 48 GB.</description>
+<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://vramlab.dev/en/grafana-o11y-1-gavel-1-local-vram</guid>
+</item>
+<item>
 <title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
 <link>https://windmilltales.com/news/a-vtt-for-one-table/</link>
 <description>Version 4.40.0 adds a phone-hosted virtual tabletop for in-person play: players join by QR code in their browsers, a TV shows the shared map, and scenes can import Universal VTT files or Foundry modules, all over local Wi-Fi.</description>
@@ -278,13 +285,6 @@
 <description>Zyphra's 8.8B diffusion-based coding model scores 61.1% on SWE-bench Verified with up to 2x faster decoding, Apache 2.0 weights, day-one vLLM support, and GGUF builds (llama.cpp runs them autoregressively for now).</description>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://chipdispatch.com/articles/zyphra-s-8b-diffusion-model-hits-61-1-on-swe-bench-at-double-speed</guid>
-</item>
-<item>
-<title>MiniCPM5-15B-A2.5B on an 8 GB CPU Box: Q3 vs Q4, Measured</title>
-<link>https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</link>
-<description>Measured guide to running MiniCPM5's 15B MoE on an 8 GB CPU-only box: the official Q3 file won't load in llama.cpp, while a community IQ3_XXS quant runs at 8.77 tok/s.</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</guid>
 </item>
 </channel>
 </rss>
