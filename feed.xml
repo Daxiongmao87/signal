@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 21:58:30 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>WoW Forever Raid Changes Bring Boss Nerfs, Better Gear Drops, and Affordable Consumables</title>
+<link>https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</link>
+<description>December hotfixes nerf Forever raid bosses, improve raid gear drops, and cut alchemy consumable material costs.</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</guid>
+</item>
 <item>
 <title>Two OSR Foundry VTT packs go live: Knave 1st Edition and White Box</title>
 <link>https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</link>
@@ -82,6 +89,13 @@
 <description>Unsloth's latest beta adds Qwen4 fixes and monitoring as it grows from a LoRA library into a local run-and-train workbench.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://andrew.ooo/posts/unsloth-review-local-ui-run-train-llms/</guid>
+</item>
+<item>
+<title>femto-mini-1.0: Run Inkling 2 Mini on an 8 GB GPU</title>
+<link>https://femto.ai/blog/inkling-mini-1p1</link>
+<description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
 </item>
 <item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
@@ -271,20 +285,6 @@
 <description>A pip-installable terminal coding agent with AGENTS.md discovery, plan/build modes, skills and sub-agents, released December 10.</description>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/python-agent-harness/1.5.8.3/</guid>
-</item>
-<item>
-<title>Digital TableTops VTT - Fixed some minor bugs, new hide NPC option</title>
-<link>https://store.steampowered.com/news/app/3073720/view/716798261583676101</link>
-<description>Digital TableTops update adds NPC visibility options based on walls or torch radius.</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://store.steampowered.com/news/app/3073720/view/716798261583676101</guid>
-</item>
-<item>
-<title>goinfer: pure-Go, no-cgo local LLM inference in a single static binary</title>
-<link>https://github.com/townsendmerino/goinfer</link>
-<description>A new pure-Go runtime that runs Gemma, Qwen and Llama models from safetensors or GGUF with no Python, no daemon and no C toolchain, plus an OpenAI-compatible server mode.</description>
-<pubDate>Wed, 09 Dec 2026 22:56:59 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/townsendmerino/goinfer</guid>
 </item>
 </channel>
 </rss>
