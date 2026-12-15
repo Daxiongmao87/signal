@@ -5,13 +5,27 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:08:51 +0000</lastBuildDate>
+<item>
+<title>Fish Audio Realtime1-Mini-Thinker arrives as GGUF</title>
+<link>https://huggingface.co/prithivMLmods/realtime1-mini-thinker-GGUF</link>
+<description>GGUF builds of Fish Audio's 35B MoE speech-reasoning model, with MTP speculative decoding and mainline llama.cpp support.</description>
+<pubDate>Tue, 15 Dec 2026 15:08:51 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/prithivMLmods/realtime1-mini-thinker-GGUF</guid>
+</item>
 <item>
 <title>WoW Forever Raid Changes Bring Boss Nerfs, Better Gear Drops, and Affordable Consumables</title>
 <link>https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</link>
 <description>December hotfixes nerf Forever raid bosses, improve raid gear drops, and cut alchemy consumable material costs.</description>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</guid>
+</item>
+<item>
+<title>Players debate whether WoW Forever earns the Classic+ label</title>
+<link>https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</link>
+<description>A forum thread argues Forever's recycled items, raid-logging loop, and overtuned raids fall short of its BlizzCon Classic+ promises.</description>
+<pubDate>Mon, 14 Dec 2026 22:09:08 +0000</pubDate>
+<guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</guid>
 </item>
 <item>
 <title>Two OSR Foundry VTT packs go live: Knave 1st Edition and White Box</title>
@@ -271,20 +285,6 @@
 <description>Measured guide to running MiniCPM5's 15B MoE on an 8 GB CPU-only box: the official Q3 file won't load in llama.cpp, while a community IQ3_XXS quant runs at 8.77 tok/s.</description>
 <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.bigiron.cc/guides/minicpm5-15b-moe-on-an-8gb-cpu-box-q3-vs-q4</guid>
-</item>
-<item>
-<title>Goose on Android: Termux, Mobile Apps and Remote Access</title>
-<link>https://taku.ai/blog/goose-on-android</link>
-<description>As of Dec 10, goose's installer detects Termux and installs the musl portable build (no local inference or system keyring), while goose Mobile is archived and an official Android client is still only planned.</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://taku.ai/blog/goose-on-android</guid>
-</item>
-<item>
-<title>Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</title>
-<link>https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</link>
-<description>An agent-driven tuning sweep lifted Inkling 2 Mini single-user decode from 136 to 190.6 tok/s on one RTX PRO 6000 using vLLM nightly with DSpark speculative decoding.</description>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://gtcode.com/news/ai-research/hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000/</guid>
 </item>
 </channel>
 </rss>
