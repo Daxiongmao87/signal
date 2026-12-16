@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</guid>
 </item>
 <item>
+<title>Vercel's HarnessAgent v2 makes coding-agent sessions crash-recoverable</title>
+<link>https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</link>
+<description>Vercel AI SDK HarnessAgent v2 adds durable execution so coding-agent runs can recover from crashes across processes, with adapters for Claude Code, Codex, OpenCode and others plus MCP and tool-approval controls.</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</guid>
+</item>
+<item>
 <title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
 <link>https://github.com/JoahanMorales/upiixia-agentic-kit</link>
 <description>The MIT-licensed harness kit reaches v7.0 with a parallel engine letting many coding agents work one repository at once, each task tested and reviewed before merging.</description>
@@ -278,13 +285,6 @@
 <description>The Forge expedited Foundry VTT V14 Build 371 on December 11 so hosted users can get the latest security fixes, with notes on two known issues.</description>
 <pubDate>Fri, 11 Dec 2026 16:01:54 +0000</pubDate>
 <guid isPermaLink="true">https://bsky.app/profile/forgevtt.bsky.social/post/3n4frbtix6k2t</guid>
-</item>
-<item>
-<title>AgentSmith: an open-source agent harness built around proof before done</title>
-<link>https://github.com/PromptPartner/agentsmith</link>
-<description>AgentSmith wraps Claude Code or Codex in lean December 2026 rules and runs a project's own checks, recording each result so agent work has to prove itself before it counts as done.</description>
-<pubDate>Fri, 11 Dec 2026 11:54:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
 </item>
 </channel>
 </rss>
