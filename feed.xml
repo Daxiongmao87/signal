@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://huggingface.co/prithivMLmods/realtime1-mini-thinker-GGUF</guid>
 </item>
 <item>
+<title>Introducing Nanocode 1.0: Frontier harness for durable agents</title>
+<link>https://www.paradigm.xyz/writing/nanocode</link>
+<description>Paradigm open-sources Nanocode 1.0, a Rust durable harness for cloud coding agents with Code Mode tool composition, lazy sandboxes, and native backends for Codex, Claude, Antigravity, and Pi.</description>
+<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.paradigm.xyz/writing/nanocode</guid>
+</item>
+<item>
 <title>WoW Forever Raid Changes Bring Boss Nerfs, Better Gear Drops, and Affordable Consumables</title>
 <link>https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</link>
 <description>December hotfixes nerf Forever raid bosses, improve raid gear drops, and cut alchemy consumable material costs.</description>
@@ -278,13 +285,6 @@
 <description>A stdlib-only Python harness that adds deterministic Android and Kotlin Multiplatform static and Gradle gates around AI coding agents, released December 10.</description>
 <pubDate>Thu, 10 Dec 2026 09:55:12 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.1.1/</guid>
-</item>
-<item>
-<title>llamdrop auto-detects your hardware and runs a local model that fits it</title>
-<link>https://github.com/DeVenLucaz/llamdrop</link>
-<description>Free open-source tool that detects a phone, laptop, or Pi's chip, RAM, and GPU, then picks a fitting open-weight model and quantization and runs it locally; Android via Termux, no account or subscription.</description>
-<pubDate>Thu, 10 Dec 2026 05:29:47 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/DeVenLucaz/llamdrop</guid>
 </item>
 </channel>
 </rss>
