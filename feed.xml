@@ -154,6 +154,13 @@
 <guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</guid>
 </item>
 <item>
+<title>Qwen3.5-4B Pascal sm_61 GGUF: audited K-quants for 4-6 GB Pascal GPUs</title>
+<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</link>
+<description>The Pascal factory's Qwen3.5-4B release: coding/tool LoRA, imatrix calibration, and strict linear Q4_K/Q6_K/Q8_0 GGUFs audited to contain no BF16, IQ, or sub-byte tensors; Q4_K is 2.37 GiB.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</guid>
+</item>
+<item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
 <link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
 <description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
@@ -278,13 +285,6 @@
 <description>AgentSmith wraps Claude Code or Codex in lean December 2026 rules and runs a project's own checks, recording each result so agent work has to prove itself before it counts as done.</description>
 <pubDate>Fri, 11 Dec 2026 11:54:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/PromptPartner/agentsmith</guid>
-</item>
-<item>
-<title>Loop v0.7.1 Released with Technical Report</title>
-<link>https://www.linkedin.com/posts/soketlabs_loop-opensource-aiagents-activity-7537088404388491264-xpIq</link>
-<description>Soket AI Labs released Loop v0.7.1, its Rust open-source agentic harness with a single permission gate, background sessions, and a comparison report against eight coding harnesses.</description>
-<pubDate>Fri, 11 Dec 2026 09:38:27 +0000</pubDate>
-<guid isPermaLink="true">https://www.linkedin.com/posts/soketlabs_loop-opensource-aiagents-activity-7537088404388491264-xpIq</guid>
 </item>
 </channel>
 </rss>
