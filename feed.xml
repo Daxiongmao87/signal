@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 22:20:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:45:33 +0000</lastBuildDate>
+<item>
+<title>SLM4ALL-v1 Open-Weights 135M Model Targets Fast Local And Edge AI Inference</title>
+<link>https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</link>
+<description>A critical look at the Dec 14 SLM4ALL-v1 release: a 135M Apache-2.0 fine-tune of SmolLM2-135M-Instruct with no published benchmarks and estimated, not measured, speed claims.</description>
+<pubDate>Wed, 16 Dec 2026 08:45:33 +0000</pubDate>
+<guid isPermaLink="true">https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</guid>
+</item>
 <item>
 <title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
 <link>https://github.com/JoahanMorales/upiixia-agentic-kit</link>
@@ -26,6 +33,13 @@
 <description>Paradigm open-sources Nanocode 1.0, a Rust durable harness for cloud coding agents with Code Mode tool composition, lazy sandboxes, and native backends for Codex, Claude, Antigravity, and Pi.</description>
 <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.paradigm.xyz/writing/nanocode</guid>
+</item>
+<item>
+<title>Microsoft Freehand Agent Harness Beats Codex, Claude Code on Benchmarks</title>
+<link>https://gazewire.com/technology-innovation/ai-and-automation/microsoft-s-freehand-agent-harness-outperforms-rivals-with-minimalist-design</link>
+<description>Microsoft's open-source Freehand harness strips agent tooling to a shell, editable memory, and a ~200-word prompt, and reports higher scores at roughly half the cost with frontier models.</description>
+<pubDate>Tue, 15 Dec 2026 07:26:07 +0000</pubDate>
+<guid isPermaLink="true">https://gazewire.com/technology-innovation/ai-and-automation/microsoft-s-freehand-agent-harness-outperforms-rivals-with-minimalist-design</guid>
 </item>
 <item>
 <title>WoW Forever Raid Changes Bring Boss Nerfs, Better Gear Drops, and Affordable Consumables</title>
@@ -124,6 +138,20 @@
 <description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
+</item>
+<item>
+<title>LFM3-1.7B Pascal sm_61 GGUF: audited K-quants for old NVIDIA cards</title>
+<link>https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</link>
+<description>Liquid AI's LFM3-1.7B quantized strictly to linear Q4_K/Q6_K/Q8_0 for Pascal GPUs, with a binary tensor audit and checksums; the Q4_K file is 0.98 GiB for 2 GB cards.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</guid>
+</item>
+<item>
+<title>Qwen3.5-9B Pascal sm_61 GGUF: audited K-quants for 8-16 GB Pascal GPUs</title>
+<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</link>
+<description>The same Pascal factory's Qwen3.5-9B release: coding LoRA plus strict linear K-quants, 5.19 GiB at Q4_K, audited to contain no BF16, IQ, or sub-byte tensors.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</guid>
 </item>
 <item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
@@ -257,34 +285,6 @@
 <description>Soket AI Labs released Loop v0.7.1, its Rust open-source agentic harness with a single permission gate, background sessions, and a comparison report against eight coding harnesses.</description>
 <pubDate>Fri, 11 Dec 2026 09:38:27 +0000</pubDate>
 <guid isPermaLink="true">https://www.linkedin.com/posts/soketlabs_loop-opensource-aiagents-activity-7537088404388491264-xpIq</guid>
-</item>
-<item>
-<title>Tiiny Qwen4-35B-A3B Q4_0 QAT GGUF</title>
-<link>https://huggingface.co/Tiiny/Qwen4-35B-A3B-Q4_0-QAT-GGUF</link>
-<description>A pure-Q4_0 GGUF of a quantization-aware-trained Qwen4-35B-A3B checkpoint, published Dec 11; its card reports recovering about two-thirds of the PTQ accuracy gap on MMLU-Pro versus BF16.</description>
-<pubDate>Fri, 11 Dec 2026 06:50:15 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Tiiny/Qwen4-35B-A3B-Q4_0-QAT-GGUF</guid>
-</item>
-<item>
-<title>QUASAR-QAT Qwen4-35B-A3B GGUF</title>
-<link>https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</link>
-<description>Quantization-aware GGUFs of Qwen4-35B-A3B spanning roughly 10 to 39 GB, with a built-in speculative draft head and standard GGML quant types for llama.cpp, LM Studio and Ollama.</description>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/QUASAR-QAT/Qwen4-35B-A3B-GGUF</guid>
-</item>
-<item>
-<title>Inkling 2 Mini Base: 26.4B open-weight checkpoint released</title>
-<link>https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights</link>
-<description>Thinking Machines Lab released the pre-assistant Inkling 2 Mini Base checkpoint (26.4B total, 5.4B active, Apache 2.0) on Dec 11, with explicit warnings that it has no safety post-training and is not for direct deployment.</description>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aiincontext.com/articles/26-4b-parameter-inkling-2-mini-base-released-as-open-weights</guid>
-</item>
-<item>
-<title>android-agent-harness 2.1.1: guard-only harness for Android/KMP coding agents</title>
-<link>https://pypi.org/project/android-agent-harness/2.1.1/</link>
-<description>A stdlib-only Python harness that adds deterministic Android and Kotlin Multiplatform static and Gradle gates around AI coding agents, released December 10.</description>
-<pubDate>Thu, 10 Dec 2026 09:55:12 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.1.1/</guid>
 </item>
 </channel>
 </rss>
