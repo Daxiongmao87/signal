@@ -5,7 +5,28 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 22:40:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 04:34:00 +0000</lastBuildDate>
+<item>
+<title>Code Copilot Team: enforceable provider-neutral harness for multi-agent coding</title>
+<link>https://github.com/gosha70/code-copilot-team</link>
+<description>MIT harness applying spec-driven workflow, cross-provider peer review and safety rails across Claude Code, Pi and other coding agents, released as v2.2.0.</description>
+<pubDate>Thu, 17 Dec 2026 04:34:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/gosha70/code-copilot-team</guid>
+</item>
+<item>
+<title>HachiNeo turns an Android phone into a local AI coding workstation</title>
+<link>https://github.com/chenshi723/hachineo</link>
+<description>Android 16+ app bundling the Antigravity CLI with 329 no-root Termux Linux tools for on-device development without proot or cloud sandbox.</description>
+<pubDate>Thu, 17 Dec 2026 01:18:30 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/chenshi723/hachineo</guid>
+</item>
+<item>
+<title>Paradigm open-sources Nanocode harness, claims parity with lab harnesses</title>
+<link>https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</link>
+<description>Paradigm's Rust-based Nanocode 1.0 runs frontier coding agents with durable sessions and native backends for Codex, Claude, Antigravity and Pi.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</guid>
+</item>
 <item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
@@ -61,6 +82,13 @@
 <description>December hotfixes nerf Forever raid bosses, improve raid gear drops, and cut alchemy consumable material costs.</description>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</guid>
+</item>
+<item>
+<title>Local LLM releases catalog updated with Nemotron 3.5 Decision 8B and Bienenelfe-Mini</title>
+<link>https://www.llm-releases.com/local-llms</link>
+<description>Catalog of downloadable local-sized models updated Dec 15, headlined by NVIDIA's open 8B Nemotron 3.5 Decision and Aleph Alpha's 11.9B MoE Bienenelfe-Mini.</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.llm-releases.com/local-llms</guid>
 </item>
 <item>
 <title>Players debate whether WoW Forever earns the Classic+ label</title>
@@ -257,34 +285,6 @@
 <description>Roundup of new agent tooling: Cloudflare open-sources its internal security-audit skill for coding agents, Salesforce ships an official skills library, and MiniMax releases an MIT-licensed coding harness arguing the wrapper, not the model, sets task cost.</description>
 <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</guid>
-</item>
-<item>
-<title>Bienenelfe-Mini: A Capable MoE for Research</title>
-<link>https://aleph-alpha.com/en/blog/bienenelfe-mini/</link>
-<description>Aleph Alpha releases Bienenelfe-Mini, an English-German reasoning MoE with 11.9B total and 0.65B active parameters, Apache 2.0 weights on Hugging Face including quantized GGUF builds and checkpoints from every training stage; positioned as a research model, not production.</description>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aleph-alpha.com/en/blog/bienenelfe-mini/</guid>
-</item>
-<item>
-<title>Bienenelfe-Mini Guide: Free 0.65B-Active AI, Research Only</title>
-<link>https://aicoreupdates.com/article/bienenelfe-mini-guide-free-0-65b-active-ai-research-only</link>
-<description>A second look at Aleph Alpha's December 12 Bienenelfe-Mini release, including its GGUF quantizations and the quality drop from Q6_K down to the smallest IQ3 build.</description>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aicoreupdates.com/article/bienenelfe-mini-guide-free-0-65b-active-ai-research-only</guid>
-</item>
-<item>
-<title>News — Local AI</title>
-<link>https://local-ai.net/news/</link>
-<description>December local-AI roundup covering Molmo 3, MiniMax M4 weights pending, and SGLang 1.0.</description>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://local-ai.net/news/</guid>
-</item>
-<item>
-<title>WoW: Forever raids are live, with a design-philosophy podcast</title>
-<link>https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</link>
-<description>Blizzard's December 11 weekly marks the Forever level-60 raids going live and a Forever podcast episode on design philosophy with Josh Greenfield, Nora Mills and Kris Zierhut.</description>
-<pubDate>Fri, 11 Dec 2026 18:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://news.blizzard.com/en-us/article/24319212/wow-forever-raids-are-now-live-forever-podcast-midnight-season-3-delves-and-more-in-wow-weekly</guid>
 </item>
 </channel>
 </rss>
