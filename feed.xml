@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 04:34:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 17:41:27 +0000</lastBuildDate>
+<item>
+<title>Perplexity launches coding agent across local, remote, and cloud environments</title>
+<link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
+<description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
+<pubDate>Thu, 17 Dec 2026 17:41:27 +0000</pubDate>
+<guid isPermaLink="true">https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</guid>
+</item>
 <item>
 <title>Code Copilot Team: enforceable provider-neutral harness for multi-agent coding</title>
 <link>https://github.com/gosha70/code-copilot-team</link>
@@ -278,13 +285,6 @@
 <description>Open-source Apache-2.0 harness that has existing coding agents rebuild a repo to a user-selected spec, with a separate test designer and frozen behaviour checks; the authors report 45.3% fewer code tokens across nine rewrites in a December 7 preprint that is not yet peer reviewed.</description>
 <pubDate>Sun, 13 Dec 2026 00:43:00 +0000</pubDate>
 <guid isPermaLink="true">https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</guid>
-</item>
-<item>
-<title>WoW Forever: Classic Plus, Release Date, Hardcore &amp; OnlyFangs</title>
-<link>https://onlyfangs.me/wow-classic-plus/</link>
-<description>Updated December 13: WoW Forever's first three level-60 raids are open since December 9, and the December 11 hotfix reduced flask material requirements and extended some buffs.</description>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://onlyfangs.me/wow-classic-plus/</guid>
 </item>
 </channel>
 </rss>
