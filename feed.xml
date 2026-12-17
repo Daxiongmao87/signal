@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.harness-hub.org/projects</guid>
 </item>
 <item>
+<title>Sabi-Noema-1.5: 27B open-weight coding model with a LoopRes second pass</title>
+<link>https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</link>
+<description>Sabi released an Apache 2.0 27B model built on Qwen3.8-27B whose routed second pass through middle layers requires patched llama.cpp, vLLM, or SGLang to run as benchmarked; GGUF Q4_K_M is 16 GB.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
@@ -278,13 +285,6 @@
 <description>Updated December 13: WoW Forever's first three level-60 raids are open since December 9, and the December 11 hotfix reduced flask material requirements and extended some buffs.</description>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://onlyfangs.me/wow-classic-plus/</guid>
-</item>
-<item>
-<title>Grafana O11y-1 Flash runs on your 16 GB GPU. Here is the catch</title>
-<link>https://vramlab.dev/en/grafana-o11y-1-gavel-1-local-vram</link>
-<description>Grafana's Dec 10 open-weight release pairs a 27B Qwen3.8-based observability model with 2B and 5B Gavel-1 judge models; sizing runs from 4-bit on 16-24 GB cards to FP8 on 48 GB.</description>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://vramlab.dev/en/grafana-o11y-1-gavel-1-local-vram</guid>
 </item>
 </channel>
 </rss>
