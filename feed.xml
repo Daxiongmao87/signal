@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</guid>
 </item>
 <item>
+<title>zat.env: verification-first agentic coding harness for Claude Code</title>
+<link>https://github.com/peterzat/zat.env</link>
+<description>Minimal Claude Code harness using specs as the control plane, adversarial review as the verification loop, persistent artifacts as inter-session memory, and a pre-push gate blocking unreviewed code.</description>
+<pubDate>Wed, 16 Dec 2026 21:58:09 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/peterzat/zat.env</guid>
+</item>
+<item>
 <title>SLM4ALL-v1 Open-Weights 135M Model Targets Fast Local And Edge AI Inference</title>
 <link>https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</link>
 <description>A critical look at the Dec 14 SLM4ALL-v1 release: a 135M Apache-2.0 fine-tune of SmolLM2-135M-Instruct with no published benchmarks and estimated, not measured, speed claims.</description>
@@ -278,13 +285,6 @@
 <description>Grafana's Dec 10 open-weight release pairs a 27B Qwen3.8-based observability model with 2B and 5B Gavel-1 judge models; sizing runs from 4-bit on 16-24 GB cards to FP8 on 48 GB.</description>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://vramlab.dev/en/grafana-o11y-1-gavel-1-local-vram</guid>
-</item>
-<item>
-<title>Fantasy World Generator 4.40.0 adds a local, one-table VTT</title>
-<link>https://windmilltales.com/news/a-vtt-for-one-table/</link>
-<description>Version 4.40.0 adds a phone-hosted virtual tabletop for in-person play: players join by QR code in their browsers, a TV shows the shared map, and scenes can import Universal VTT files or Foundry modules, all over local Wi-Fi.</description>
-<pubDate>Sat, 12 Dec 2026 22:09:00 +0000</pubDate>
-<guid isPermaLink="true">https://windmilltales.com/news/a-vtt-for-one-table/</guid>
 </item>
 </channel>
 </rss>
