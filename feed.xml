@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</guid>
 </item>
 <item>
+<title>Harness Hub catalog tracks Dec 16-17 coding-agent releases</title>
+<link>https://www.harness-hub.org/projects</link>
+<description>Open-source agent project index updated with mid-December releases including OpenClaw, DeepSeek Harness, Hermes Agent, Claude Code and GStack.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.harness-hub.org/projects</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
@@ -47,6 +54,13 @@
 <description>Vercel AI SDK HarnessAgent v2 adds durable execution so coding-agent runs can recover from crashes across processes, with adapters for Claude Code, Codex, OpenCode and others plus MCP and tool-approval controls.</description>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</guid>
+</item>
+<item>
+<title>SuperQode adds Gemini API CLI inside its CodeGem harness</title>
+<link>https://www.super-agentic.ai/resources/super-posts</link>
+<description>Superagentic's Dec 16 dispatch covers Gemini API CLI support in SuperQode, following its self-hosted coding harness and Harness Lens listings.</description>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.super-agentic.ai/resources/super-posts</guid>
 </item>
 <item>
 <title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
@@ -110,6 +124,13 @@
 <description>Blizzard cut enemy melee damage by 25% and boss health by up to 20% in The Barrow Deeps and Hyjal Summit after their December 9 opening, then cut three Anara Chillwind abilities by 35% on December 11.</description>
 <pubDate>Mon, 14 Dec 2026 14:45:19 +0000</pubDate>
 <guid isPermaLink="true">https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</guid>
+</item>
+<item>
+<title>android-agent-harness 2.2.1 released on PyPI</title>
+<link>https://pypi.org/project/android-agent-harness/2.2.1/</link>
+<description>Lean guard-only harness for Android and Kotlin Multiplatform work, with deterministic static and Gradle gates and no third-party dependencies.</description>
+<pubDate>Mon, 14 Dec 2026 12:20:19 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.1/</guid>
 </item>
 <item>
 <title>android-agent-harness 2.2.0</title>
@@ -203,6 +224,13 @@
 <guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</guid>
 </item>
 <item>
+<title>WoW Forever wiki tracks updates through Dec 14, next major update after mid-February</title>
+<link>https://wowforever.vi.ki/world-of-warcraft-forever/history/60</link>
+<description>Roundup of Forever's post-launch state: Dec 9 raids live, pre-raid class tuning, and Blizzard saying the next major update will be shown after mid-February.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://wowforever.vi.ki/world-of-warcraft-forever/history/60</guid>
+</item>
+<item>
 <title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
 <link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
 <description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
@@ -257,34 +285,6 @@
 <description>Version 4.40.0 adds a phone-hosted virtual tabletop for in-person play: players join by QR code in their browsers, a TV shows the shared map, and scenes can import Universal VTT files or Foundry modules, all over local Wi-Fi.</description>
 <pubDate>Sat, 12 Dec 2026 22:09:00 +0000</pubDate>
 <guid isPermaLink="true">https://windmilltales.com/news/a-vtt-for-one-table/</guid>
-</item>
-<item>
-<title>Bienenelfe-Mini: A Small Research Model With Big Lessons for Local AI</title>
-<link>https://coderlegion.com/38149/bienenelfe-mini-a-small-research-model-with-big-lessons-for-local-ai</link>
-<description>Aleph Alpha released Bienenelfe-Mini on December 12, an 11.9B MoE with about 0.65B active parameters, Apache 2.0 weights, training-stage checkpoints and GGUF builds for local runs.</description>
-<pubDate>Sat, 12 Dec 2026 14:36:46 +0000</pubDate>
-<guid isPermaLink="true">https://coderlegion.com/38149/bienenelfe-mini-a-small-research-model-with-big-lessons-for-local-ai</guid>
-</item>
-<item>
-<title>A Hill to Die On: Star Wars FFG system 0.5.5 Beta for Foundry v14</title>
-<link>https://www.patreon.com/ahilltodieon/posts/weekly-update-178006976</link>
-<description>The unofficial Star Wars FFG system for Foundry VTT v14 reaches 0.5.5 Beta on a single shared GitHub release manifest, alongside Director of Realms alpha work on generated starship decks, interactive hazards and a narrator window.</description>
-<pubDate>Sat, 12 Dec 2026 06:34:16 +0000</pubDate>
-<guid isPermaLink="true">https://www.patreon.com/ahilltodieon/posts/weekly-update-178006976</guid>
-</item>
-<item>
-<title>Hermux: Hermes Agent as a native Android app running in Termux</title>
-<link>https://github.com/omarqaterge/hermes-mobile-app</link>
-<description>MIT-licensed Android app that runs the open-source Hermes Agent on-device via Termux, with notifications, voice, and per-chat access levels; no root required.</description>
-<pubDate>Sat, 12 Dec 2026 00:56:04 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/omarqaterge/hermes-mobile-app</guid>
-</item>
-<item>
-<title>The Harness Is the Product: Cloudflare, Salesforce and MiniMax Ship Agent Skills</title>
-<link>https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</link>
-<description>Roundup of new agent tooling: Cloudflare open-sources its internal security-audit skill for coding agents, Salesforce ships an official skills library, and MiniMax releases an MIT-licensed coding harness arguing the wrapper, not the model, sets task cost.</description>
-<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://medium.com/@lssmj2014/the-harness-is-the-product-cloudflare-salesforce-and-minimax-ship-agent-skills-day-303-0b1d6aa0c7eb</guid>
 </item>
 </channel>
 </rss>
