@@ -154,6 +154,13 @@
 <guid isPermaLink="true">https://www.llm-releases.com/local-llms</guid>
 </item>
 <item>
+<title>Kinetic 0.1.1: Rust GGUF inference engine</title>
+<link>https://github.com/Veloresearch/kinetic</link>
+<description>Open-source Rust engine runs GGUF models on CPU and NVIDIA/AMD/Intel/Apple GPUs from one binary; 0.1.1 adds Qwen4-35B-A3B on 6GB NVIDIA cards and LFM3 image/sound support.</description>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/Veloresearch/kinetic</guid>
+</item>
+<item>
 <title>Players debate whether WoW Forever earns the Classic+ label</title>
 <link>https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</link>
 <description>A forum thread argues Forever's recycled items, raid-logging loop, and overtuned raids fall short of its BlizzCon Classic+ promises.</description>
@@ -278,13 +285,6 @@
 <description>Roundup of Forever's post-launch state: Dec 9 raids live, pre-raid class tuning, and Blizzard saying the next major update will be shown after mid-February.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://wowforever.vi.ki/world-of-warcraft-forever/history/60</guid>
-</item>
-<item>
-<title>Pioupiou JEPA 1.8: a transformer-free 2B local model that runs on CPU alone</title>
-<link>https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</link>
-<description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
-<pubDate>Sun, 13 Dec 2026 23:28:42 +0000</pubDate>
-<guid isPermaLink="true">https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</guid>
 </item>
 </channel>
 </rss>
