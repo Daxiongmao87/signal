@@ -49,6 +49,27 @@
 <guid isPermaLink="true">https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</guid>
 </item>
 <item>
+<title>A 27B Model That Thinks Twice in 16 GB</title>
+<link>https://kartalio.com/kartaworld/pulse/sabi-noema-1-5-local-27b-loopres-2026</link>
+<description>Sabi's Noema-1.5 loops middle layers of a Qwen3.8-27B base for extra depth, with a 16 GB Q4_K_M GGUF under Apache 2.0.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://kartalio.com/kartaworld/pulse/sabi-noema-1-5-local-27b-loopres-2026</guid>
+</item>
+<item>
+<title>Mistral 5 Nano hits LM Studio</title>
+<link>https://aicrier.com/post/i9vccocy20lxxagtst9t</link>
+<description>Mistral's 95B-total, 6.7B-active MoE preview arrives as a 55.2 GB GGUF in LM Studio for high-memory local rigs.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aicrier.com/post/i9vccocy20lxxagtst9t</guid>
+</item>
+<item>
+<title>VT Code (vinhnx): open-source coding agent</title>
+<link>https://www.harness-hub.org/projects/vt-code</link>
+<description>Rust terminal coding agent VT Code reaches 0.192.0, with TUI, headless mode, ACP support and local-model options via LM Studio and Ollama.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.harness-hub.org/projects/vt-code</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
@@ -103,6 +124,13 @@
 <description>Paradigm open-sources Nanocode 1.0, a Rust durable harness for cloud coding agents with Code Mode tool composition, lazy sandboxes, and native backends for Codex, Claude, Antigravity, and Pi.</description>
 <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.paradigm.xyz/writing/nanocode</guid>
+</item>
+<item>
+<title>jeamy/pi-termux-mobile</title>
+<link>https://github.com/jeamy/pi-termux-mobile</link>
+<description>Experimental Android app embeds Termux-built binaries and a Pi coding-agent harness behind a local WebView bridge.</description>
+<pubDate>Tue, 15 Dec 2026 13:21:38 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/jeamy/pi-termux-mobile</guid>
 </item>
 <item>
 <title>Microsoft Freehand Agent Harness Beats Codex, Claude Code on Benchmarks</title>
@@ -257,34 +285,6 @@
 <description>Ricuicui's noncommercial JEPA model skips transformers and next-token prediction, needs a custom Rust engine instead of llama.cpp, and is strong on spelling and summaries but weak on code and math.</description>
 <pubDate>Sun, 13 Dec 2026 23:28:42 +0000</pubDate>
 <guid isPermaLink="true">https://lockergnome.com/pioupiou-jepa-transformer-free-ai-model-cpu/</guid>
-</item>
-<item>
-<title>ASTRO-Harness: a local terminal-first harness with scope, budgets, and audit trail</title>
-<link>https://github.com/UmTioAii/ASTRO-Harness</link>
-<description>Alpha Bun and TypeScript harness for AI coding agents with per-agent scope, cost budgets and quotas, approvals, and an append-only audit trail.</description>
-<pubDate>Sun, 13 Dec 2026 18:23:44 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/UmTioAii/ASTRO-Harness</guid>
-</item>
-<item>
-<title>Ditching LM Studio for upstream llama.cpp, measured</title>
-<link>https://www.kheloai.com/offline-ai/ditching-lm-studio-for-llamacpp-upstream-performance-gains-and-multimodal-f</link>
-<description>An argument for running upstream llama.cpp directly instead of GUI wrappers, citing 5-20% throughput gains, 0.8-1.5 GB reclaimed, and day-one access to multimodal and KV-cache features.</description>
-<pubDate>Sun, 13 Dec 2026 14:01:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.kheloai.com/offline-ai/ditching-lm-studio-for-llamacpp-upstream-performance-gains-and-multimodal-f</guid>
-</item>
-<item>
-<title>QUASAR-QAT releases Swift-Qwen4-35B-A3B GGUFs from IQ1_S to Q8_0</title>
-<link>https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF</link>
-<description>Quantization-aware GGUF tiers for the reasoning-efficiency Swift fine-tune of Qwen4-35B-A3B, spanning 9.74 GB to 38.61 GB with a built-in MTP draft head and vision projector.</description>
-<pubDate>Sun, 13 Dec 2026 03:58:48 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/QUASAR-QAT/Swift-Qwen4-35B-A3B-GGUF</guid>
-</item>
-<item>
-<title>Nvidia's Nanolize harness rewrites repositories to cut coding-agent token costs</title>
-<link>https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</link>
-<description>Open-source Apache-2.0 harness that has existing coding agents rebuild a repo to a user-selected spec, with a separate test designer and frozen behaviour checks; the authors report 45.3% fewer code tokens across nine rewrites in a December 7 preprint that is not yet peer reviewed.</description>
-<pubDate>Sun, 13 Dec 2026 00:43:00 +0000</pubDate>
-<guid isPermaLink="true">https://news.nakoda.ai/article/nvidia-nanolize-coding-agents-rewrite-repositories-less-code</guid>
 </item>
 </channel>
 </rss>
