@@ -5,7 +5,21 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 17:41:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:30:50 +0000</lastBuildDate>
+<item>
+<title>HarnessAgent v2 adds durable execution to Vercel's AI SDK</title>
+<link>https://appdevelopermagazine.com/harnessagent-v2-adds-durable-execution/</link>
+<description>Vercel's Dec 16 HarnessAgent v2 rebuilds its agent harness around durable execution, with crash recovery, cross-process sessions, adapters for Claude Code, Codex, OpenCode and Pi, plus MCP and tool-approval controls.</description>
+<pubDate>Fri, 18 Dec 2026 16:30:50 +0000</pubDate>
+<guid isPermaLink="true">https://appdevelopermagazine.com/harnessagent-v2-adds-durable-execution/</guid>
+</item>
+<item>
+<title>Sabi Noema-1.5: 27B open-weight model built on Qwen3.8-27B</title>
+<link>https://www.theneuron.ai/news/one-ai-spent-10-hours-getting-doom-to-run-another-learned-to-make-espresso/</link>
+<description>Sabi released Noema-1.5, a 27B Apache 2.0 model derived from Qwen3.8-27B with a 256K context and a looped middle-layer design; local 4-bit builds are about 16 GB, but stock engines can silently skip the second pass without Sabi's patches.</description>
+<pubDate>Thu, 17 Dec 2026 17:55:21 +0000</pubDate>
+<guid isPermaLink="true">https://www.theneuron.ai/news/one-ai-spent-10-hours-getting-doom-to-run-another-learned-to-make-espresso/</guid>
+</item>
 <item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
@@ -70,11 +84,25 @@
 <guid isPermaLink="true">https://www.harness-hub.org/projects/vt-code</guid>
 </item>
 <item>
+<title>Perplexity for Engineering launches a model-switching coding agent</title>
+<link>https://ai-news.phoenixventurestudios.com/perplexity-for-engineering-coding-agent-60-2-index-two-models/</link>
+<description>Perplexity's Dec 17 coding agent keeps session and codebase context in its Code Mode harness while routing tasks across models from rival labs and open weights, in a Mac app and a macOS/Linux CLI.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://ai-news.phoenixventurestudios.com/perplexity-for-engineering-coding-agent-60-2-index-two-models/</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
 <pubDate>Wed, 16 Dec 2026 22:40:00 +0000</pubDate>
 <guid isPermaLink="true">https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</guid>
+</item>
+<item>
+<title>WoW Forever Hardcore ruleset dated for February 4, 2027</title>
+<link>https://GameRant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
+<description>Blizzard detailed Forever's Hardcore ruleset for Feb 4, 2027: permanent death, an optional Self-Found mode with no trading, auction house or mail, disabled battlegrounds, and anti-griefing penalties up to account closure.</description>
+<pubDate>Wed, 16 Dec 2026 22:40:00 +0000</pubDate>
+<guid isPermaLink="true">https://GameRant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</guid>
 </item>
 <item>
 <title>zat.env: verification-first agentic coding harness for Claude Code</title>
@@ -257,34 +285,6 @@
 <description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
-</item>
-<item>
-<title>LFM3-1.7B Pascal sm_61 GGUF: audited K-quants for old NVIDIA cards</title>
-<link>https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</link>
-<description>Liquid AI's LFM3-1.7B quantized strictly to linear Q4_K/Q6_K/Q8_0 for Pascal GPUs, with a binary tensor audit and checksums; the Q4_K file is 0.98 GiB for 2 GB cards.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</guid>
-</item>
-<item>
-<title>Qwen3.5-9B Pascal sm_61 GGUF: audited K-quants for 8-16 GB Pascal GPUs</title>
-<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</link>
-<description>The same Pascal factory's Qwen3.5-9B release: coding LoRA plus strict linear K-quants, 5.19 GiB at Q4_K, audited to contain no BF16, IQ, or sub-byte tensors.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</guid>
-</item>
-<item>
-<title>Qwen3.5-4B Pascal sm_61 GGUF: audited K-quants for 4-6 GB Pascal GPUs</title>
-<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</link>
-<description>The Pascal factory's Qwen3.5-4B release: coding/tool LoRA, imatrix calibration, and strict linear Q4_K/Q6_K/Q8_0 GGUFs audited to contain no BF16, IQ, or sub-byte tensors; Q4_K is 2.37 GiB.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</guid>
-</item>
-<item>
-<title>WoW Forever wiki tracks updates through Dec 14, next major update after mid-February</title>
-<link>https://wowforever.vi.ki/world-of-warcraft-forever/history/60</link>
-<description>Roundup of Forever's post-launch state: Dec 9 raids live, pre-raid class tuning, and Blizzard saying the next major update will be shown after mid-February.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://wowforever.vi.ki/world-of-warcraft-forever/history/60</guid>
 </item>
 </channel>
 </rss>
