@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 17 Dec 2026 17:41:27 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:51:44 +0000</lastBuildDate>
+<item>
+<title>LLM Hub relaunches on Google Play testing; Desktop 0.1.4 out</title>
+<link>https://github.com/timmyy123/LLM-Hub</link>
+<description>Open-source on-device LLM app returns to Google Play under a new bundle ID via closed testing, with LLM Hub Desktop 0.1.4 for Windows, macOS and Linux and Termux agent/Codex modes on Android.</description>
+<pubDate>Sat, 19 Dec 2026 00:51:44 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/timmyy123/LLM-Hub</guid>
+</item>
 <item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
@@ -278,13 +285,6 @@
 <description>The Pascal factory's Qwen3.5-4B release: coding/tool LoRA, imatrix calibration, and strict linear Q4_K/Q6_K/Q8_0 GGUFs audited to contain no BF16, IQ, or sub-byte tensors; Q4_K is 2.37 GiB.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-4B-Pascal-sm61-GGUF</guid>
-</item>
-<item>
-<title>WoW Forever wiki tracks updates through Dec 14, next major update after mid-February</title>
-<link>https://wowforever.vi.ki/world-of-warcraft-forever/history/60</link>
-<description>Roundup of Forever's post-launch state: Dec 9 raids live, pre-raid class tuning, and Blizzard saying the next major update will be shown after mid-February.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://wowforever.vi.ki/world-of-warcraft-forever/history/60</guid>
 </item>
 </channel>
 </rss>
