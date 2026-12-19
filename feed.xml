@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:51:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 02:11:43 +0000</lastBuildDate>
+<item>
+<title>WoW Forever players ask what the game is meant to be</title>
+<link>https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</link>
+<description>A forum thread presses Blizzard on Forever's direction, arguing viable-spec promises and reimagined best-in-slot gear have given way to totem-bot roles and raid nerfs a month after launch.</description>
+<pubDate>Sat, 19 Dec 2026 02:11:43 +0000</pubDate>
+<guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</guid>
+</item>
 <item>
 <title>LLM Hub relaunches on Google Play testing; Desktop 0.1.4 out</title>
 <link>https://github.com/timmyy123/LLM-Hub</link>
@@ -278,13 +285,6 @@
 <description>Liquid AI's LFM3-1.7B quantized strictly to linear Q4_K/Q6_K/Q8_0 for Pascal GPUs, with a binary tensor audit and checksums; the Q4_K file is 0.98 GiB for 2 GB cards.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</guid>
-</item>
-<item>
-<title>Qwen3.5-9B Pascal sm_61 GGUF: audited K-quants for 8-16 GB Pascal GPUs</title>
-<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</link>
-<description>The same Pascal factory's Qwen3.5-9B release: coding LoRA plus strict linear K-quants, 5.19 GiB at Q4_K, audited to contain no BF16, IQ, or sub-byte tensors.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</guid>
 </item>
 </channel>
 </rss>
