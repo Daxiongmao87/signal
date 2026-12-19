@@ -5,14 +5,7 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:30:00 +0000</lastBuildDate>
-<item>
-<title>agentic-coding-harness 0.49.0: meter Claude Code, Codex, OpenCode and other agents from one CLI</title>
-<link>https://registry.npmjs.org/agentic-coding-harness</link>
-<description>Version 0.49.0 of the MIT-licensed harness runner normalizes events and cost accounting across major coding-agent CLIs, with A/B variant comparison and replayable run artifacts.</description>
-<pubDate>Sat, 19 Dec 2026 10:30:00 +0000</pubDate>
-<guid isPermaLink="true">https://registry.npmjs.org/agentic-coding-harness</guid>
-</item>
+<lastBuildDate>Sat, 19 Dec 2026 00:51:44 +0000</lastBuildDate>
 <item>
 <title>LLM Hub relaunches on Google Play testing; Desktop 0.1.4 out</title>
 <link>https://github.com/timmyy123/LLM-Hub</link>
@@ -89,13 +82,6 @@
 <description>Early tests of OpenBMB's 15B total / 2.5B active MoE show fast local decode from the official Q4_K_M GGUF, with tool-use and agentic-coding limits noted.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://beyondthe.news/dossiers/minicpm5-15b-a2-5b-local-agent-inference-december-2026</guid>
-</item>
-<item>
-<title>Perplexity for Engineering: model-agnostic coding harness with SSH dispatch</title>
-<link>https://jioai.tech/articles/perplexity-for-engineering-explained-multi-model-code-mode-ssh-remote</link>
-<description>Perplexity's Dec 17 coding harness keeps context in the harness layer so developers can switch between Gemini, Claude and GPT mid-task and dispatch jobs over SSH to remote Linux or GPU servers.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://jioai.tech/articles/perplexity-for-engineering-explained-multi-model-code-mode-ssh-remote</guid>
 </item>
 <item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
@@ -285,6 +271,20 @@
 <description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
+</item>
+<item>
+<title>LFM3-1.7B Pascal sm_61 GGUF: audited K-quants for old NVIDIA cards</title>
+<link>https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</link>
+<description>Liquid AI's LFM3-1.7B quantized strictly to linear Q4_K/Q6_K/Q8_0 for Pascal GPUs, with a binary tensor audit and checksums; the Q4_K file is 0.98 GiB for 2 GB cards.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</guid>
+</item>
+<item>
+<title>Qwen3.5-9B Pascal sm_61 GGUF: audited K-quants for 8-16 GB Pascal GPUs</title>
+<link>https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</link>
+<description>The same Pascal factory's Qwen3.5-9B release: coding LoRA plus strict linear K-quants, 5.19 GiB at Q4_K, audited to contain no BF16, IQ, or sub-byte tensors.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/Qwen3.5-9B-Pascal-sm61-GGUF</guid>
 </item>
 </channel>
 </rss>
