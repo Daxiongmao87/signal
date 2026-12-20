@@ -49,11 +49,32 @@
 <guid isPermaLink="true">https://www.fire-phoenix.ltd/site/blog/67/</guid>
 </item>
 <item>
+<title>The open-source local AI stack: latest releases as of December 19</title>
+<link>https://bluefort.ai/open-source-ai-toolkit/</link>
+<description>Release tracker updated December 19 listing Unsloth v0.1.939-beta with Muse Glimmer 1.5 support, Axolotl v0.22.0 from December 14, and TRL v1.20.0 from December 9.</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://bluefort.ai/open-source-ai-toolkit/</guid>
+</item>
+<item>
+<title>Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model, and muse-inference</title>
+<link>https://news.promptgoblins.ai/event/meta-unveils-muse-glimmer-1-5-a-dense-30b-open-weight-model-and-muse-inference</link>
+<description>Meta released a dense 30B Apache 2.0 multimodal model aimed at a single consumer GPU or 32GB Mac, alongside a local inference engine for Apple Silicon, NVIDIA and AMD GPUs; benchmark claims are Meta-reported.</description>
+<pubDate>Fri, 18 Dec 2026 22:30:58 +0000</pubDate>
+<guid isPermaLink="true">https://news.promptgoblins.ai/event/meta-unveils-muse-glimmer-1-5-a-dense-30b-open-weight-model-and-muse-inference</guid>
+</item>
+<item>
 <title>Meta releases Muse Glimmer 1.5, a 30B open-weights model for agentic coding on a single consumer GPU</title>
 <link>https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</link>
 <description>Meta's Apache 2.0 Glimmer 1.5 is a dense ~30B multimodal model with 1M+ context, INT4 and NVFP4 builds for 24-32GB consumer machines, and a companion muse-inference local engine.</description>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</guid>
+</item>
+<item>
+<title>New open-weight models in December 2026: where to run them</title>
+<link>https://blog.lightchain.ai/blog-details/new-open-weight-models-december-2026</link>
+<description>A December 1-17 roundup of open-weight releases, from Qwen4-35B-A3B for local hardware to DeepSeek-V4.1-Flash-1214, Hydra 1 Flash, Mistral 5 previews and Nemotron 3.5 Decision, with sizes and licenses.</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://blog.lightchain.ai/blog-details/new-open-weight-models-december-2026</guid>
 </item>
 <item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
@@ -264,27 +285,6 @@
 <description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
 <pubDate>Mon, 14 Dec 2026 05:22:05 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/The-Anthropocene/ade</guid>
-</item>
-<item>
-<title>The Battlefield Beyond the Model: Agent Harnesses Are Becoming a New Competitive Layer</title>
-<link>https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</link>
-<description>A December 14 roundup of the week's agent-harness moves: DeepSeek Harness v0.3.0-rc.1 connectors, Charmbracelet Crush v1.0.0's shared terminal, Google AI Ultra's third-party coding-agent pilot, and the AI Hulud worm poisoning agent config files.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
-</item>
-<item>
-<title>SLM4ALL-v1: a 135M open-weights model for local and edge inference</title>
-<link>https://nvdium.com/en/articles/886000582</link>
-<description>A 134.5M-parameter Apache 2.0 Llama-architecture model in about 257 MB of safetensors with an 8K context, aimed at lightweight chat, routing and edge use rather than complex reasoning.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://nvdium.com/en/articles/886000582</guid>
-</item>
-<item>
-<title>Harness engineering, measured: Freehand, Anthropic, and MIT CSAIL in nine days</title>
-<link>https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</link>
-<description>A synthesis of December's harness results: Microsoft's minimal Freehand beat first-party harnesses on frontier models but lost on lower-tier ones, alongside Anthropic's anti-pattern list and MIT CSAIL's activation-context work.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</guid>
 </item>
 </channel>
 </rss>
