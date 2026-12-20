@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</guid>
 </item>
 <item>
+<title>Meta releases Muse Glimmer 1.5, a 30B open-weights model for agentic coding on a single consumer GPU</title>
+<link>https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</link>
+<description>Meta's Apache 2.0 Glimmer 1.5 is a dense ~30B multimodal model with 1M+ context, INT4 and NVFP4 builds for 24-32GB consumer machines, and a companion muse-inference local engine.</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</guid>
+</item>
+<item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
 <description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
@@ -278,13 +285,6 @@
 <description>Latest Forever updates including patch 1.60.1, raid tuning changes, and a level-10 free trial.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://warcraftmaps.com/news/tag/blizzard</guid>
-</item>
-<item>
-<title>Introducing SLM4ALL-v1: A 135M-Parameter Open-Weights Model for Fast Local and Edge Inference</title>
-<link>https://nvdium.com/en/articles/131987655</link>
-<description>A tiny 135M Apache 2.0 model aimed at fast local and edge inference, shipping in safetensors with an 8K context window.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://nvdium.com/en/articles/131987655</guid>
 </item>
 </channel>
 </rss>
