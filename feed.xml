@@ -98,6 +98,13 @@
 <guid isPermaLink="true">https://beyondthe.news/dossiers/minicpm5-15b-a2-5b-local-agent-inference-december-2026</guid>
 </item>
 <item>
+<title>Perplexity Tops Coding Index Despite 2.6× Task Cost</title>
+<link>https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</link>
+<description>Perplexity for Engineering's model-switching coding harness tied for the top Artificial Analysis Coding Agent Index score, but at a much higher average cost per task than its rival.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
@@ -278,13 +285,6 @@
 <description>Unsloth's latest beta adds Qwen4 fixes and monitoring as it grows from a LoRA library into a local run-and-train workbench.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://andrew.ooo/posts/unsloth-review-local-ui-run-train-llms/</guid>
-</item>
-<item>
-<title>femto-mini-1.0: Run Inkling 2 Mini on an 8 GB GPU</title>
-<link>https://femto.ai/blog/inkling-mini-1p1</link>
-<description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
 </item>
 </channel>
 </rss>
