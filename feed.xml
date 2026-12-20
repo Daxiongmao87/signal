@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://github.com/timmyy123/LLM-Hub</guid>
 </item>
 <item>
+<title>Critique replaces OpenCode with CRAH, an in-process review harness</title>
+<link>https://www.critique.sh/blog/introducing-crah-review-harness</link>
+<description>Critique Review CLI drops spawning an external OpenCode server for CRAH, an in-process TypeScript harness with read-only inspection primitives, proof gates, and MCP host or local-adapter modes using an existing coding-agent plan.</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.critique.sh/blog/introducing-crah-review-harness</guid>
+</item>
+<item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
 <description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
@@ -278,13 +285,6 @@
 <description>A 6.2 GB quantized GGUF of Inkling 2 Mini with custom llama.cpp kernels, aimed at 8 GB consumer GPUs with long context.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://femto.ai/blog/inkling-mini-1p1</guid>
-</item>
-<item>
-<title>LFM3-1.7B Pascal sm_61 GGUF: audited K-quants for old NVIDIA cards</title>
-<link>https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</link>
-<description>Liquid AI's LFM3-1.7B quantized strictly to linear Q4_K/Q6_K/Q8_0 for Pascal GPUs, with a binary tensor audit and checksums; the Q4_K file is 0.98 GiB for 2 GB cards.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Beer-Gut-Boomer/LFM3-1.7B-Pascal-sm61-GGUF</guid>
 </item>
 </channel>
 </rss>
