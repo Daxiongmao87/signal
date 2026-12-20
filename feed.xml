@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</guid>
 </item>
 <item>
+<title>Axolotl 0.22 and Unsloth betas push fine-tuning tools into inference</title>
+<link>https://www.fire-phoenix.ltd/site/blog/67/</link>
+<description>Axolotl 0.22.0 (Dec 14) adds NVFP4/MoE training and async GRPO on TRL, while four Unsloth betas through Dec 19 bundle a local inference studio — both frameworks now cover running the model, not just training it.</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.fire-phoenix.ltd/site/blog/67/</guid>
+</item>
+<item>
 <title>Meta releases Muse Glimmer 1.5, a 30B open-weights model for agentic coding on a single consumer GPU</title>
 <link>https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</link>
 <description>Meta's Apache 2.0 Glimmer 1.5 is a dense ~30B multimodal model with 1M+ context, INT4 and NVFP4 builds for 24-32GB consumer machines, and a companion muse-inference local engine.</description>
@@ -278,13 +285,6 @@
 <description>A synthesis of December's harness results: Microsoft's minimal Freehand beat first-party harnesses on frontier models but lost on lower-tier ones, alongside Anthropic's anti-pattern list and MIT CSAIL's activation-context work.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</guid>
-</item>
-<item>
-<title>What a 135M-Parameter Model Is Actually Good For at the Edge</title>
-<link>https://huggingface.blog/blog/tmk-ai-introducing-slm4all-v1-a-135m-parameter-open-weigh/</link>
-<description>SLM4ALL-v1 is a 135M Apache-2.0 Llama-style model packaged for fast local and edge inference.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.blog/blog/tmk-ai-introducing-slm4all-v1-a-135m-parameter-open-weigh/</guid>
 </item>
 </channel>
 </rss>
