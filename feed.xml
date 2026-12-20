@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 02:11:43 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 14:47:11 +0000</lastBuildDate>
+<item>
+<title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
+<link>https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</link>
+<description>Perplexity's rebuilt agent harness uses a small code-native tool set and asynchronous compaction, with reported cache-hit and blocking-time gains.</description>
+<pubDate>Sat, 19 Dec 2026 14:47:11 +0000</pubDate>
+<guid isPermaLink="true">https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</guid>
+</item>
 <item>
 <title>WoW Forever players ask what the game is meant to be</title>
 <link>https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</link>
@@ -278,13 +285,6 @@
 <description>SLM4ALL-v1 is a 135M Apache-2.0 Llama-style model packaged for fast local and edge inference.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.blog/blog/tmk-ai-introducing-slm4all-v1-a-135m-parameter-open-weigh/</guid>
-</item>
-<item>
-<title>WoW Forever Blizzard news</title>
-<link>https://warcraftmaps.com/news/tag/blizzard</link>
-<description>Latest Forever updates including patch 1.60.1, raid tuning changes, and a level-10 free trial.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://warcraftmaps.com/news/tag/blizzard</guid>
 </item>
 </channel>
 </rss>
