@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.critique.sh/blog/introducing-crah-review-harness</guid>
 </item>
 <item>
+<title>Strata 0.2.35 brings Mistral's 95B NemoChonk model to consumer GPUs</title>
+<link>https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</link>
+<description>Strata 0.2.35 adds an engine for Mistral's 95B-total, ~6.7B-active MoE preview, offloading sparse experts across GPU, RAM and SSD for cards as small as 12 GB, plus AMD, Intel and Mac reliability fixes.</description>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</guid>
+</item>
+<item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
 <description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
@@ -278,13 +285,6 @@
 <description>A tiny 135M Apache 2.0 model aimed at fast local and edge inference, shipping in safetensors with an 8K context window.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://nvdium.com/en/articles/131987655</guid>
-</item>
-<item>
-<title>Unsloth Review 2026: Local UI to Run and Train LLMs</title>
-<link>https://andrew.ooo/posts/unsloth-review-local-ui-run-train-llms/</link>
-<description>Unsloth's latest beta adds Qwen4 fixes and monitoring as it grows from a LoRA library into a local run-and-train workbench.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://andrew.ooo/posts/unsloth-review-local-ui-run-train-llms/</guid>
 </item>
 </channel>
 </rss>
