@@ -133,6 +133,13 @@
 <guid isPermaLink="true">https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</guid>
 </item>
 <item>
+<title>Datanito-OSS-1-1.5B: 1.23 GB Open-Weight LLM Offline</title>
+<link>https://miladsaraf.com/articles/datanito-oss-1-1-5b</link>
+<description>A 1.5B-class Apache-2.0 model shipped as a 1.23 GB IQ4_XS GGUF for offline local chat, coding help, and tool calling, with published limits on JSON and tool-call accuracy.</description>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://miladsaraf.com/articles/datanito-oss-1-1-5b</guid>
+</item>
+<item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
 <link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
@@ -278,13 +285,6 @@
 <description>A 134.5M-parameter Apache 2.0 Llama-architecture model in about 257 MB of safetensors with an 8K context, aimed at lightweight chat, routing and edge use rather than complex reasoning.</description>
 <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://nvdium.com/en/articles/886000582</guid>
-</item>
-<item>
-<title>Harness engineering, measured: Freehand, Anthropic, and MIT CSAIL in nine days</title>
-<link>https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</link>
-<description>A synthesis of December's harness results: Microsoft's minimal Freehand beat first-party harnesses on frontier models but lost on lower-tier ones, alongside Anthropic's anti-pattern list and MIT CSAIL's activation-context work.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://launchkudos.com/news/what-is-harness-engineering-ai-coding-agent-harness</guid>
 </item>
 </channel>
 </rss>
