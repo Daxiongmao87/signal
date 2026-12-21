@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 14:47:11 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:10:43 +0000</lastBuildDate>
+<item>
+<title>WoW Forever vs Private Servers: Where Classic Players Play</title>
+<link>https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</link>
+<description>After Dec 16-18 raid nerfs and cheaper consumables, logged Forever clears climbed by Dec 20, while private Classic+ realms keep opening fresh phases into late December and January.</description>
+<pubDate>Mon, 21 Dec 2026 10:10:43 +0000</pubDate>
+<guid isPermaLink="true">https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</guid>
+</item>
 <item>
 <title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
 <link>https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</link>
@@ -278,13 +285,6 @@
 <description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
 <pubDate>Mon, 14 Dec 2026 05:22:05 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/The-Anthropocene/ade</guid>
-</item>
-<item>
-<title>The Battlefield Beyond the Model: Agent Harnesses Are Becoming a New Competitive Layer</title>
-<link>https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</link>
-<description>A December 14 roundup of the week's agent-harness moves: DeepSeek Harness v0.3.0-rc.1 connectors, Charmbracelet Crush v1.0.0's shared terminal, Google AI Ultra's third-party coding-agent pilot, and the AI Hulud worm poisoning agent config files.</description>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
 </item>
 </channel>
 </rss>
