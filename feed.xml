@@ -63,13 +63,6 @@
 <guid isPermaLink="true">https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</guid>
 </item>
 <item>
-<title>Muse Glimmer 1.5: Meta's 30B Open Model, DeepSWE 74.1</title>
-<link>https://explainx.ai/blog/meta-muse-glimmer-1-5-30b-open-weights-muse-inference-local-agents-apache-2-december-2026</link>
-<description>Meta's 30B dense Apache 2.0 Glimmer 1.5 targets local coding and agents on a single consumer GPU, alongside the open muse-inference engine, with most benchmark scores still Meta-reported.</description>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://explainx.ai/blog/meta-muse-glimmer-1-5-30b-open-weights-muse-inference-local-agents-apache-2-december-2026</guid>
-</item>
-<item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
 <link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
 <description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
@@ -152,13 +145,6 @@
 <description>A 1.5B-class Apache-2.0 model shipped as a 1.23 GB IQ4_XS GGUF for offline local chat, coding help, and tool calling, with published limits on JSON and tool-call accuracy.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://miladsaraf.com/articles/datanito-oss-1-1-5b</guid>
-</item>
-<item>
-<title>Perplexity for Engineering Ships a Multi-Model Coding Agent</title>
-<link>https://subagentic.ai/posts/perplexity-for-engineering-launch/</link>
-<description>Perplexity's engineering agent keeps one Code Mode harness while switching frontier models mid-task, running on a laptop, workstation or remote Linux/GPU server for Pro and Max plans.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://subagentic.ai/posts/perplexity-for-engineering-launch/</guid>
 </item>
 <item>
 <title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
@@ -285,6 +271,20 @@
 <description>Release of a guard-only engineering harness with deterministic Android and Kotlin Multiplatform gates.</description>
 <pubDate>Mon, 14 Dec 2026 12:10:39 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.0/</guid>
+</item>
+<item>
+<title>Atlas ADE: a meta-harness that queues parallel coding agents card by card</title>
+<link>https://github.com/The-Anthropocene/ade</link>
+<description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
+<pubDate>Mon, 14 Dec 2026 05:22:05 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/The-Anthropocene/ade</guid>
+</item>
+<item>
+<title>The Battlefield Beyond the Model: Agent Harnesses Are Becoming a New Competitive Layer</title>
+<link>https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</link>
+<description>A December 14 roundup of the week's agent-harness moves: DeepSeek Harness v0.3.0-rc.1 connectors, Charmbracelet Crush v1.0.0's shared terminal, Google AI Ultra's third-party coding-agent pilot, and the AI Hulud worm poisoning agent config files.</description>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.knowflowhub.com/en/content/article/2026-12-14/agent-harness-workbench-layer</guid>
 </item>
 </channel>
 </rss>
