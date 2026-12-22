@@ -5,7 +5,21 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:10:43 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:53:53 +0000</lastBuildDate>
+<item>
+<title>Microsoft FreeHand: minimalist agent harness for autonomous coding</title>
+<link>https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</link>
+<description>A look at Microsoft's FreeHand preview, which gives a frontier model one Bash tool and a short prompt instead of a dense toolkit, with reported gains across 11 settings and a no-sandbox warning.</description>
+<pubDate>Mon, 21 Dec 2026 23:53:53 +0000</pubDate>
+<guid isPermaLink="true">https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</guid>
+</item>
+<item>
+<title>APEX: Qwen4-35B-A3B running offline on an Android phone via Termux</title>
+<link>https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</link>
+<description>A from-scratch Android inference engine runs the 35B MoE Qwen4-35B-A3B fully on-phone at a claimed 18-27 tok/s on Snapdragon 8 Elite Gen 5, installed through Termux with a local-only API.</description>
+<pubDate>Mon, 21 Dec 2026 10:32:22 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</guid>
+</item>
 <item>
 <title>WoW Forever vs Private Servers: Where Classic Players Play</title>
 <link>https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</link>
@@ -19,6 +33,20 @@
 <description>Google Research released Harness² under Apache 2.0, optimizing eight harness layers around frozen model weights and reporting double-digit gains on some agent benchmarks with OpenCode and Codex executors.</description>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://solved.ro/news/2026-12-21-harness2-recursive-agent-harnessing/</guid>
+</item>
+<item>
+<title>WoW Forever one month in: what the community is saying</title>
+<link>https://umgamer.com/ja-jp/articles/wow-forever-one-month-in-what-the-community-is-saying</link>
+<description>One month after launch and a week after raids opened, a community roundup weighs the new quests and zones against quieter leveling areas, dungeon-reset limits and battleground tuning.</description>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://umgamer.com/ja-jp/articles/wow-forever-one-month-in-what-the-community-is-saying</guid>
+</item>
+<item>
+<title>Perplexity for Engineering: context lives in the harness, swap models mid-task</title>
+<link>https://zhichai.net/en/topic/178637865</link>
+<description>Perplexity's Dec 17 coding harness keeps history, codebase knowledge and permissions outside any one model, routes work to remote machines over SSH, and topped an independent coding-agent index at a steep per-task cost.</description>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://zhichai.net/en/topic/178637865</guid>
 </item>
 <item>
 <title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
@@ -257,34 +285,6 @@
 <description>A forum thread argues Forever's recycled items, raid-logging loop, and overtuned raids fall short of its BlizzCon Classic+ promises.</description>
 <pubDate>Mon, 14 Dec 2026 22:09:08 +0000</pubDate>
 <guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</guid>
-</item>
-<item>
-<title>Two OSR Foundry VTT packs go live: Knave 1st Edition and White Box</title>
-<link>https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</link>
-<description>GM Copilot shipped free Foundry packs for Knave 1st Edition (295 entities) and White Box: Fantastic Medieval Adventure Game (580 entities), bringing its itch.io vault to 43 packs.</description>
-<pubDate>Mon, 14 Dec 2026 21:58:30 +0000</pubDate>
-<guid isPermaLink="true">https://bsky.app/profile/gmcopilot.bsky.social/post/3n4nwmaajrk2g</guid>
-</item>
-<item>
-<title>Two WoW Forever raids were nerfed the day after opening</title>
-<link>https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</link>
-<description>Blizzard cut enemy melee damage by 25% and boss health by up to 20% in The Barrow Deeps and Hyjal Summit after their December 9 opening, then cut three Anara Chillwind abilities by 35% on December 11.</description>
-<pubDate>Mon, 14 Dec 2026 14:45:19 +0000</pubDate>
-<guid isPermaLink="true">https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</guid>
-</item>
-<item>
-<title>android-agent-harness 2.2.1 released on PyPI</title>
-<link>https://pypi.org/project/android-agent-harness/2.2.1/</link>
-<description>Lean guard-only harness for Android and Kotlin Multiplatform work, with deterministic static and Gradle gates and no third-party dependencies.</description>
-<pubDate>Mon, 14 Dec 2026 12:20:19 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.1/</guid>
-</item>
-<item>
-<title>android-agent-harness 2.2.0</title>
-<link>https://pypi.org/project/android-agent-harness/2.2.0/</link>
-<description>Release of a guard-only engineering harness with deterministic Android and Kotlin Multiplatform gates.</description>
-<pubDate>Mon, 14 Dec 2026 12:10:39 +0000</pubDate>
-<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.0/</guid>
 </item>
 </channel>
 </rss>
