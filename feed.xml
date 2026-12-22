@@ -5,14 +5,7 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 21:35:30 +0000</lastBuildDate>
-<item>
-<title>Blorple 1.0.68: offline Android LLM chat with GGUF, LiteRT-LM and Termux code mode</title>
-<link>https://github.com/blorpleapp/blorple</link>
-<description>The renamed PocketLLM Lite runs quantized GGUF models on-device via llama.cpp and LiteRT-LM bundles, connects to local Ollama or LM Studio servers, and can drive coding agents installed in Termux.</description>
-<pubDate>Mon, 21 Dec 2026 21:35:30 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/blorpleapp/blorple</guid>
-</item>
+<lastBuildDate>Mon, 21 Dec 2026 10:10:43 +0000</lastBuildDate>
 <item>
 <title>WoW Forever vs Private Servers: Where Classic Players Play</title>
 <link>https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</link>
@@ -26,13 +19,6 @@
 <description>Google Research released Harness² under Apache 2.0, optimizing eight harness layers around frozen model weights and reporting double-digit gains on some agent benchmarks with OpenCode and Codex executors.</description>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://solved.ro/news/2026-12-21-harness2-recursive-agent-harnessing/</guid>
-</item>
-<item>
-<title>WoW Forever first month review: community verdict a month after launch</title>
-<link>https://umgamer.com/en-us/articles/wow-forever-one-month-in-what-the-community-is-saying</link>
-<description>A month after the November 4 launch, players praise the new quests, zones and dungeons while flagging quieter zones, dungeon reset limits and XP changes ahead of the raid phase.</description>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://umgamer.com/en-us/articles/wow-forever-one-month-in-what-the-community-is-saying</guid>
 </item>
 <item>
 <title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
@@ -285,6 +271,20 @@
 <description>Blizzard cut enemy melee damage by 25% and boss health by up to 20% in The Barrow Deeps and Hyjal Summit after their December 9 opening, then cut three Anara Chillwind abilities by 35% on December 11.</description>
 <pubDate>Mon, 14 Dec 2026 14:45:19 +0000</pubDate>
 <guid isPermaLink="true">https://runegrove.com/articles/mmo-news/news/two-wow-forever-raids-were-nerfed-the-next-day-a-blizzard-designer-says-the-e62807</guid>
+</item>
+<item>
+<title>android-agent-harness 2.2.1 released on PyPI</title>
+<link>https://pypi.org/project/android-agent-harness/2.2.1/</link>
+<description>Lean guard-only harness for Android and Kotlin Multiplatform work, with deterministic static and Gradle gates and no third-party dependencies.</description>
+<pubDate>Mon, 14 Dec 2026 12:20:19 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.1/</guid>
+</item>
+<item>
+<title>android-agent-harness 2.2.0</title>
+<link>https://pypi.org/project/android-agent-harness/2.2.0/</link>
+<description>Release of a guard-only engineering harness with deterministic Android and Kotlin Multiplatform gates.</description>
+<pubDate>Mon, 14 Dec 2026 12:10:39 +0000</pubDate>
+<guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.0/</guid>
 </item>
 </channel>
 </rss>
