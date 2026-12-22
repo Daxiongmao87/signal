@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</guid>
 </item>
 <item>
+<title>Harness²: Google Research open-sources recursive agent harnessing for unseen tasks</title>
+<link>https://solved.ro/news/2026-12-21-harness2-recursive-agent-harnessing/</link>
+<description>Google Research released Harness² under Apache 2.0, optimizing eight harness layers around frozen model weights and reporting double-digit gains on some agent benchmarks with OpenCode and Codex executors.</description>
+<pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://solved.ro/news/2026-12-21-harness2-recursive-agent-harnessing/</guid>
+</item>
+<item>
 <title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
 <link>https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</link>
 <description>Perplexity's rebuilt agent harness uses a small code-native tool set and asynchronous compaction, with reported cache-hit and blocking-time gains.</description>
@@ -278,13 +285,6 @@
 <description>Release of a guard-only engineering harness with deterministic Android and Kotlin Multiplatform gates.</description>
 <pubDate>Mon, 14 Dec 2026 12:10:39 +0000</pubDate>
 <guid isPermaLink="true">https://pypi.org/project/android-agent-harness/2.2.0/</guid>
-</item>
-<item>
-<title>Atlas ADE: a meta-harness that queues parallel coding agents card by card</title>
-<link>https://github.com/The-Anthropocene/ade</link>
-<description>MIT-licensed conductor for Claude Code, Codex, OpenCode and other CLIs: each change is a card in its own git worktree with a deterministic build, review, test and land loop, opposite-engine review, and hooks on every agent call.</description>
-<pubDate>Mon, 14 Dec 2026 05:22:05 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/The-Anthropocene/ade</guid>
 </item>
 </channel>
 </rss>
