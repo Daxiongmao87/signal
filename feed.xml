@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 23:53:53 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>NPC Forge VTT Viewer adds verified terrain reveals and Dungeon Pilot Studio</title>
+<link>https://vtt.npc-forge.com/updates.html</link>
+<description>The Dec 22 VTT Viewer release verifies replacement floor artwork before live terrain reveals and stages Dungeon Pilot Studio, keeping the last verified map if a download must retry.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://vtt.npc-forge.com/updates.html</guid>
+</item>
 <item>
 <title>Microsoft FreeHand: minimalist agent harness for autonomous coding</title>
 <link>https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</link>
@@ -103,6 +110,13 @@
 <description>Meta's Apache 2.0 Glimmer 1.5 is a dense ~30B multimodal model with 1M+ context, INT4 and NVFP4 builds for 24-32GB consumer machines, and a companion muse-inference local engine.</description>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</guid>
+</item>
+<item>
+<title>Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities</title>
+<link>https://pydantic.dev/articles/pax-harness-1-0</link>
+<description>Pydantic launches Pax 1.0, its plugin-based terminal coding agent, alongside the 1.0 Harness SDK with over 100 composable agent capabilities under a stable versioning policy.</description>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pydantic.dev/articles/pax-harness-1-0</guid>
 </item>
 <item>
 <title>Perplexity launches coding agent across local, remote, and cloud environments</title>
@@ -271,20 +285,6 @@
 <description>Catalog of downloadable local-sized models updated Dec 15, headlined by NVIDIA's open 8B Nemotron 3.5 Decision and Aleph Alpha's 11.9B MoE Bienenelfe-Mini.</description>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.llm-releases.com/local-llms</guid>
-</item>
-<item>
-<title>Kinetic 0.1.1: Rust GGUF inference engine</title>
-<link>https://github.com/Veloresearch/kinetic</link>
-<description>Open-source Rust engine runs GGUF models on CPU and NVIDIA/AMD/Intel/Apple GPUs from one binary; 0.1.1 adds Qwen4-35B-A3B on 6GB NVIDIA cards and LFM3 image/sound support.</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/Veloresearch/kinetic</guid>
-</item>
-<item>
-<title>Players debate whether WoW Forever earns the Classic+ label</title>
-<link>https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</link>
-<description>A forum thread argues Forever's recycled items, raid-logging loop, and overtuned raids fall short of its BlizzCon Classic+ promises.</description>
-<pubDate>Mon, 14 Dec 2026 22:09:08 +0000</pubDate>
-<guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/should-we-really-call-wowf-classic/2450624/11</guid>
 </item>
 </channel>
 </rss>
