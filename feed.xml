@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://vtt.npc-forge.com/updates.html</guid>
 </item>
 <item>
+<title>Harness Relay 2026-12-22 release checks against newer agent CLIs</title>
+<link>https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</link>
+<description>Harness Relay's December 22 release updates its verified agent CLI versions, including Claude Code, Codex, OpenCode and Ollama, and fixes Cline config inspection in untrusted folders.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</guid>
+</item>
+<item>
 <title>Microsoft FreeHand: minimalist agent harness for autonomous coding</title>
 <link>https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</link>
 <description>A look at Microsoft's FreeHand preview, which gives a frontier model one Bash tool and a short prompt instead of a dense toolkit, with reported gains across 11 settings and a no-sandbox warning.</description>
@@ -278,13 +285,6 @@
 <description>December hotfixes nerf Forever raid bosses, improve raid gear drops, and cut alchemy consumable material costs.</description>
 <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.iggm.com/news/wow-forever-raid-changes-boss-nerfs-better-gear-drops-consumables</guid>
-</item>
-<item>
-<title>Local LLM releases catalog updated with Nemotron 3.5 Decision 8B and Bienenelfe-Mini</title>
-<link>https://www.llm-releases.com/local-llms</link>
-<description>Catalog of downloadable local-sized models updated Dec 15, headlined by NVIDIA's open 8B Nemotron 3.5 Decision and Aleph Alpha's 11.9B MoE Bienenelfe-Mini.</description>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.llm-releases.com/local-llms</guid>
 </item>
 </channel>
 </rss>
