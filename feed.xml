@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 03:03:19 +0000</lastBuildDate>
+<item>
+<title>Pydantic Pax and AI Harness reach 1.0 on PyPI</title>
+<link>https://dataphoenix.info:443/news/pydantic-pax-harness-stable-package-release</link>
+<description>Pydantic shipped stable 1.0.0 releases of its Pax terminal coding agent and the reusable Pydantic AI Harness library, with sandboxing, resumable step persistence and a 1.x API-stability policy.</description>
+<pubDate>Thu, 24 Dec 2026 03:03:19 +0000</pubDate>
+<guid isPermaLink="true">https://dataphoenix.info:443/news/pydantic-pax-harness-stable-package-release</guid>
+</item>
 <item>
 <title>Inferrax: a 95B LLM running locally on a Mac in 23 GiB</title>
 <link>https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</link>
@@ -278,13 +285,6 @@
 <description>Superagentic's Dec 16 dispatch covers Gemini API CLI support in SuperQode, following its self-hosted coding harness and Harness Lens listings.</description>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.super-agentic.ai/resources/super-posts</guid>
-</item>
-<item>
-<title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
-<link>https://github.com/JoahanMorales/upiixia-agentic-kit</link>
-<description>The MIT-licensed harness kit reaches v7.0 with a parallel engine letting many coding agents work one repository at once, each task tested and reviewed before merging.</description>
-<pubDate>Tue, 15 Dec 2026 22:20:11 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/JoahanMorales/upiixia-agentic-kit</guid>
 </item>
 </channel>
 </rss>
