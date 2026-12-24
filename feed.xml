@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:56:26 +0000</lastBuildDate>
+<item>
+<title>Ling-Harness: Ant Group open-sources a coding agent for long jobs</title>
+<link>https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</link>
+<description>Ant Group's inclusionAI released Ling-Harness under MIT, a pi-derived terminal coding agent that moves recovery, faithful compaction, delegation and optional verification into deterministic harness code for multi-hour runs, with no built-in permission layer limiting file or credential access.</description>
+<pubDate>Thu, 24 Dec 2026 07:56:26 +0000</pubDate>
+<guid isPermaLink="true">https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</guid>
+</item>
 <item>
 <title>Inferrax: a 95B LLM running locally on a Mac in 23 GiB</title>
 <link>https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</link>
@@ -278,13 +285,6 @@
 <description>Superagentic's Dec 16 dispatch covers Gemini API CLI support in SuperQode, following its self-hosted coding harness and Harness Lens listings.</description>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.super-agentic.ai/resources/super-posts</guid>
-</item>
-<item>
-<title>UPIIXIA Agentic Kit v7.0: parallel multi-agent orchestration for shared repos</title>
-<link>https://github.com/JoahanMorales/upiixia-agentic-kit</link>
-<description>The MIT-licensed harness kit reaches v7.0 with a parallel engine letting many coding agents work one repository at once, each task tested and reviewed before merging.</description>
-<pubDate>Tue, 15 Dec 2026 22:20:11 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/JoahanMorales/upiixia-agentic-kit</guid>
 </item>
 </channel>
 </rss>
