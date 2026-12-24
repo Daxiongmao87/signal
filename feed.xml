@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</guid>
 </item>
 <item>
+<title>Agentic AI coding tools: 8 of 9 shipped a stable release in 7 days</title>
+<link>https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</link>
+<description>A December 22 check of nine leading agentic coding CLIs found eight had shipped a stable release within the previous week, with Aider the lone exception since February.</description>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</guid>
+</item>
+<item>
 <title>Microsoft FreeHand: minimalist agent harness for autonomous coding</title>
 <link>https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</link>
 <description>A look at Microsoft's FreeHand preview, which gives a frontier model one Bash tool and a short prompt instead of a dense toolkit, with reported gains across 11 settings and a no-sandbox warning.</description>
@@ -278,13 +285,6 @@
 <description>Experimental Android app embeds Termux-built binaries and a Pi coding-agent harness behind a local WebView bridge.</description>
 <pubDate>Tue, 15 Dec 2026 13:21:38 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/jeamy/pi-termux-mobile</guid>
-</item>
-<item>
-<title>Microsoft Freehand Agent Harness Beats Codex, Claude Code on Benchmarks</title>
-<link>https://gazewire.com/technology-innovation/ai-and-automation/microsoft-s-freehand-agent-harness-outperforms-rivals-with-minimalist-design</link>
-<description>Microsoft's open-source Freehand harness strips agent tooling to a shell, editable memory, and a ~200-word prompt, and reports higher scores at roughly half the cost with frontier models.</description>
-<pubDate>Tue, 15 Dec 2026 07:26:07 +0000</pubDate>
-<guid isPermaLink="true">https://gazewire.com/technology-innovation/ai-and-automation/microsoft-s-freehand-agent-harness-outperforms-rivals-with-minimalist-design</guid>
 </item>
 </channel>
 </rss>
