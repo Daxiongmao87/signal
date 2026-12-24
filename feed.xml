@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:02:52 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+<item>
+<title>Inferrax: a 95B LLM running locally on a Mac in 23 GiB</title>
+<link>https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</link>
+<description>Inferrax, a new MIT Rust/Metal inference engine for Apple Silicon shown Dec 23, streams MoE experts from SSD to run a 95B-A7B model in a reported 23.19 GiB peak footprint; the headline speeds are the author's M5 Max figures, with far lower early reports on older chips.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</guid>
+</item>
 <item>
 <title>Loyal Puli 30B: ternary Glimmer derivative shrinks to 6.9 GB under a 'No Anthropic' license</title>
 <link>https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</link>
@@ -278,13 +285,6 @@
 <description>GGUF builds of Fish Audio's 35B MoE speech-reasoning model, with MTP speculative decoding and mainline llama.cpp support.</description>
 <pubDate>Tue, 15 Dec 2026 15:08:51 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/prithivMLmods/realtime1-mini-thinker-GGUF</guid>
-</item>
-<item>
-<title>Introducing Nanocode 1.0: Frontier harness for durable agents</title>
-<link>https://www.paradigm.xyz/writing/nanocode</link>
-<description>Paradigm open-sources Nanocode 1.0, a Rust durable harness for cloud coding agents with Code Mode tool composition, lazy sandboxes, and native backends for Codex, Claude, Antigravity, and Pi.</description>
-<pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.paradigm.xyz/writing/nanocode</guid>
 </item>
 </channel>
 </rss>
