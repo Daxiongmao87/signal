@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</guid>
 </item>
 <item>
+<title>Bitter Lesson-proof primitives for trustworthy AI agents</title>
+<link>https://pydantic.dev/articles/trustworthy-agent-primitives</link>
+<description>Pydantic follows its Harness and Pax 1.0 release with new core primitives aimed at keeping an agent's model of the world correct, arguing harness value is shifting from prescribing behavior to verifying what agents believe before they act.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pydantic.dev/articles/trustworthy-agent-primitives</guid>
+</item>
+<item>
 <title>microharness v0.1.0: zero-dependency Python agent harness in ~20 MB RAM</title>
 <link>https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm</link>
 <description>microharness ships its v0.1.0 experimental preview: a Python-stdlib-only agent harness with a large provider catalog, SQLite memory and subagent delegation, aimed at local and embedded agent tooling.</description>
@@ -278,13 +285,6 @@
 <description>A critical look at the Dec 14 SLM4ALL-v1 release: a 135M Apache-2.0 fine-tune of SmolLM2-135M-Instruct with no published benchmarks and estimated, not measured, speed claims.</description>
 <pubDate>Wed, 16 Dec 2026 08:45:33 +0000</pubDate>
 <guid isPermaLink="true">https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</guid>
-</item>
-<item>
-<title>Vercel's HarnessAgent v2 makes coding-agent sessions crash-recoverable</title>
-<link>https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</link>
-<description>Vercel AI SDK HarnessAgent v2 adds durable execution so coding-agent runs can recover from crashes across processes, with adapters for Claude Code, Codex, OpenCode and others plus MCP and tool-approval controls.</description>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</guid>
 </item>
 </channel>
 </rss>
