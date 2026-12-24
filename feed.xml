@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://www.newstake.online/story/neutrino-2-frontier-26b-reasoning-in-48-gb</guid>
 </item>
 <item>
+<title>Microsoft Releases Agensh 1.5: Multi-Agent Harness Reduces Coding Costs</title>
+<link>https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</link>
+<description>Microsoft Research released Agensh 1.5, an open-source multi-agent coding harness that coordinates up to 16 agents without a lead agent, letting agents finish, commit and exit as fresh agents replace them, with peer code suggestions across Copilot, Codex, Claude Code and Pi backends.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</guid>
+</item>
+<item>
 <title>Loyal Puli 30B: ternary Glimmer derivative shrinks to 6.9 GB under a 'No Anthropic' license</title>
 <link>https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</link>
 <description>Loyal AI put Puli 30B weights on Hugging Face, using ternary weights to shrink Meta's Muse Glimmer 30B to a 6.9 GB download aimed at base laptops, with an attribution duty and a license clause barring Anthropic use.</description>
@@ -278,13 +285,6 @@
 <description>Vercel AI SDK HarnessAgent v2 adds durable execution so coding-agent runs can recover from crashes across processes, with adapters for Claude Code, Codex, OpenCode and others plus MCP and tool-approval controls.</description>
 <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</guid>
-</item>
-<item>
-<title>SuperQode adds Gemini API CLI inside its CodeGem harness</title>
-<link>https://www.super-agentic.ai/resources/super-posts</link>
-<description>Superagentic's Dec 16 dispatch covers Gemini API CLI support in SuperQode, following its self-hosted coding harness and Harness Lens listings.</description>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.super-agentic.ai/resources/super-posts</guid>
 </item>
 </channel>
 </rss>
