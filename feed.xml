@@ -42,6 +42,13 @@
 <guid isPermaLink="true">https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</guid>
 </item>
 <item>
+<title>WoW Forever News: Hotfixes, Raids &amp; Hardcore (December 2026)</title>
+<link>https://carbonitex.dev/gaming/wow-forever/</link>
+<description>A December snapshot of WoW Forever covering the February 4 Hardcore date, December 22 mage damage buffs, raid health and damage cuts, cheaper consumables, and the 1.60.2 test realm.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://carbonitex.dev/gaming/wow-forever/</guid>
+</item>
+<item>
 <title>Loyal Puli 30B: ternary Glimmer derivative shrinks to 6.9 GB under a 'No Anthropic' license</title>
 <link>https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</link>
 <description>Loyal AI put Puli 30B weights on Hugging Face, using ternary weights to shrink Meta's Muse Glimmer 30B to a 6.9 GB download aimed at base laptops, with an attribution duty and a license clause barring Anthropic use.</description>
@@ -278,13 +285,6 @@
 <description>Minimal Claude Code harness using specs as the control plane, adversarial review as the verification loop, persistent artifacts as inter-session memory, and a pre-push gate blocking unreviewed code.</description>
 <pubDate>Wed, 16 Dec 2026 21:58:09 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/peterzat/zat.env</guid>
-</item>
-<item>
-<title>SLM4ALL-v1 Open-Weights 135M Model Targets Fast Local And Edge AI Inference</title>
-<link>https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</link>
-<description>A critical look at the Dec 14 SLM4ALL-v1 release: a 135M Apache-2.0 fine-tune of SmolLM2-135M-Instruct with no published benchmarks and estimated, not measured, speed claims.</description>
-<pubDate>Wed, 16 Dec 2026 08:45:33 +0000</pubDate>
-<guid isPermaLink="true">https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</guid>
 </item>
 </channel>
 </rss>
