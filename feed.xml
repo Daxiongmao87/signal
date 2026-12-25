@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Thu, 24 Dec 2026 07:56:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:24:16 +0000</lastBuildDate>
+<item>
+<title>Forever Shouldn't Mean Forever in Beta</title>
+<link>https://us.forums.blizzard.com/en/wow/t/forever-shouldnt-mean-forever-in-beta/2460461/1</link>
+<description>A WoW Forever forum post argues Blizzard is tuning raids, classes, gold farming and PvP live on paying players, with rapid nerfs and hotfixes since the December 9 raid opening.</description>
+<pubDate>Fri, 25 Dec 2026 01:24:16 +0000</pubDate>
+<guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/forever-shouldnt-mean-forever-in-beta/2460461/1</guid>
+</item>
 <item>
 <title>Ling-Harness: Ant Group open-sources a coding agent for long jobs</title>
 <link>https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</link>
@@ -278,13 +285,6 @@
 <description>A critical look at the Dec 14 SLM4ALL-v1 release: a 135M Apache-2.0 fine-tune of SmolLM2-135M-Instruct with no published benchmarks and estimated, not measured, speed claims.</description>
 <pubDate>Wed, 16 Dec 2026 08:45:33 +0000</pubDate>
 <guid isPermaLink="true">https://fosspost.org/slm4all-v1-open-weights-135m-model-targets-fast-local-and-edge-ai-inference/</guid>
-</item>
-<item>
-<title>Vercel's HarnessAgent v2 makes coding-agent sessions crash-recoverable</title>
-<link>https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</link>
-<description>Vercel AI SDK HarnessAgent v2 adds durable execution so coding-agent runs can recover from crashes across processes, with adapters for Claude Code, Codex, OpenCode and others plus MCP and tool-approval controls.</description>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://azeemhassni.com/blog/wire-vercel-harnessagent-v2-durable-execution/</guid>
 </item>
 </channel>
 </rss>
