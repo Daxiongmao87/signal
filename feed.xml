@@ -21,6 +21,13 @@
 <guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/forever-shouldnt-mean-forever-in-beta/2460461/1</guid>
 </item>
 <item>
+<title>Ant Ling-3.3-flash: 560B MoE open weights under MIT, too large for home hardware</title>
+<link>https://en.vtanr.com/2026/12/ant-ling-33-flash-open-weights-560b-moe.html</link>
+<description>inclusionAI released the 560B-total, 25B-active multimodal MoE on Dec 25 under MIT with 1M context, but even the smallest community GGUF is about 194 GB and stock llama.cpp cannot load its attention layers yet.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://en.vtanr.com/2026/12/ant-ling-33-flash-open-weights-560b-moe.html</guid>
+</item>
+<item>
 <title>Ling-Harness: Ant Group open-sources a coding agent for long jobs</title>
 <link>https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</link>
 <description>Ant Group's inclusionAI released Ling-Harness under MIT, a pi-derived terminal coding agent that moves recovery, faithful compaction, delegation and optional verification into deterministic harness code for multi-hour runs, with no built-in permission layer limiting file or credential access.</description>
@@ -278,13 +285,6 @@
 <description>A 1.5B-class Apache-2.0 model shipped as a 1.23 GB IQ4_XS GGUF for offline local chat, coding help, and tool calling, with published limits on JSON and tool-call accuracy.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://miladsaraf.com/articles/datanito-oss-1-1-5b</guid>
-</item>
-<item>
-<title>World of Warcraft: Forever Officially Confirms Big Release For February 2027</title>
-<link>https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</link>
-<description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
-<pubDate>Wed, 16 Dec 2026 22:40:00 +0000</pubDate>
-<guid isPermaLink="true">https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</guid>
 </item>
 </channel>
 </rss>
