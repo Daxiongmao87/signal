@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:24:16 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:39:51 +0000</lastBuildDate>
+<item>
+<title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
+<link>https://github.com/AndreAlmeidaDC/harness-engineering-coding-agent</link>
+<description>The Dec 26 release tightens its portable coding-agent control plane with run-contract schema 1.1, scripted updates with rollback, and checks that reject done or review states without evidence.</description>
+<pubDate>Sat, 26 Dec 2026 04:39:51 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/AndreAlmeidaDC/harness-engineering-coding-agent</guid>
+</item>
 <item>
 <title>Forever Shouldn't Mean Forever in Beta</title>
 <link>https://us.forums.blizzard.com/en/wow/t/forever-shouldnt-mean-forever-in-beta/2460461/1</link>
@@ -278,13 +285,6 @@
 <description>Blizzard has dated WoW Forever's Hardcore ruleset for February 4, 2027, with permanent death, an optional Self-Found mode, opt-in PvP, and no Legacy Points carried in from other rulesets.</description>
 <pubDate>Wed, 16 Dec 2026 22:40:00 +0000</pubDate>
 <guid isPermaLink="true">https://gamerant.com/world-warcraft-wow-forever-hardcore-self-found-release-when-restrictions/</guid>
-</item>
-<item>
-<title>zat.env: verification-first agentic coding harness for Claude Code</title>
-<link>https://github.com/peterzat/zat.env</link>
-<description>Minimal Claude Code harness using specs as the control plane, adversarial review as the verification loop, persistent artifacts as inter-session memory, and a pre-push gate blocking unreviewed code.</description>
-<pubDate>Wed, 16 Dec 2026 21:58:09 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/peterzat/zat.env</guid>
 </item>
 </channel>
 </rss>
