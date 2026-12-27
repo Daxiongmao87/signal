@@ -63,6 +63,13 @@
 <guid isPermaLink="true">https://carbonitex.dev/gaming/wow-forever/</guid>
 </item>
 <item>
+<title>Pendragon's The Boy King brings Arthur's early campaigns to Foundry VTT</title>
+<link>https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</link>
+<description>Chaosium's sixth-edition The Boy King campaign, covering nearly twenty years of Arthurian play, is out for Foundry VTT generation 14.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</guid>
+</item>
+<item>
 <title>Loyal Puli 30B: ternary Glimmer derivative shrinks to 6.9 GB under a 'No Anthropic' license</title>
 <link>https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</link>
 <description>Loyal AI put Puli 30B weights on Hugging Face, using ternary weights to shrink Meta's Muse Glimmer 30B to a 6.9 GB download aimed at base laptops, with an attribution duty and a license clause barring Anthropic use.</description>
@@ -278,13 +285,6 @@
 <description>Perplexity for Engineering's model-switching coding harness tied for the top Artificial Analysis Coding Agent Index score, but at a much higher average cost per task than its rival.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</guid>
-</item>
-<item>
-<title>Datanito-OSS-1-1.5B: 1.23 GB Open-Weight LLM Offline</title>
-<link>https://miladsaraf.com/articles/datanito-oss-1-1-5b</link>
-<description>A 1.5B-class Apache-2.0 model shipped as a 1.23 GB IQ4_XS GGUF for offline local chat, coding help, and tool calling, with published limits on JSON and tool-call accuracy.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://miladsaraf.com/articles/datanito-oss-1-1-5b</guid>
 </item>
 </channel>
 </rss>
