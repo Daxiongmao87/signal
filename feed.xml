@@ -5,7 +5,21 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 04:39:51 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 14:42:10 +0000</lastBuildDate>
+<item>
+<title>Battlezoo Bestiary: Monster Hunt brings 135 monsters to Shadowdark on Foundry VTT</title>
+<link>https://bleedingcool.com/games/shadowdark-receives-battlezoo-bestiary-monster-hunt/</link>
+<description>Roll For Combat's unofficial Shadowdark supplement is out on Foundry VTT for $40, adding five classes, five pregens, monster tokens, and five level 1-4 adventures.</description>
+<pubDate>Sun, 27 Dec 2026 14:42:10 +0000</pubDate>
+<guid isPermaLink="true">https://bleedingcool.com/games/shadowdark-receives-battlezoo-bestiary-monster-hunt/</guid>
+</item>
+<item>
+<title>igmrrf/agentic 1.5.0 adds twelve owner skills across 12 coding harnesses</title>
+<link>https://github.com/igmrrf/agentic</link>
+<description>The Dec 27 release expands the portable coding-agent setup to 17 skills and standards for seven languages, with tested install paths for 12 harnesses and checks reported as blocked rather than passed when they cannot run.</description>
+<pubDate>Sun, 27 Dec 2026 06:27:53 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/igmrrf/agentic</guid>
+</item>
 <item>
 <title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
 <link>https://github.com/AndreAlmeidaDC/harness-engineering-coding-agent</link>
@@ -271,20 +285,6 @@
 <description>Rust terminal coding agent VT Code reaches 0.192.0, with TUI, headless mode, ACP support and local-model options via LM Studio and Ollama.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.harness-hub.org/projects/vt-code</guid>
-</item>
-<item>
-<title>MiniCPM5 15B-A2.5B brings an open-weight MoE to local agents</title>
-<link>https://beyondthe.news/dossiers/minicpm5-15b-a2-5b-local-agent-inference-december-2026</link>
-<description>Early tests of OpenBMB's 15B total / 2.5B active MoE show fast local decode from the official Q4_K_M GGUF, with tool-use and agentic-coding limits noted.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://beyondthe.news/dossiers/minicpm5-15b-a2-5b-local-agent-inference-december-2026</guid>
-</item>
-<item>
-<title>Perplexity Tops Coding Index Despite 2.6× Task Cost</title>
-<link>https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</link>
-<description>Perplexity for Engineering's model-switching coding harness tied for the top Artificial Analysis Coding Agent Index score, but at a much higher average cost per task than its rival.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://diffvibe.com/articles/perplexity-for-engineering-tops-coding-index-despite-2-6-task-cost</guid>
 </item>
 </channel>
 </rss>
