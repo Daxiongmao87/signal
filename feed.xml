@@ -56,6 +56,13 @@
 <guid isPermaLink="true">https://en.vtanr.com/2026/12/ant-ling-33-flash-open-weights-560b-moe.html</guid>
 </item>
 <item>
+<title>Mistral upgrades the Vibe coding agent harness, lifting Mistral 5 Nano and Flash scores</title>
+<link>https://toolscope.ai/news/story/mistral-vibe-coding-agent-harness-mistral-5-benchmarks</link>
+<description>A harness-only update to the open-source Mistral Vibe terminal agent raised Nano and Flash on the Coding Agent Index without changing model weights, alongside a v3.2.9 release.</description>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://toolscope.ai/news/story/mistral-vibe-coding-agent-harness-mistral-5-benchmarks</guid>
+</item>
+<item>
 <title>Ling-Harness: Ant Group open-sources a coding agent for long jobs</title>
 <link>https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</link>
 <description>Ant Group's inclusionAI released Ling-Harness under MIT, a pi-derived terminal coding agent that moves recovery, faithful compaction, delegation and optional verification into deterministic harness code for multi-hour runs, with no built-in permission layer limiting file or credential access.</description>
@@ -110,6 +117,13 @@
 <description>Loyal AI put Puli 30B weights on Hugging Face, using ternary weights to shrink Meta's Muse Glimmer 30B to a 6.9 GB download aimed at base laptops, with an attribution duty and a license clause barring Anthropic use.</description>
 <pubDate>Wed, 23 Dec 2026 23:02:52 +0000</pubDate>
 <guid isPermaLink="true">https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</guid>
+</item>
+<item>
+<title>Fermion Research releases Neutrino-2, a compressed 26.4B looped reasoning model for laptops</title>
+<link>https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/</link>
+<description>Neutrino-2 packs an Inkling-2-Mini-derived looped reasoner into 4.8 GB with custom sub-2-bit kernels, claiming near-parity accuracy and over 100 tokens per second on a 16 GB MacBook Air.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/</guid>
 </item>
 <item>
 <title>microharness v0.1.0: zero-dependency Python agent harness in ~20 MB RAM</title>
@@ -271,20 +285,6 @@
 <description>Paradigm's Rust-based Nanocode 1.0 runs frontier coding agents with durable sessions and native backends for Codex, Claude, Antigravity and Pi.</description>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</guid>
-</item>
-<item>
-<title>Harness Hub catalog tracks Dec 16-17 coding-agent releases</title>
-<link>https://www.harness-hub.org/projects</link>
-<description>Open-source agent project index updated with mid-December releases including OpenClaw, DeepSeek Harness, Hermes Agent, Claude Code and GStack.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.harness-hub.org/projects</guid>
-</item>
-<item>
-<title>Sabi-Noema-1.5: 27B open-weight coding model with a LoopRes second pass</title>
-<link>https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</link>
-<description>Sabi released an Apache 2.0 27B model built on Qwen3.8-27B whose routed second pass through middle layers requires patched llama.cpp, vLLM, or SGLang to run as benchmarked; GGUF Q4_K_M is 16 GB.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://i10x.ai/news/sabi-noema-1-5-local-coding-model-loopres-llama-cpp-patch</guid>
 </item>
 </channel>
 </rss>
