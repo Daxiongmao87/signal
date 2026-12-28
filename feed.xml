@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://genailearning.school/t/new-open-weight-models-on-hugging-face-in-late-december-2026-what-to-try-and-how/934</guid>
 </item>
 <item>
+<title>HL-Nano Lite: 64M from-scratch code and math model, ~35 MB at Q4</title>
+<link>https://huggingface.co/HappyLite1/HL-Nano-Lite</link>
+<description>Happy Lite released HL-Nano Lite, a 63.98M-parameter Apache-2.0 model trained from scratch for Python code and step-by-step math, with instruction-tuned and base checkpoints sized for offline edge inference.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://huggingface.co/HappyLite1/HL-Nano-Lite</guid>
+</item>
+<item>
 <title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
 <link>https://github.com/AndreAlmeidaDC/harness-engineering-coding-agent</link>
 <description>The Dec 26 release tightens its portable coding-agent control plane with run-contract schema 1.1, scripted updates with rollback, and checks that reject done or review states without evidence.</description>
@@ -278,13 +285,6 @@
 <description>Android 16+ app bundling the Antigravity CLI with 329 no-root Termux Linux tools for on-device development without proot or cloud sandbox.</description>
 <pubDate>Thu, 17 Dec 2026 01:18:30 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/chenshi723/hachineo</guid>
-</item>
-<item>
-<title>Paradigm open-sources Nanocode harness, claims parity with lab harnesses</title>
-<link>https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</link>
-<description>Paradigm's Rust-based Nanocode 1.0 runs frontier coding agents with durable sessions and native backends for Codex, Claude, Antigravity and Pi.</description>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pivotnews.ai/build/paradigm-open-sources-nanocode-harness-claims-parity-with</guid>
 </item>
 </channel>
 </rss>
