@@ -91,6 +91,13 @@
 <guid isPermaLink="true">https://balvoi.com/story/microsoft-research-releases-agentic-harness-agentless-1-5-for-multi-agent-coding-tasks</guid>
 </item>
 <item>
+<title>WoW Forever controversies: raid nerfs, flask prices, and PvP Stamina</title>
+<link>https://wowforever.vi.ki/wow-forever-controversies/changes/1</link>
+<description>A roundup of WoW Forever's first seven weeks of flashpoints, covering the December raid nerf passes, the 350-item loot rework, flask and Black Lotus price rebounds, and battleground Stamina dampening.</description>
+<pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://wowforever.vi.ki/wow-forever-controversies/changes/1</guid>
+</item>
+<item>
 <title>Forever Shouldn't Mean Forever in Beta</title>
 <link>https://us.forums.blizzard.com/en/wow/t/forever-shouldnt-mean-forever-in-beta/2460461/1</link>
 <description>A WoW Forever forum post argues Blizzard is tuning raids, classes, gold farming and PvP live on paying players, with rapid nerfs and hotfixes since the December 9 raid opening.</description>
@@ -182,6 +189,13 @@
 <guid isPermaLink="true">https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/</guid>
 </item>
 <item>
+<title>ISTA-DASLab Muse-Glimmer-1.5-30B GSQ-RCO GGUF builds</title>
+<link>https://corehu.com/run/ista-daslab--muse-glimmer-1-5-30b-gsq-rco-gguf</link>
+<description>ISTA-DASLab published GSQ-RCO GGUF builds of Muse-Glimmer-1.5-30B at 2.50 to 3.24 bits per weight, assigning a quantization type per tensor under a size budget, plus a speculative-decoding draft.</description>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://corehu.com/run/ista-daslab--muse-glimmer-1-5-30b-gsq-rco-gguf</guid>
+</item>
+<item>
 <title>microharness v0.1.0: zero-dependency Python agent harness in ~20 MB RAM</title>
 <link>https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm</link>
 <description>microharness ships its v0.1.0 experimental preview: a Python-stdlib-only agent harness with a large provider catalog, SQLite memory and subagent delegation, aimed at local and embedded agent tooling.</description>
@@ -271,20 +285,6 @@
 <description>Open-source on-device LLM app returns to Google Play under a new bundle ID via closed testing, with LLM Hub Desktop 0.1.4 for Windows, macOS and Linux and Termux agent/Codex modes on Android.</description>
 <pubDate>Sat, 19 Dec 2026 00:51:44 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/timmyy123/LLM-Hub</guid>
-</item>
-<item>
-<title>Critique replaces OpenCode with CRAH, an in-process review harness</title>
-<link>https://www.critique.sh/blog/introducing-crah-review-harness</link>
-<description>Critique Review CLI drops spawning an external OpenCode server for CRAH, an in-process TypeScript harness with read-only inspection primitives, proof gates, and MCP host or local-adapter modes using an existing coding-agent plan.</description>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.critique.sh/blog/introducing-crah-review-harness</guid>
-</item>
-<item>
-<title>Strata 0.2.35 brings Mistral's 95B NemoChonk model to consumer GPUs</title>
-<link>https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</link>
-<description>Strata 0.2.35 adds an engine for Mistral's 95B-total, ~6.7B-active MoE preview, offloading sparse experts across GPU, RAM and SSD for cards as small as 12 GB, plus AMD, Intel and Mac reliability fixes.</description>
-<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0235-brings-mistrals-95b-nemochonk-model-to-your-gaming-pc</guid>
 </item>
 </channel>
 </rss>
