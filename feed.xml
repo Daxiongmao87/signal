@@ -49,6 +49,20 @@
 <guid isPermaLink="true">https://huggingface.co/HappyLite1/HL-Nano-Lite</guid>
 </item>
 <item>
+<title>Superintelligence 1: 72.9M open-weight reasoning model with 50.8 MB Q4 GGUF</title>
+<link>https://modeldrops.tech/news/open-source-llm-superintelligence-1</link>
+<description>CyberTofue released Superintelligence 1, a 72.9M-parameter Apache-2.0 reasoning model trained on 20B tokens, with public weights, training code, GGUF builds, and self-reported v1.1.0 GSM8K of 18.95%.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://modeldrops.tech/news/open-source-llm-superintelligence-1</guid>
+</item>
+<item>
+<title>ISTA-DASLab GSQ-RCO GGUFs shrink Muse Glimmer 1.5 30B to 2.50-3.24 bits per weight</title>
+<link>https://corehu.com/run/ista-daslab--muse-glimmer-1.5-30b-gsq-rco-gguf</link>
+<description>ISTA-DASLab published four non-uniform GSQ-RCO GGUF builds of Muse-Glimmer-1.5-30B from IQ2_XS to IQ3_S, assigning per-tensor quant types under a size budget while keeping standard GGUF format.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://corehu.com/run/ista-daslab--muse-glimmer-1.5-30b-gsq-rco-gguf</guid>
+</item>
+<item>
 <title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
 <link>https://github.com/AndreAlmeidaDC/harness-engineering-coding-agent</link>
 <description>The Dec 26 release tightens its portable coding-agent control plane with run-contract schema 1.1, scripted updates with rollback, and checks that reject done or review states without evidence.</description>
@@ -271,20 +285,6 @@
 <description>Meta's Apache 2.0 Glimmer 1.5 is a dense ~30B multimodal model with 1M+ context, INT4 and NVFP4 builds for 24-32GB consumer machines, and a companion muse-inference local engine.</description>
 <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://meerkatupdates.com/en/posts/meta-muse-glimmer-1-5-local-agentic-model/</guid>
-</item>
-<item>
-<title>Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities</title>
-<link>https://pydantic.dev/articles/pax-harness-1-0</link>
-<description>Pydantic launches Pax 1.0, its plugin-based terminal coding agent, alongside the 1.0 Harness SDK with over 100 composable agent capabilities under a stable versioning policy.</description>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://pydantic.dev/articles/pax-harness-1-0</guid>
-</item>
-<item>
-<title>Perplexity launches coding agent across local, remote, and cloud environments</title>
-<link>https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</link>
-<description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
-<pubDate>Thu, 17 Dec 2026 17:41:27 +0000</pubDate>
-<guid isPermaLink="true">https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</guid>
 </item>
 </channel>
 </rss>
