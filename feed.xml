@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</guid>
 </item>
 <item>
+<title>Unsloth v0.1.943-beta unites image, audio, and video tools, speeds training</title>
+<link>http://news.lavx.hu/article/unsloth-v0-1-943-beta-unites-images-audio-and-video-in-one-creative-studio</link>
+<description>Unsloth's Dec 28 pre-release merges its media tools into one studio and adds a new Audio page, with faster Qwen4 prompt reads on 12-16 GB GPUs and quicker, lighter training.</description>
+<pubDate>Mon, 28 Dec 2026 16:04:11 +0000</pubDate>
+<guid isPermaLink="true">http://news.lavx.hu/article/unsloth-v0-1-943-beta-unites-images-audio-and-video-in-one-creative-studio</guid>
+</item>
+<item>
 <title>Battlezoo Bestiary: Monster Hunt brings 135 monsters to Shadowdark on Foundry VTT</title>
 <link>https://bleedingcool.com/games/shadowdark-receives-battlezoo-bestiary-monster-hunt/</link>
 <description>Roll For Combat's unofficial Shadowdark supplement is out on Foundry VTT for $40, adding five classes, five pregens, monster tokens, and five level 1-4 adventures.</description>
@@ -278,13 +285,6 @@
 <description>Perplexity for Engineering rolls out on Mac and CLI, running a rewritten Code Mode harness across local, remote, and cloud dev environments with existing credentials and tools.</description>
 <pubDate>Thu, 17 Dec 2026 17:41:27 +0000</pubDate>
 <guid isPermaLink="true">https://e-acc.ai/items/qplutlegtsrq54a3ar9gwyiy3</guid>
-</item>
-<item>
-<title>Code Copilot Team: enforceable provider-neutral harness for multi-agent coding</title>
-<link>https://github.com/gosha70/code-copilot-team</link>
-<description>MIT harness applying spec-driven workflow, cross-provider peer review and safety rails across Claude Code, Pi and other coding agents, released as v2.2.0.</description>
-<pubDate>Thu, 17 Dec 2026 04:34:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/gosha70/code-copilot-team</guid>
 </item>
 </channel>
 </rss>
