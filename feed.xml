@@ -35,6 +35,13 @@
 <guid isPermaLink="true">https://www.linuxcompatible.org/story/strata-0245-adds-fourvendor-model-rewrite-and-app-redesign/</guid>
 </item>
 <item>
+<title>Dexmal releases DM1-Flash, a 5B open-weight robot model for a single RTX 4090</title>
+<link>https://synapsewire.com/en/posts/dexmal-dm1-flash-robot-model-open-weights-2026/</link>
+<description>Dexmal put DM1-Flash weights on Hugging Face under Apache 2.0 on December 28, with a Qwen3.5-4B backbone and inference aimed at one 24 GB RTX 4090.</description>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://synapsewire.com/en/posts/dexmal-dm1-flash-robot-model-open-weights-2026/</guid>
+</item>
+<item>
 <title>Battlezoo Bestiary: Monster Hunt brings 135 monsters to Shadowdark on Foundry VTT</title>
 <link>https://bleedingcool.com/games/shadowdark-receives-battlezoo-bestiary-monster-hunt/</link>
 <description>Roll For Combat's unofficial Shadowdark supplement is out on Foundry VTT for $40, adding five classes, five pregens, monster tokens, and five level 1-4 adventures.</description>
@@ -278,13 +285,6 @@
 <description>A forum thread presses Blizzard on Forever's direction, arguing viable-spec promises and reimagined best-in-slot gear have given way to totem-bot roles and raid nerfs a month after launch.</description>
 <pubDate>Sat, 19 Dec 2026 02:11:43 +0000</pubDate>
 <guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</guid>
-</item>
-<item>
-<title>LLM Hub relaunches on Google Play testing; Desktop 0.1.4 out</title>
-<link>https://github.com/timmyy123/LLM-Hub</link>
-<description>Open-source on-device LLM app returns to Google Play under a new bundle ID via closed testing, with LLM Hub Desktop 0.1.4 for Windows, macOS and Linux and Termux agent/Codex modes on Android.</description>
-<pubDate>Sat, 19 Dec 2026 00:51:44 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/timmyy123/LLM-Hub</guid>
 </item>
 </channel>
 </rss>
