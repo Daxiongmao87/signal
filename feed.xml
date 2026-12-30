@@ -49,6 +49,13 @@
 <guid isPermaLink="true">https://synapsewire.com/en/posts/dexmal-dm1-flash-robot-model-open-weights-2026/</guid>
 </item>
 <item>
+<title>Unsloth 0.1.943-beta adds Dynamic v3.5 GGUFs and fixes image DPO</title>
+<link>https://cbp-news.com/en/news/unsloth-943-dynamic-35-image-dpo-training/</link>
+<description>Unsloth v0.1.943-beta, published December 28, rolls out Dynamic v3.5 GGUF quantizations for Qwen4-35B-A3B and fixes image-DPO runs that could train without their images.</description>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://cbp-news.com/en/news/unsloth-943-dynamic-35-image-dpo-training/</guid>
+</item>
+<item>
 <title>Battlezoo Bestiary: Monster Hunt brings 135 monsters to Shadowdark on Foundry VTT</title>
 <link>https://bleedingcool.com/games/shadowdark-receives-battlezoo-bestiary-monster-hunt/</link>
 <description>Roll For Combat's unofficial Shadowdark supplement is out on Foundry VTT for $40, adding five classes, five pregens, monster tokens, and five level 1-4 adventures.</description>
@@ -89,6 +96,13 @@
 <description>ISTA-DASLab published four non-uniform GSQ-RCO GGUF builds of Muse-Glimmer-1.5-30B from IQ2_XS to IQ3_S, assigning per-tensor quant types under a size budget while keeping standard GGUF format.</description>
 <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://corehu.com/run/ista-daslab--muse-glimmer-1.5-30b-gsq-rco-gguf</guid>
+</item>
+<item>
+<title>tqLLM 3.8.0 adds TQX small model files for 16 GB GPUs</title>
+<link>https://xerj.tech/science/tqllm-3-8-0-local-llm-inference-engine</link>
+<description>tqLLM 3.8.0, released December 25, adds TQX model files including a 15.88 GiB Qwen4-35B build reported at 171 tok/s on a 16 GB RTX 5060 Ti, with CUDA, Metal and Vulkan builds.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://xerj.tech/science/tqllm-3-8-0-local-llm-inference-engine</guid>
 </item>
 <item>
 <title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
@@ -271,20 +285,6 @@
 <description>One month after launch and a week after raids opened, a community roundup weighs the new quests and zones against quieter leveling areas, dungeon-reset limits and battleground tuning.</description>
 <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://umgamer.com/ja-jp/articles/wow-forever-one-month-in-what-the-community-is-saying</guid>
-</item>
-<item>
-<title>Perplexity for Engineering: context lives in the harness, swap models mid-task</title>
-<link>https://zhichai.net/en/topic/178637865</link>
-<description>Perplexity's Dec 17 coding harness keeps history, codebase knowledge and permissions outside any one model, routes work to remote machines over SSH, and topped an independent coding-agent index at a steep per-task cost.</description>
-<pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://zhichai.net/en/topic/178637865</guid>
-</item>
-<item>
-<title>Perplexity Agent Harness Cuts Compaction Blocking to 2.2s</title>
-<link>https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</link>
-<description>Perplexity's rebuilt agent harness uses a small code-native tool set and asynchronous compaction, with reported cache-hit and blocking-time gains.</description>
-<pubDate>Sat, 19 Dec 2026 14:47:11 +0000</pubDate>
-<guid isPermaLink="true">https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</guid>
 </item>
 </channel>
 </rss>
