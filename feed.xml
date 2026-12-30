@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://lotook.com/articles/minicpm-o-5-5/</guid>
 </item>
 <item>
+<title>Harness Relay 2026-12-30.1 adds dry-run model tests for open-source coding agents</title>
+<link>https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-30.1</link>
+<description>Harness Relay's December 30 release adds isolated read-only model connection tests for OpenCode, Goose, Cline, OpenHands and Pi, plus a one-click switch when a model's policy blocks a reply and automatic WSL2 bridging to local model servers.</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-30.1</guid>
+</item>
+<item>
 <title>vLLM-SR releases MOBIUS-1 Flash 9B decision model</title>
 <link>https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</link>
 <description>The vLLM Semantic Router team open-sourced MOBIUS-1 Flash, an Apache-2.0 loop-transformer decision model whose INT4 build fits a 12 GB card and returns structured answers with confidence scores.</description>
@@ -278,13 +285,6 @@
 <description>Google Research released Harness² under Apache 2.0, optimizing eight harness layers around frozen model weights and reporting double-digit gains on some agent benchmarks with OpenCode and Codex executors.</description>
 <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://solved.ro/news/2026-12-21-harness2-recursive-agent-harnessing/</guid>
-</item>
-<item>
-<title>WoW Forever one month in: what the community is saying</title>
-<link>https://umgamer.com/ja-jp/articles/wow-forever-one-month-in-what-the-community-is-saying</link>
-<description>One month after launch and a week after raids opened, a community roundup weighs the new quests and zones against quieter leveling areas, dungeon-reset limits and battleground tuning.</description>
-<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://umgamer.com/ja-jp/articles/wow-forever-one-month-in-what-the-community-is-saying</guid>
 </item>
 </channel>
 </rss>
