@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 00:55:00 +0000</lastBuildDate>
+<item>
+<title>OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent</title>
+<link>https://lotook.com/articles/minicpm-o-5-5/</link>
+<description>OpenBMB released MiniCPM-o 5.5 weights under Apache 2.0 on Dec 29, a 35B total / 3B active MoE with BF16 and quantized builds and day-0 vLLM, SGLang-Omni and llama.cpp support, plus reported real-time M4 iPad inference in 7.58 GiB.</description>
+<pubDate>Wed, 30 Dec 2026 00:55:00 +0000</pubDate>
+<guid isPermaLink="true">https://lotook.com/articles/minicpm-o-5-5/</guid>
+</item>
 <item>
 <title>vLLM-SR releases MOBIUS-1 Flash 9B decision model</title>
 <link>https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</link>
@@ -278,13 +285,6 @@
 <description>Perplexity's rebuilt agent harness uses a small code-native tool set and asynchronous compaction, with reported cache-hit and blocking-time gains.</description>
 <pubDate>Sat, 19 Dec 2026 14:47:11 +0000</pubDate>
 <guid isPermaLink="true">https://agenticexperimental.com/articles/perplexity-cuts-enterprise-agent-blocking-to-2-2-seconds-per-compaction</guid>
-</item>
-<item>
-<title>WoW Forever players ask what the game is meant to be</title>
-<link>https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</link>
-<description>A forum thread presses Blizzard on Forever's direction, arguing viable-spec promises and reimagined best-in-slot gear have given way to totem-bot roles and raid nerfs a month after launch.</description>
-<pubDate>Sat, 19 Dec 2026 02:11:43 +0000</pubDate>
-<guid isPermaLink="true">https://us.forums.blizzard.com/en/wow/t/a-letter-from-the-wow-forever-team/2455660/121</guid>
 </item>
 </channel>
 </rss>
