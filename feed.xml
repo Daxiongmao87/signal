@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:55:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 03:50:56 +0000</lastBuildDate>
+<item>
+<title>InclusionAI releases Ling-Harness, a terminal coding agent for long-horizon work</title>
+<link>https://nexttold.com/news/2026-12-24-ling-harness-terminal-coding-agent/</link>
+<description>InclusionAI published Ling-Harness v1.0.0 on December 24 under MIT: a pi-derived terminal coding agent with parallel sub-agents, compaction plugins, and no built-in permission system, so sandboxing is advised.</description>
+<pubDate>Thu, 31 Dec 2026 03:50:56 +0000</pubDate>
+<guid isPermaLink="true">https://nexttold.com/news/2026-12-24-ling-harness-terminal-coding-agent/</guid>
+</item>
 <item>
 <title>OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent</title>
 <link>https://lotook.com/articles/minicpm-o-5-5/</link>
@@ -33,6 +40,13 @@
 <description>Simeron Technologies published Marlin-4B (and 9B) open weights on Dec 29: a Qwen3.5-4B fine-tune adding recurrent KV memory with no extra parameters, a 2.6 GB Q4_K_M GGUF, and maker-reported 114.9 tok/s on an M4 Max, with benchmark caveats noted.</description>
 <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://foundermag.co/launches/marlin-4b/</guid>
+</item>
+<item>
+<title>Pendragon: The Boy King arrives on Foundry VTT</title>
+<link>https://www.geeknative.com/249937/pendragon-the-boy-king-arrives-on-foundry-vtt-with-its-october-artbook-still-free/</link>
+<description>Chaosium released Pendragon: The Boy King as a Foundry VTT module, covering the opening 18 in-game years of the revised Great Pendragon Campaign and requiring the Pendragon core rulebook.</description>
+<pubDate>Tue, 29 Dec 2026 15:25:58 +0000</pubDate>
+<guid isPermaLink="true">https://www.geeknative.com/249937/pendragon-the-boy-king-arrives-on-foundry-vtt-with-its-october-artbook-still-free/</guid>
 </item>
 <item>
 <title>vLLM-SR releases MOBIUS-1 Flash 9B decision model</title>
@@ -124,6 +138,13 @@
 <description>tqLLM 3.8.0, released December 25, adds TQX model files including a 15.88 GiB Qwen4-35B build reported at 171 tok/s on a 16 GB RTX 5060 Ti, with CUDA, Metal and Vulkan builds.</description>
 <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://xerj.tech/science/tqllm-3-8-0-local-llm-inference-engine</guid>
+</item>
+<item>
+<title>@igmrrf/agentic 1.5.2 expands portable engineering skills for coding harnesses</title>
+<link>https://pi.dev/packages/@igmrrf/agentic</link>
+<description>Version 1.5.2, dated December 27, expands the cross-harness agentic package to 29 owner skills covering planning through release, with install paths for 12 coding harnesses.</description>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pi.dev/packages/@igmrrf/agentic</guid>
 </item>
 <item>
 <title>Harness Engineering Coding Agent 2026.12.26 adds evidence-gated run contracts</title>
@@ -264,27 +285,6 @@
 <description>Harness Relay's December 22 release updates its verified agent CLI versions, including Claude Code, Codex, OpenCode and Ollama, and fixes Cline config inspection in untrusted folders.</description>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</guid>
-</item>
-<item>
-<title>Agentic AI coding tools: 8 of 9 shipped a stable release in 7 days</title>
-<link>https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</link>
-<description>A December 22 check of nine leading agentic coding CLIs found eight had shipped a stable release within the previous week, with Aider the lone exception since February.</description>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</guid>
-</item>
-<item>
-<title>Microsoft FreeHand: minimalist agent harness for autonomous coding</title>
-<link>https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</link>
-<description>A look at Microsoft's FreeHand preview, which gives a frontier model one Bash tool and a short prompt instead of a dense toolkit, with reported gains across 11 settings and a no-sandbox warning.</description>
-<pubDate>Mon, 21 Dec 2026 23:53:53 +0000</pubDate>
-<guid isPermaLink="true">https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</guid>
-</item>
-<item>
-<title>APEX: Qwen4-35B-A3B running offline on an Android phone via Termux</title>
-<link>https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</link>
-<description>A from-scratch Android inference engine runs the 35B MoE Qwen4-35B-A3B fully on-phone at a claimed 18-27 tok/s on Snapdragon 8 Elite Gen 5, installed through Termux with a local-only API.</description>
-<pubDate>Mon, 21 Dec 2026 10:32:22 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</guid>
 </item>
 </channel>
 </rss>
