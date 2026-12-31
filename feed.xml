@@ -28,6 +28,13 @@
 <guid isPermaLink="true">https://northlinegaming.com/articles/article-97383d2c/</guid>
 </item>
 <item>
+<title>Marlin-4B: a 2.6 GB open-weight model with a capped silent-reasoning budget</title>
+<link>https://foundermag.co/launches/marlin-4b/</link>
+<description>Simeron Technologies published Marlin-4B (and 9B) open weights on Dec 29: a Qwen3.5-4B fine-tune adding recurrent KV memory with no extra parameters, a 2.6 GB Q4_K_M GGUF, and maker-reported 114.9 tok/s on an M4 Max, with benchmark caveats noted.</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://foundermag.co/launches/marlin-4b/</guid>
+</item>
+<item>
 <title>vLLM-SR releases MOBIUS-1 Flash 9B decision model</title>
 <link>https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</link>
 <description>The vLLM Semantic Router team open-sourced MOBIUS-1 Flash, an Apache-2.0 loop-transformer decision model whose INT4 build fits a 12 GB card and returns structured answers with confidence scores.</description>
@@ -278,13 +285,6 @@
 <description>A from-scratch Android inference engine runs the 35B MoE Qwen4-35B-A3B fully on-phone at a claimed 18-27 tok/s on Snapdragon 8 Elite Gen 5, installed through Termux with a local-only API.</description>
 <pubDate>Mon, 21 Dec 2026 10:32:22 +0000</pubDate>
 <guid isPermaLink="true">https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</guid>
-</item>
-<item>
-<title>WoW Forever vs Private Servers: Where Classic Players Play</title>
-<link>https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</link>
-<description>After Dec 16-18 raid nerfs and cheaper consumables, logged Forever clears climbed by Dec 20, while private Classic+ realms keep opening fresh phases into late December and January.</description>
-<pubDate>Mon, 21 Dec 2026 10:10:43 +0000</pubDate>
-<guid isPermaLink="true">https://gamelistzone.com/wow/news/wow-forever-s-raid-growing-pains-are-pushing-classic-players-to-private-servers</guid>
 </item>
 </channel>
 </rss>
