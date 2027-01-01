@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://guthlabs.ai/news/story/neural-swarms-020-publishes-multi-agent-coordination-harness-2026-12-31</guid>
 </item>
 <item>
+<title>Arcee Taskling beta: parallel coding agents in isolated Git worktrees</title>
+<link>http://aifrontierpost.com/articles/arcee-taskling-parallel-coding-agents-beta-dec31/</link>
+<description>Arcee released Taskling in beta on December 31 for macOS and Linux: a Rust desktop app running several coding agents in parallel, each in its own Git worktree and assignable to a different model via existing subscriptions, Arcee inference, or self-hosted endpoints; an early test found its Approve all mode lets banned shell commands run despite deny rules.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">http://aifrontierpost.com/articles/arcee-taskling-parallel-coding-agents-beta-dec31/</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -278,13 +285,6 @@
 <description>The Dec 22 VTT Viewer release verifies replacement floor artwork before live terrain reveals and stages Dungeon Pilot Studio, keeping the last verified map if a download must retry.</description>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://vtt.npc-forge.com/updates.html</guid>
-</item>
-<item>
-<title>Harness Relay 2026-12-22 release checks against newer agent CLIs</title>
-<link>https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</link>
-<description>Harness Relay's December 22 release updates its verified agent CLI versions, including Claude Code, Codex, OpenCode and Ollama, and fixes Cline config inspection in untrusted folders.</description>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</guid>
 </item>
 </channel>
 </rss>
