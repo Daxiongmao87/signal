@@ -5,7 +5,14 @@
 <link>https://daxiongmao87.github.io/signal/</link>
 <description>Tech news matched to Patrick's interests, curated daily.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 01 Jan 2027 01:54:15 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 14:53:33 +0000</lastBuildDate>
+<item>
+<title>Superdeep 0.1.0-alpha.1: a systems language for agent-native software</title>
+<link>https://super-agentic.ai/resources/super-posts/introducing-superdeep</link>
+<description>Superagentic AI released the first public alpha of Superdeep, an open-source systems language that generates CLI, MCP and A2A interfaces from one typed function definition, with contract checking and coding-agent harness templates.</description>
+<pubDate>Fri, 01 Jan 2027 14:53:33 +0000</pubDate>
+<guid isPermaLink="true">https://super-agentic.ai/resources/super-posts/introducing-superdeep</guid>
+</item>
 <item>
 <title>Neural-swarms 0.2.0: YAML-configured teams for coding agents</title>
 <link>https://guthlabs.ai/news/story/neural-swarms-020-publishes-multi-agent-coordination-harness-2026-12-31</link>
@@ -278,13 +285,6 @@
 <description>Microsoft Research released Agensh 1.5, an open-source multi-agent coding harness that coordinates up to 16 agents without a lead agent, letting agents finish, commit and exit as fresh agents replace them, with peer code suggestions across Copilot, Codex, Claude Code and Pi backends.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</guid>
-</item>
-<item>
-<title>WoW Forever News: Hotfixes, Raids &amp; Hardcore (December 2026)</title>
-<link>https://carbonitex.dev/gaming/wow-forever/</link>
-<description>A December snapshot of WoW Forever covering the February 4 Hardcore date, December 22 mage damage buffs, raid health and damage cuts, cheaper consumables, and the 1.60.2 test realm.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://carbonitex.dev/gaming/wow-forever/</guid>
 </item>
 </channel>
 </rss>
