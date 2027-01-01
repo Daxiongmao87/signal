@@ -14,6 +14,13 @@
 <guid isPermaLink="true">https://guthlabs.ai/news/story/neural-swarms-020-publishes-multi-agent-coordination-harness-2026-12-31</guid>
 </item>
 <item>
+<title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
+<link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
+<description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</guid>
+</item>
+<item>
 <title>OpenBMB open-sources MiniCPM-o 5.5, a 35B-A3B full-duplex omni-modal agent</title>
 <link>https://lotook.com/articles/minicpm-o-5-5/</link>
 <description>OpenBMB released MiniCPM-o 5.5 weights under Apache 2.0 on Dec 29, a 35B total / 3B active MoE with BF16 and quantized builds and day-0 vLLM, SGLang-Omni and llama.cpp support, plus reported real-time M4 iPad inference in 7.58 GiB.</description>
@@ -278,13 +285,6 @@
 <description>Harness Relay's December 22 release updates its verified agent CLI versions, including Claude Code, Codex, OpenCode and Ollama, and fixes Cline config inspection in untrusted folders.</description>
 <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-22</guid>
-</item>
-<item>
-<title>Agentic AI coding tools: 8 of 9 shipped a stable release in 7 days</title>
-<link>https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</link>
-<description>A December 22 check of nine leading agentic coding CLIs found eight had shipped a stable release within the previous week, with Aider the lone exception since February.</description>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://syntaxradar.com/radar/agentic-ai-coding-tools-release-pace</guid>
 </item>
 </channel>
 </rss>
