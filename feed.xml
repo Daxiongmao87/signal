@@ -70,6 +70,13 @@
 <guid isPermaLink="true">https://deniz.in/superagent-ships-memory-and-context-plugins-for-four-coding-agent-harnesses</guid>
 </item>
 <item>
+<title>State of WoW Forever entering 2027: 617,225 active characters and January tuning ahead</title>
+<link>https://wowforevernews.com/news/state-of-wow-forever-entering-2027</link>
+<description>A January 1 census puts WoW Forever at 617,225 active characters across EU and US realms, with Blizzard confirming class tuning, consumable adjustments, and a new developer podcast for January.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://wowforevernews.com/news/state-of-wow-forever-entering-2027</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -278,13 +285,6 @@
 <description>Fermion Research released Neutrino-2, a sub-2-bit compression of Thinking Machines Lab's Inkling-2-Mini into 4.8 GB with custom Metal/NEON/CUDA kernels, a speculative draft head and Fermion-KV cache compression; the 98.8% accuracy retention and 102 tok/s M5 MacBook Air figures are the authors' own measurements.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.newstake.online/story/neutrino-2-frontier-26b-reasoning-in-48-gb</guid>
-</item>
-<item>
-<title>Microsoft Releases Agensh 1.5: Multi-Agent Harness Reduces Coding Costs</title>
-<link>https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</link>
-<description>Microsoft Research released Agensh 1.5, an open-source multi-agent coding harness that coordinates up to 16 agents without a lead agent, letting agents finish, commit and exit as fresh agents replace them, with peer code suggestions across Copilot, Codex, Claude Code and Pi backends.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://aifordev.inuno.app/en/topics/developer-tools/news/microsoft-releases-agensh-1-5-multi-agent-harness-reduces-coding-costs/</guid>
 </item>
 </channel>
 </rss>
