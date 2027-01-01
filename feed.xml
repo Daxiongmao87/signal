@@ -42,6 +42,20 @@
 <guid isPermaLink="true">https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2027-01-01</guid>
 </item>
 <item>
+<title>Zero-Bloat AI Harness released for VS Code and coding agents</title>
+<link>https://aitopnews.wiki/story/9517dfbe-af94-4c52-bca8-de17fddf45ef</link>
+<description>A lightweight harness for VS Code, Copilot, Codex and Antigravity maps code locally, isolates edits in temporary git worktrees, and keeps handoff state for switching agents.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://aitopnews.wiki/story/9517dfbe-af94-4c52-bca8-de17fddf45ef</guid>
+</item>
+<item>
+<title>WoW: Forever in 2027: roadmap and a slower pace of changes</title>
+<link>https://oraclenewsnetwork.com/story/4426918e38ad08ac/wow-forever-in-2027-the-roadmap-and-why-the-pace-of-changes-</link>
+<description>Blizzard says the early flood of WoW Forever hotfixes will not be the norm, with Hardcore dated for February 4, 2027 and later raids, dungeons and zones slated by season.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://oraclenewsnetwork.com/story/4426918e38ad08ac/wow-forever-in-2027-the-roadmap-and-why-the-pace-of-changes-</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -77,11 +91,25 @@
 <guid isPermaLink="true">https://foundermag.co/launches/marlin-4b/</guid>
 </item>
 <item>
+<title>Kestrel-Nano V4.1: a 157M model with its own C# engine, no GPU required</title>
+<link>https://pulse.ecneproject.com/articles/a-157m-parameter-model-that-runs-on-windows-with-no-gpu-and-the-c-engine-behind-749eb0</link>
+<description>A from-scratch 157.2M-parameter model ships as a 169 MB 8-bit file with a self-written C# runtime for Windows, using gated linear attention in most blocks.</description>
+<pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://pulse.ecneproject.com/articles/a-157m-parameter-model-that-runs-on-windows-with-no-gpu-and-the-c-engine-behind-749eb0</guid>
+</item>
+<item>
 <title>vLLM-SR releases MOBIUS-1 Flash 9B decision model</title>
 <link>https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</link>
 <description>The vLLM Semantic Router team open-sourced MOBIUS-1 Flash, an Apache-2.0 loop-transformer decision model whose INT4 build fits a 12 GB card and returns structured answers with confidence scores.</description>
 <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</guid>
+</item>
+<item>
+<title>OpenBMB releases MiniCPM-o 5.5 weights for local voice and video AI</title>
+<link>https://www.burningtokens.net/article/956e1aa4dc3ee6fb664db916c6162655.html</link>
+<description>MiniCPM-o 5.5, a 35B-A3B mixture-of-experts model, is now downloadable under Apache 2.0, though full-duplex voice needs a specialized runtime beyond llama.cpp text and vision.</description>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.burningtokens.net/article/956e1aa4dc3ee6fb664db916c6162655.html</guid>
 </item>
 <item>
 <title>Unsloth v0.1.943-beta unites image, audio, and video tools, speeds training</title>
@@ -257,34 +285,6 @@
 <description>A December snapshot of WoW Forever covering the February 4 Hardcore date, December 22 mage damage buffs, raid health and damage cuts, cheaper consumables, and the 1.60.2 test realm.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://carbonitex.dev/gaming/wow-forever/</guid>
-</item>
-<item>
-<title>Pendragon's The Boy King brings Arthur's early campaigns to Foundry VTT</title>
-<link>https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</link>
-<description>Chaosium's sixth-edition The Boy King campaign, covering nearly twenty years of Arthurian play, is out for Foundry VTT generation 14.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</guid>
-</item>
-<item>
-<title>Pydantic AI Harness and Pax reach 1.0, with trust primitives as the next shift</title>
-<link>https://bits.llm.kaveenk.com/article/5aac13d3afc4c157bdea3b2e</link>
-<description>Following the Dec 22 1.0 release of the Harness SDK and Pax terminal agent, the team argues the durable layer is now primitives for what agents believe and can be trusted to act on.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://bits.llm.kaveenk.com/article/5aac13d3afc4c157bdea3b2e</guid>
-</item>
-<item>
-<title>Loyal Puli 30B: ternary Glimmer derivative shrinks to 6.9 GB under a 'No Anthropic' license</title>
-<link>https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</link>
-<description>Loyal AI put Puli 30B weights on Hugging Face, using ternary weights to shrink Meta's Muse Glimmer 30B to a 6.9 GB download aimed at base laptops, with an attribution duty and a license clause barring Anthropic use.</description>
-<pubDate>Wed, 23 Dec 2026 23:02:52 +0000</pubDate>
-<guid isPermaLink="true">https://siagentnews.com/articles/loyal-ai-releases-open-weight-puli-30b-under-a-license-barring-anthropic-3d333f.html</guid>
-</item>
-<item>
-<title>Fermion Research releases Neutrino-2, a compressed 26.4B looped reasoning model for laptops</title>
-<link>https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/</link>
-<description>Neutrino-2 packs an Inkling-2-Mini-derived looped reasoner into 4.8 GB with custom sub-2-bit kernels, claiming near-parity accuracy and over 100 tokens per second on a 16 GB MacBook Air.</description>
-<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://appdevelopermagazine.com/on-device-reasoning-model-neutrino/</guid>
 </item>
 </channel>
 </rss>
