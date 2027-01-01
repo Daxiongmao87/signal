@@ -21,6 +21,13 @@
 <guid isPermaLink="true">http://aifrontierpost.com/articles/arcee-taskling-parallel-coding-agents-beta-dec31/</guid>
 </item>
 <item>
+<title>Microsoft Agensh 1.6: leaderless agent teams as an installable skill</title>
+<link>https://ai.10xdev.blog/en/microsoft-agensh-16/</link>
+<description>Agensh 1.6, released December 29, packages Microsoft Research's leaderless multi-agent harness as a skill for Claude Code, Codex, Copilot and Pi, with live steering of local agent teams.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://ai.10xdev.blog/en/microsoft-agensh-16/</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -278,13 +285,6 @@
 <description>microharness ships its v0.1.0 experimental preview: a Python-stdlib-only agent harness with a large provider catalog, SQLite memory and subagent delegation, aimed at local and embedded agent tooling.</description>
 <pubDate>Tue, 22 Dec 2026 21:37:50 +0000</pubDate>
 <guid isPermaLink="true">https://dev.to/trixsec/i-built-a-zero-dependency-python-agent-harness-that-runs-in-20-mb-ram-2olm</guid>
-</item>
-<item>
-<title>NPC Forge VTT Viewer adds verified terrain reveals and Dungeon Pilot Studio</title>
-<link>https://vtt.npc-forge.com/updates.html</link>
-<description>The Dec 22 VTT Viewer release verifies replacement floor artwork before live terrain reveals and stages Dungeon Pilot Studio, keeping the last verified map if a download must retry.</description>
-<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://vtt.npc-forge.com/updates.html</guid>
 </item>
 </channel>
 </rss>
