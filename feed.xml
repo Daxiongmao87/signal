@@ -56,6 +56,13 @@
 <guid isPermaLink="true">https://dev.to/aleksei_aleinikov/lm-studio-vs-ollama-vs-llamacpp-same-gguf-model-different-defaults-1nf3</guid>
 </item>
 <item>
+<title>SuperagentOS v0.6.1: a headless Debian OS built for autonomous coding agents</title>
+<link>https://www.super-agentic.ai/resources/super-posts/introducing-superagentos</link>
+<description>Superagentic AI released SuperagentOS v0.6.1 and a notarized Mac launcher: a 331 MiB headless Debian 13 image with persistent agent spaces, hash-bound SQLite memory, MCPFS, ACP/A2A support, and a separate private QA controller for verification.</description>
+<pubDate>Mon, 28 Dec 2026 08:55:00 +0000</pubDate>
+<guid isPermaLink="true">https://www.super-agentic.ai/resources/super-posts/introducing-superagentos</guid>
+</item>
+<item>
 <title>Strata 0.2.45 adds four-vendor model rewrite and app redesign</title>
 <link>https://www.linuxcompatible.org/story/strata-0245-adds-fourvendor-model-rewrite-and-app-redesign/</link>
 <description>Open-source local inference engine Strata 0.2.45 rewrites its Hy4.1-Flash backend across NVIDIA, AMD, Intel Arc and Apple Silicon, ships official GSQ-RCO GGUFs with lossless speculative drafting on by default, and redesigns its desktop app.</description>
@@ -278,13 +285,6 @@
 <description>A look at Microsoft's FreeHand preview, which gives a frontier model one Bash tool and a short prompt instead of a dense toolkit, with reported gains across 11 settings and a no-sandbox warning.</description>
 <pubDate>Mon, 21 Dec 2026 23:53:53 +0000</pubDate>
 <guid isPermaLink="true">https://itechguru.org/microsoft-freehand-the-shift-toward-minimalist-agent-harnesses-in-autonomous-coding/</guid>
-</item>
-<item>
-<title>APEX: Qwen4-35B-A3B running offline on an Android phone via Termux</title>
-<link>https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</link>
-<description>A from-scratch Android inference engine runs the 35B MoE Qwen4-35B-A3B fully on-phone at a claimed 18-27 tok/s on Snapdragon 8 Elite Gen 5, installed through Termux with a local-only API.</description>
-<pubDate>Mon, 21 Dec 2026 10:32:22 +0000</pubDate>
-<guid isPermaLink="true">https://huggingface.co/Yoyojojo/APEX-Qwen4-35B-A3B-Phone</guid>
 </item>
 </channel>
 </rss>
