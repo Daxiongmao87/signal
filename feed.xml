@@ -105,13 +105,6 @@
 <guid isPermaLink="true">https://www.spectrumweb.co/news/vllm-semantic-router-mobius-1-flash-open-decision-model</guid>
 </item>
 <item>
-<title>OpenBMB releases MiniCPM-o 5.5 weights for local voice and video AI</title>
-<link>https://www.burningtokens.net/article/956e1aa4dc3ee6fb664db916c6162655.html</link>
-<description>MiniCPM-o 5.5, a 35B-A3B mixture-of-experts model, is now downloadable under Apache 2.0, though full-duplex voice needs a specialized runtime beyond llama.cpp text and vision.</description>
-<pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.burningtokens.net/article/956e1aa4dc3ee6fb664db916c6162655.html</guid>
-</item>
-<item>
 <title>Unsloth v0.1.943-beta unites image, audio, and video tools, speeds training</title>
 <link>http://news.lavx.hu/article/unsloth-v0-1-943-beta-unites-images-audio-and-video-in-one-creative-studio</link>
 <description>Unsloth's Dec 28 pre-release merges its media tools into one studio and adds a new Audio page, with faster Qwen4 prompt reads on 12-16 GB GPUs and quicker, lighter training.</description>
@@ -285,6 +278,13 @@
 <description>A December snapshot of WoW Forever covering the February 4 Hardcore date, December 22 mage damage buffs, raid health and damage cuts, cheaper consumables, and the 1.60.2 test realm.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://carbonitex.dev/gaming/wow-forever/</guid>
+</item>
+<item>
+<title>Pendragon's The Boy King brings Arthur's early campaigns to Foundry VTT</title>
+<link>https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</link>
+<description>Chaosium's sixth-edition The Boy King campaign, covering nearly twenty years of Arthurian play, is out for Foundry VTT generation 14.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://mythscribe.cloud/blog/pendragon-the-boy-king-foundry-vtt-generation-14</guid>
 </item>
 </channel>
 </rss>
