@@ -77,6 +77,13 @@
 <guid isPermaLink="true">https://wowforevernews.com/news/state-of-wow-forever-entering-2027</guid>
 </item>
 <item>
+<title>Rig: a Rust agent library and modular terminal coding agent</title>
+<link>https://techbytes.app/posts/rig-harness-rust-library-for-writing-ai-agents-and-a/</link>
+<description>0xPlaygrounds released Rig, an MIT-licensed Rust harness pairing a library for 20+ model providers with a live-reloading Bevy terminal coding agent whose components can be swapped.</description>
+<pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+<guid isPermaLink="true">https://techbytes.app/posts/rig-harness-rust-library-for-writing-ai-agents-and-a/</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -278,13 +285,6 @@
 <description>Inferrax, a new MIT Rust/Metal inference engine for Apple Silicon shown Dec 23, streams MoE experts from SSD to run a 95B-A7B model in a reported 23.19 GiB peak footprint; the headline speeds are the author's M5 Max figures, with far lower early reports on older chips.</description>
 <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 <guid isPermaLink="true">https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</guid>
-</item>
-<item>
-<title>Neutrino-2: 26.4B Inkling-2-Mini derivative compressed to 4.8 GB for local runs</title>
-<link>https://www.newstake.online/story/neutrino-2-frontier-26b-reasoning-in-48-gb</link>
-<description>Fermion Research released Neutrino-2, a sub-2-bit compression of Thinking Machines Lab's Inkling-2-Mini into 4.8 GB with custom Metal/NEON/CUDA kernels, a speculative draft head and Fermion-KV cache compression; the 98.8% accuracy retention and 102 tok/s M5 MacBook Air figures are the authors' own measurements.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.newstake.online/story/neutrino-2-frontier-26b-reasoning-in-48-gb</guid>
 </item>
 </channel>
 </rss>
