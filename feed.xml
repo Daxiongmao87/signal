@@ -84,6 +84,13 @@
 <guid isPermaLink="true">https://techbytes.app/posts/rig-harness-rust-library-for-writing-ai-agents-and-a/</guid>
 </item>
 <item>
+<title>The Forge targets Q1 2027 for Game Environments and starts its UI overhaul in January</title>
+<link>https://blog.forge-vtt.com/the-forge-in-2026-and-our-quest-for-2027/</link>
+<description>The Foundry hosting platform's year-end post sets a Q1 2027 aim for side-by-side Game Environments, a January start for its UI overhaul rollout, and full 3D plans for its Board Game Kit.</description>
+<pubDate>Thu, 31 Dec 2026 16:13:03 +0000</pubDate>
+<guid isPermaLink="true">https://blog.forge-vtt.com/the-forge-in-2026-and-our-quest-for-2027/</guid>
+</item>
+<item>
 <title>On-device browser agent on an older Android phone via Termux and a 1.5B local model</title>
 <link>https://jalam1001.github.io/bio/articles/blood-browser-android-agent/</link>
 <description>A December 31 proof of concept runs Qwen2.5-1.5B-Instruct through CPU llama.cpp in Termux/PRoot on a OnePlus 8 Pro, driving Blood Browser via MCP to navigate and answer with no cloud model; all seven integration checks passed.</description>
@@ -278,13 +285,6 @@
 <description>Ant Group's inclusionAI released Ling-Harness under MIT, a pi-derived terminal coding agent that moves recovery, faithful compaction, delegation and optional verification into deterministic harness code for multi-hour runs, with no built-in permission layer limiting file or credential access.</description>
 <pubDate>Thu, 24 Dec 2026 07:56:26 +0000</pubDate>
 <guid isPermaLink="true">https://diffvibe.com/articles/ant-group-open-sources-ling-harness-for-hours-long-coding-jobs</guid>
-</item>
-<item>
-<title>Inferrax: a 95B LLM running locally on a Mac in 23 GiB</title>
-<link>https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</link>
-<description>Inferrax, a new MIT Rust/Metal inference engine for Apple Silicon shown Dec 23, streams MoE experts from SSD to run a 95B-A7B model in a reported 23.19 GiB peak footprint; the headline speeds are the author's M5 Max figures, with far lower early reports on older chips.</description>
-<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-<guid isPermaLink="true">https://www.ghzcreative.ai/blog/inferrax-llm-running-locally-mac</guid>
 </item>
 </channel>
 </rss>
